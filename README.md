@@ -1,159 +1,75 @@
-# The Cost of Fair Depression Screening — code
+# RES-CHD: stability of SHAP explanations for CHD prediction under data scarcity
 
-Code for the paper **"The Cost of Fair Depression Screening: Survey-Weighted Sensitivity Floors and Shapley
-Attribution of the Extra False Alarms"** (Sayem Sarwar and Xiaoli Huan, Troy University; under review).
+MS thesis, Troy University, 2026. Author: Sayem Sarwar. Supervisor: Dr. Arteta.
 
-The paper asks two questions:
+## What it studies
+Four models (logistic regression, random forest, XGBoost, MLP) are trained on NHANES 2005-2018 (32,118 adults, 4.03% self-reported coronary heart disease, CHD) with fewer and fewer survey cycles (levels S1 to S7; S7 uses only 2017-2018). The **Explanation Stability Index (ESI)** is the mean Spearman correlation between the SHAP feature ranking at S1 and at each later level (S2 to S7).
 
-1. **Who pays?** If a screening rule must find at least 70% of depressed adults in *every* group, it flags more
-   people who are not depressed. We split these extra false alarms among the group floors with the Shapley value,
-   and among families of intersectional floors (age×sex, race×sex) with the Owen value.
-2. **Do the floors hold?** Each group's threshold comes from a one-sided Clopper–Pearson bound at the group's
-   survey (Kish) effective size. We measure how often the floors really hold in a design-based simulation where
-   the population truth is known.
+## Main findings
+- The four models have similar AUC at S1 (0.82 to 0.86) but different ESI. Primary run: RF 0.952, LR 0.940, XGBoost 0.860, MLP 0.658.
+- Over repeated independent splits (10 for RF and MLP, 5 for LR and XGBoost) the MLP had the lowest ESI every time (mean 0.72); RF and LR were similar (about 0.91).
+- ESI depends on training choices. For example, RF's ESI ranged from 0.75 to 0.99 across four imbalance methods (no resampling, SMOTE 30%, random oversampling 30%, class weights; three-seed mean) while its AUC changed by less than 0.01 (0.836 to 0.845, seed 42).
+- Removing older cycles caused 5.3 to 6.4 times more feature drift than random subsampling of the same size, but ESI was not lower.
+- The models detect CHD poorly (best F1 about 0.31 at 4% prevalence). This is a study of explanation stability, not a clinical tool.
 
-Data: three US national health surveys (NSDUH 2021–2025, NHIS 2019/2022/2025, BRFSS 2024–2025), with their survey
-weights, strata and PSUs.
+Limits: self-reported labels, only eight features, one survey, and a descriptive external check (UCI Cleveland: 297 patients, four models).
 
----
+## Data
+- NHANES 2005-2018 public-use files from the CDC. `download_nhanes.py` downloads them, `Data_Set_Preparing.ipynb` builds the cleaned table, and `nhanes_2005_2018_unified.csv` (included; 32,118 rows) is the input of the pipeline.
+- `python dataset_funnel.py raw_nhanes` reproduces the cohort steps (70,190 participants to 32,118). `python null_report.py raw_nhanes` reports the records removed for missing values.
+- UCI Cleveland Heart Disease data (297 complete records) for the external check; `cleveland_validation.py` downloads it.
 
-## 1. What is in this repository
+## Setup
+Python 3.12. `requirements_experiments.txt` lists the package versions recorded when the experiments ran, and `requirements_figures.txt` lists the versions used to regenerate the figures. `requirements_experiments.txt` was tested in a fresh Python 3.12 environment on macOS (Apple silicon) in December 2026; with it, `mlp_kernelshap_check.py` reproduced the thesis MLP ESI (0.6587). `requirements_figures.txt` was not tested. Some packages (for example SHAP and NumPy) have strict version limits, so results may differ in the last digit with other versions.
 
-| File | What it is |
-|---|---|
-| `safsbench.py` | Shared module: data loaders (outcomes, predictors, groups, splits), all models including SAFS, metrics, survey bootstrap, linearised variance, Holm correction. Every notebook imports it. |
-| `nb6_*.ipynb` … `nb29_*.ipynb` | The analysis notebooks, in run order (Section 4). `nb6b_fairgbm_colab` is an optional FairGBM baseline for Google Colab (not used in the paper). |
-| `run_all.sh` | Step 1: trains all models on the three surveys and evaluates them. |
-| `run_final.sh` | Step 2: extra baselines, BRFSS without access items, extra random splits, held-out floor checks. |
-| `run_review2.sh` | Steps 16–19: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control. |
-| `requirements.txt`, `versions.txt` | Python packages and the exact versions used. |
+## Run
+1. Main pipeline (phases 1 to 6): `python run_all.py` (several hours; Phase 3 explains the MLP with KernelExplainer).
+2. Additional experiments used in the paper and thesis: see the table below.
+3. Figures: `python make_fig_esi_trajectory.py`, `python make_fig_drift.py`, `python make_fig1_paper.py`.
 
-The survey data files are **not** included (see Section 2). Results are written to `outputs_nbXX/` folders, which
-are also not included.
+## Random seeds
+Most scripts use seed 42. The exceptions are the repeated-split experiment (`split_robustness.py`), which uses seeds 100 to 109 (RF, MLP) and 100 to 104 (LR, XGBoost), and the multi-seed checks (`mlp_kernelshap_check.py` draws use seeds 42 to 51; the defense and imbalance experiments use seeds 42 to 44). Each scarcity level has its own stratified 80/20 split.
 
----
-
-## 2. Data (public-use files; download them yourself)
-
-| Survey | Files used | Released by |
+## Which script makes which number
+| Item | Script | Output |
 |---|---|---|
-| NSDUH | `NSDUH-2021_2024-DS0001-bndl-data-tsv_v1.zip`, `NSDUH-2025-DS0001-bndl-data-tsv_v1.zip` | SAMHSA |
-| NHIS | `adult19csv.zip`, `adult22csv.zip`, `adult25csv.zip` | NCHS / CDC |
-| BRFSS | `LLCP2024XPT.zip`, `LLCP2025XPT.zip` | CDC |
+| Cohort numbers | `dataset_funnel.py`, `null_report.py` | `dataset_funnel.csv` |
+| Scarcity levels (training and test sizes) | `phase1_preprocessing.py` | `data/scarcity_levels/`, `data/preprocessed/scarcity_summary.csv` |
+| Primary models, ESI, per-level correlations | `phase2_training.py` to `phase4_framework.py` | `results/phase5/final_consolidated_results.csv`, `results/phase5f/calibration_stability.csv` |
+| Calibration (ECE, Brier) | `phase5f_calibration.py` | `results/phase5f/calibration_metrics.csv` |
+| Distribution drift | `phase5b_distribution_shift.py` | `results/phase5b/*.csv` |
+| Ablations (thresholds, Kendall, features) | `phase5_ablation.py` | `results/phase5/ablation_*.csv` |
+| Repeated splits | `split_robustness.py` | `outputs/sr_*/` |
+| Noise floor (retraining agreement) | `noise_floor.py` | `outputs/noise_floor/` |
+| MLP variants | `mlp_sensitivity.py`, `split_robustness.py` | `outputs/mlp_sensitivity/`, `outputs/sr_mlp_*/` |
+| Exact SHAP check for the MLP | `mlp_kernelshap_check.py` | `outputs/mlp_check/` |
+| Alternative metrics, bootstrap convergence, SMOTE caps | `claims_experiments.py` (`--task core`, `--task smote`) | `outputs/claims/` |
+| Matched random subsampling | `random_vs_temporal_esi.py` | `outputs/random_vs_temporal/` |
+| Patient-level stability, compound risk | `lss_aligned.py` | `outputs/lss_aligned/` |
+| Imbalance methods, cutoffs | `imbalance_experiments.py` | `outputs/imbalance_v2/` |
+| Confusion matrices by method, tuning | `defense_experiments.py` | `outputs/defense/` |
+| ESI of tuned models, top-5 features | `defense_esi_tuned.py`, `defense_topk.py` | `outputs/defense/esi_tuned.csv`, `esi_topk.csv` |
+| 5-fold cross-validation | `cv_s1.py` | `outputs/cv/` |
+| External check (Cleveland) | `cleveland_validation.py` | `results/cleveland/`, `results/final/cleveland_esi_with_ci.csv` |
+| Figures | `make_fig_esi_trajectory.py`, `make_fig_drift.py`, `make_fig1_paper.py` | `outputs/figures/` |
 
-Put the files in these folders, next to this repository folder:
-
+Commands for the repeated splits:
 ```
-Research/
-├── fair-screening-shapley/      <- this repository
-├── nsduh_project/data/
-├── nhis_project/data/
-└── brfss_project/data/
-```
-
-or set `DATA_DIR` when you run `nb6_benchmark`. All files are de-identified public-use files; please follow each
-agency's terms of use. Outcomes: NSDUH past-year major depressive episode; NHIS PHQ-8 ≥ 10; BRFSS "ever told you
-had a depressive disorder". Variable names and cleaning rules are in the supplement (S1–S4) and in `safsbench.py`.
-
----
-
-## 3. Environment
-
-Python 3 with numpy, pandas, scipy, scikit-learn, xgboost, lightgbm, joblib, jupyter/nbconvert
-(`pip install -r requirements.txt`). `fairlearn` is only needed for two label-output baselines in `nb6`.
-The versions used for the paper are in `versions.txt` (macOS, Python 3.12).
-
-Every notebook is run from this folder with:
-
-```bash
-PROJECT_DIR="$(pwd -P)" jupyter nbconvert --to notebook --execute NB.ipynb --output NB_done.ipynb --ExecutePreprocessor.timeout=-1
+python split_robustness.py --seeds 5 --models XGBoost LogisticRegression --n-eval 300 --outdir outputs/sr_fast300
+python split_robustness.py --seeds 10 --models RandomForest --n-eval 300 --outdir outputs/sr_rf10
+python split_robustness.py --seeds 10 --models MLP --outdir outputs/sr_mlp10
 ```
 
-- `FAST=1` runs a small smoke test (writes to separate `*_fast` folders where available).
-- `DATASETS=nsduh,nhis` restricts a notebook to some surveys.
-- Most notebooks save checkpoints, so a stopped run continues where it stopped.
-- Long runs on a laptop: `nb27` took about 26 hours and `nb29` about 5 hours (mostly BRFSS); most others take
-  minutes to a few hours.
+`phase5d_local_stability.py` and `phase5e_confidence_stability.py` are earlier versions of the patient-level analysis; the reported patient-level numbers come from `lss_aligned.py`.
 
----
+## Reference outputs
+`reference_outputs/` holds copies of the result files behind the reported numbers (same folder layout as the scripts write), so a number can be checked without rerunning the experiments.
 
-## 4. Run order and where each result appears
-
-Steps 1–2 must run first: they train the models and save the predictions (5 seeds × 2 experiments) that every
-later notebook reads. All later notebooks keep the model scores fixed, except `nb23`, which refits SAFS.
-
-| Step | Notebook | What it does → where it appears in the paper / supplement |
-|---|---|---|
-| 1 | `nb6_benchmark` (×3 surveys, via `run_all.sh`) | Trains SAFS and all comparison models; saves predictions. Models and SAFS specification: S5. |
-| 1 | `nb7_evaluate` | First evaluation of all models (early version of the model comparison). |
-| 2 | `run_final.sh` → `nb12_add_models`, `nb6` (BRFSS without access items; extra random splits), `nb7b_group_thresholds`, `nb10_guaranteed_screening`, `nb11_deployment_aware` | Extra baselines (MLP, linear SVM, voting); held-out checks of rules V0–V3 (checks F1, F2; Table 3, held-out column); deployment-aware tightening DAT (checks T1–T3). |
-| 3 | `nb8_review_analyses`, `nb9_shrinkage` | Uncertainty-aware and shrinkage thresholds (extensions that failed; Table S24). |
-| 4 | `nb13_cost_curve` | Cost curves for τ = 0.50–0.85 and matched sensitivity (Figure S2). |
-| 5 | `nb14_guarantee_aware`, `nb15_price_explanation_expert` | Guarantee-aware stacking and a specialist model (failed extensions, Table S24); "who is missed" (S15). |
-| 6 | `nb16_shapley_price` | The Shapley bill (Section 5.4, Figure 1) and the standalone-cost split into base rate / ranking / remainder (S13, Figure S1). |
-| 7 | `nb17_reviewer_checks` | First coverage simulation, DAT order and convergence (S7), Shapley convergence (S12). |
-| 8 | `nb18_owen_bootstrap` | Owen bill with intersectional floors (Section 5.5, Figure 2, S14). |
-| 9 | `nb19_robustness` | Six ways to organise the groups (S14, check R1); synthetic check of the base-rate / ranking split (S13, check R2). |
-| 10 | `nb20_uncertifiable` | First version of the uncertifiable-group analysis (now in nb27). |
-| 11 | `nb21_paired_mc` | First version of the paired cost split (now in nb27). |
-| 12 | `nb22_review_fixed_scores` | Data description (S1–S4); screening metrics (Table 2, Tables S20–S22); SAFS ablations (Table S8); monotone reference bill and five DAT orders (Tables S18–S19, checks M1, M2). |
-| 13 | `nb23_review_refit` | Reweighting rounds (Table S9); coverage with the model refitted in every replicate (check PIPE, S9). |
-| 14 | `nb24_access_items` | BRFSS with vs without access-to-care predictors (Table S2). |
-| 15 | `nb25_nsduh_one_psu` | First version of the NSDUH one-PSU-per-stratum design (now in nb27). |
-| 16 | `nb26_singleton_check` | Read-only diagnostic: share of single-PSU strata in every split; naive vs Rao–Wu vs linearised standard errors; Korn–Graubard size with and without merged strata (S4). |
-| 17 | `nb27_review2_rerun` | **Rerun of everything that uses a design-based variance or the simulation**, with single-PSU strata merged: all coverage results (Table 3, Table 4, S9, S11, Table S16; checks P1, P2, R3, K1–K3); Korn–Graubard code check with unequal weights (S9); DAT-split with the skip rule (S7); matched coverage (Table S14); exact reference bill (S12, Table S19); own-floor counts (Table S6); paired model comparisons (Table S23; checks F3, T2, T3). |
-| 18 | `nb28_bill_bootstrap_fixed` | Bootstrap of the bill with a fixed game (same floors and effective sizes in every replicate): intervals, check B1, Monte Carlo vs sampling error (Section 5.4, S12, Table S17). |
-| 19 | `nb29_conformal_risk_control` | Group-wise conformal risk control (unweighted, as published) and a weighted analogue, on the same draws as Table 3 and on the held-out sets (Table 3, Table 1, S9). |
-
-**Which results are current.** Every result in the paper that uses a survey bootstrap, a design-based variance or
-the coverage simulation comes from `nb27`–`nb29`. The earlier notebooks `nb17`, `nb19` (coverage part), `nb20`,
-`nb21`, `nb22` (simulation part) and `nb25` computed the same kinds of results with the original bootstrap and are
-kept so that every step is visible.
-
-The pre-specified success criteria of each analysis are written in the first cell of its notebook. All checks and
-their outcomes are listed in Table S10 of the supplement.
-
----
-
-## 5. Survey design: single-PSU strata
-
-The data are split at random over PSUs (not stratified). NSDUH has two PSUs per stratum, so after a split most
-strata keep only one PSU in a given part (87–93% of the strata in the NSDUH validation sets; `nb26`). A single-PSU
-stratum adds no variance to a within-stratum bootstrap or a linearised variance, so the standard errors would be
-too small.
-
-`safsbench.py` therefore provides:
-
-- `collapse_strata(stratum, cluster)`: merges each single-PSU stratum with the next stratum (collapsed strata);
-- `lin_var_ratio(num_w, den_w, stratum, cluster)`: Taylor-linearised PSU-within-stratum variance of a weighted
-  ratio, computed over the whole sample with zeros for non-members (domain estimation);
-- `ClusterBootstrap(D, idx, seed)`: Rao–Wu rescaling bootstrap on collapsed strata (the default). In each stratum,
-  n_h − 1 PSUs are drawn with replacement and weighted by n_h / (n_h − 1).
-
-`ClusterBootstrap(..., method='naive')`, or the environment variable `SAFS_BOOT=naive`, gives the original version
-(n_h PSUs drawn within the original strata). It is kept only so that the saved outputs of `nb7`–`nb23` can be
-reproduced exactly; it should not be used for new analyses.
-
----
-
-## 6. Key definitions used in the code
-
-- **τ = 0.70**: the sensitivity floor; **δ = 0.05**: the error level of the one-sided bound.
-- **V0–V3**: threshold rules. V0 equal point estimates; V1 empirical floor (no bound); V2 bound at the raw count;
-  V3 bound at the Kish effective size (the paper's rule); V3s uses δ/K for all groups at once.
-- **DAT**: deployment-aware tightening of V3 under union deployment (a person is flagged at the lowest threshold of
-  their groups). DAT-split: split start on half A, adaptive correction on half B.
-- **Own floor**: a group gets its own floor only if it has at least 10 depressed validation members.
-- **Shapley bill**: v(S) = false alarms per 10,000 adults on a test set when the floors in S (plus one overall floor)
-  are fitted on validation data. Estimated with antithetic permutations; the monotone reference game (fixed V3
-  thresholds) is also computed exactly.
-
----
-
-## 7. Citation
-
-If you use this code, please cite the paper (citation will be added after publication).
-
-## 8. License
-
-MIT License (see `LICENSE`).
+## Reproducibility notes
+- **Seeds.** The main pipeline uses seed 42 in every phase, including the bootstrap. The repeated-split experiment uses seeds 100 to 109 (RF, MLP) and 100 to 104 (LR, XGBoost); each scarcity level has its own stratified 80/20 split.
+- **Bootstrap intervals.** The 95% intervals of the primary ESI come from resampling the test patients' SHAP arrays: 50 resamples for RF, LR and XGBoost (`phase4_framework.py`) and 200 for the MLP (`phase4b_mlp_bootstrap.py`). They reflect test-patient sampling only, not retraining variation.
+- **Retraining changes the explanations.** `noise_floor.py` retrains each model six times on identical S1 data with different seeds (model and SMOTE). The mean pairwise agreement of the SHAP rankings was 0.987 (LR), 0.970 (XGBoost), 0.944 (RF) and 0.860 (MLP), so another seed gives values close to, but not identical with, the reported ones.
+- **KernelExplainer.** The MLP's SHAP values use KernelExplainer: 100 sampled coalitions on 200 patients in the main run, and the exact computation on 300 patients in the repeated and fixed-patient experiments. `mlp_kernelshap_check.py` measures the effect: on the same 200 patients the primary-run MLP ESI changed from 0.659 to 0.655 with exact values, and with exact values on 500 patients the MLP's ESI varied from 0.643 to 0.754 across ten patient draws (mean 0.701, SD 0.035).
+- **Hyperparameters** were fixed, not tuned, in the main analysis (tuning is a separate experiment in `defense_experiments.py`).
+- **ESI bands.** The HIGH (0.85) and LOW (0.70) ESI bands are descriptive, not validated clinical limits.
+- **What was tested.** From a clean download of this repository, `make_fig1_paper.py`, `make_fig_esi_trajectory.py` and `make_fig_drift.py` (run with `--base reference_outputs`) and `phase1_preprocessing.py` reproduced the paper's tables and figures. `mlp_kernelshap_check.py` was also rerun in a fresh environment built from `requirements_experiments.txt` (Python 3.12). The full pipeline (phases 2 to 6) and `requirements_figures.txt` were not retested.
