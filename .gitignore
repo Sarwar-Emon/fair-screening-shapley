@@ -1,0 +1,18 @@
+# results and checkpoints (large; regenerate with the notebooks)
+outputs_*/
+*_done.ipynb
+*.pkl
+*log*.txt
+results_*.zip
+# survey data (download from the agencies)
+*.tsv
+*.xpt
+*.XPT
+data/
+NSDUH-*.zip
+adult*csv.zip
+LLCP*.zip
+# Python / Jupyter / macOS
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

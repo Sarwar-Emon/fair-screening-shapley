@@ -1,0 +1,12 @@
+Environment used for all runs (macOS, Anaconda):
+Python 3.12.7
+numpy 2.5.4
+pandas 3.1.0
+scipy 1.18.1
+scikit-learn 1.9.1
+xgboost 3.2.0
+lightgbm 4.7.0
+joblib 1.6.0
+
+Note: with numpy 2.x, older builds of the optional packages numexpr and bottleneck print "compiled using NumPy 1.x"
+warnings when pandas is imported. pandas then runs without them; results are not affected.
