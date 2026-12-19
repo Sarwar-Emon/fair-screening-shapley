@@ -89,19 +89,19 @@ later notebook reads. All later notebooks keep the model scores fixed, except `n
 | 2 | `run_final.sh` → `nb12_add_models`, `nb6` (BRFSS without access items; extra random splits), `nb7b_group_thresholds`, `nb10_guaranteed_screening`, `nb11_deployment_aware` | Extra baselines (MLP, linear SVM, voting); held-out checks of rules V0–V3 (checks F1, F2; Table 3, held-out column); deployment-aware tightening DAT (checks T1–T3). |
 | 3 | `nb8_review_analyses`, `nb9_shrinkage` | Uncertainty-aware and shrinkage thresholds (extensions that failed; Table S24). |
 | 4 | `nb13_cost_curve` | Cost curves for τ = 0.50–0.85 and matched sensitivity (Figure S2). |
-| 5 | `nb14_guarantee_aware`, `nb15_price_explanation_expert` | Guarantee-aware stacking and a specialist model (failed extensions, Table S24); "who is missed" (S15). |
-| 6 | `nb16_shapley_price` | The Shapley bill (Section 5.4, Figure 1) and the standalone-cost split into base rate / ranking / remainder (S13, Figure S1). |
+| 5 | `nb14_guarantee_aware`, `nb15_price_explanation_expert` | Guarantee-aware stacking and a specialist model (checks G1–G3, E1–E2; failed extensions, Table S24); "who is missed" (S15). |
+| 6 | `nb16_shapley_price` | The Shapley bill (Section 5.4, Figure 1; checks C1, C2, H1, H2) and the standalone-cost split into base rate / ranking / remainder (S13, Figure S1). |
 | 7 | `nb17_reviewer_checks` | First coverage simulation, DAT order and convergence (S7), Shapley convergence (S12). |
-| 8 | `nb18_owen_bootstrap` | Owen bill with intersectional floors (Section 5.5, Figure 2, S14). |
+| 8 | `nb18_owen_bootstrap` | Owen bill with intersectional floors (Section 5.5, Figure 2, S14; checks I1, I2). |
 | 9 | `nb19_robustness` | Six ways to organise the groups (S14, check R1); synthetic check of the base-rate / ranking split (S13, check R2). |
 | 10 | `nb20_uncertifiable` | First version of the uncertifiable-group analysis (now in nb27). |
 | 11 | `nb21_paired_mc` | First version of the paired cost split (now in nb27). |
 | 12 | `nb22_review_fixed_scores` | Data description (S1–S4); screening metrics (Table 2, Tables S20–S22); SAFS ablations (Table S8); monotone reference bill and five DAT orders (Tables S18–S19, checks M1, M2). |
-| 13 | `nb23_review_refit` | Reweighting rounds (Table S9); coverage with the model refitted in every replicate (check PIPE, S9). |
+| 13 | `nb23_review_refit` | Reweighting rounds (Table S9); coverage with the model refitted in every replicate (Table S15, check PIPE). |
 | 14 | `nb24_access_items` | BRFSS with vs without access-to-care predictors (Table S2). |
 | 15 | `nb25_nsduh_one_psu` | First version of the NSDUH one-PSU-per-stratum design (now in nb27). |
 | 16 | `nb26_singleton_check` | Read-only diagnostic: share of single-PSU strata in every split; naive vs Rao–Wu vs linearised standard errors; Korn–Graubard size with and without merged strata (S4). |
-| 17 | `nb27_review2_rerun` | **Rerun of everything that uses a design-based variance or the simulation**, with single-PSU strata merged: all coverage results (Table 3, Table 4, S9, S11, Table S16; checks P1, P2, R3, K1–K3); Korn–Graubard code check with unequal weights (S9); DAT-split with the skip rule (S7); matched coverage (Table S14); exact reference bill (S12, Table S19); own-floor counts (Table S6); paired model comparisons (Table S23; checks F3, T2, T3). |
+| 17 | `nb27_review2_rerun` | **Rerun of everything that uses a design-based variance or the simulation**, with single-PSU strata merged: all coverage results (Table 3, Table 4, Tables S12–S13, S11, Table S16; checks P1, P2, R3, K1–K3); Korn–Graubard code check with unequal weights (S9); DAT-split with the skip rule (S7); matched coverage (Table S14); exact reference bill (S12, Table S19); own-floor counts (Table S6); paired model comparisons (Table S23; checks F3, T2, T3). |
 | 18 | `nb28_bill_bootstrap_fixed` | Bootstrap of the bill with a fixed game (same floors and effective sizes in every replicate): intervals, check B1, Monte Carlo vs sampling error (Section 5.4, S12, Table S17). |
 | 19 | `nb29_conformal_risk_control` | Group-wise conformal risk control (unweighted, as published) and a weighted analogue, on the same draws as Table 3 and on the held-out sets (Table 3, Table 1, S9). |
 
@@ -141,8 +141,10 @@ reproduced exactly; it should not be used for new analyses.
 - **τ = 0.70**: the sensitivity floor; **δ = 0.05**: the error level of the one-sided bound.
 - **V0–V3**: threshold rules. V0 equal point estimates; V1 empirical floor (no bound); V2 bound at the raw count;
   V3 bound at the Kish effective size (the paper's rule); V3s uses δ/K for all groups at once.
-- **DAT**: deployment-aware tightening of V3 under union deployment (a person is flagged at the lowest threshold of
-  their groups). DAT-split: split start on half A, adaptive correction on half B.
+- **CRC**: group-wise conformal risk control (unweighted, as published); **CRC-w**: an exploratory weighted analogue.
+- **DAT**: deployment-aware tightening under union deployment (a person is flagged at the lowest threshold of
+  their groups). DAT-full: V3 tightened by DAT; DAT-simul: V3s tightened by DAT; DAT-split: split start on half A,
+  adaptive correction on half B.
 - **Own floor**: a group gets its own floor only if it has at least 10 depressed validation members.
 - **Shapley bill**: v(S) = false alarms per 10,000 adults on a test set when the floors in S (plus one overall floor)
   are fitted on validation data. Estimated with antithetic permutations; the monotone reference game (fixed V3
