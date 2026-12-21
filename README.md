@@ -80,7 +80,7 @@ PROJECT_DIR="$(pwd -P)" jupyter nbconvert --to notebook --execute NB.ipynb --out
 ## 4. Run order and where each result appears
 
 Steps 1–2 must run first: they train the models and save the predictions (5 seeds × 2 experiments) that every
-later notebook reads. All later notebooks keep the model scores fixed, except `nb23`, which refits SAFS.
+later notebook reads. All later notebooks keep the model scores fixed, except `nb23` (reweighting rounds) and `nb30` (coverage with the model refitted in every replicate), which refit SAFS.
 
 | Step | Notebook | What it does → where it appears in the paper / supplement |
 |---|---|---|
