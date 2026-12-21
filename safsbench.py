@@ -653,7 +653,11 @@ class SAFS:
         self.use_views, self.use_band, self.fair_groups = use_views, use_band, list(fair_groups)
         self.iters, self.cap = iters, cap
 
-    def _w(self, D, idx): return wnorm(D.w(idx)) if self.weighted else np.ones(len(idx))
+    def _w(self, D, idx):
+        w = D.w(idx) if self.weighted else np.ones(len(idx))
+        wm = getattr(self, 'wmult_', None)               # optional per-row multipliers (e.g. Rao-Wu bootstrap)
+        if wm is not None: w = w * wm[idx]
+        return wnorm(w)
 
     def _fit_one(self, D, idx):
         X, y, w = D.Xf(idx), D.y(idx), self._w(D, idx)
@@ -718,7 +722,15 @@ class SAFS:
         self.fair_w = f
         return self
 
-    def fit(self, D, idx): return self.fit_base(D, idx).fit_meta(D, idx)
+    def fit(self, D, idx, wmult=None):
+        """Fit on rows idx. wmult (optional, same length as idx): non-negative per-row weight multipliers, used as
+        training weights together with the survey weights (e.g. fractional Rao-Wu bootstrap multipliers; they must
+        not be rounded). Rows with multiplier 0 should be left out of idx."""
+        if wmult is None: self.wmult_ = None
+        else:
+            wmult = np.asarray(wmult, float); assert len(wmult) == len(idx) and (wmult > 0).all()
+            self.wmult_ = np.zeros(len(D.meta)); self.wmult_[idx] = wmult
+        return self.fit_base(D, idx).fit_meta(D, idx)
 
     def variant(self, D, **kw):
         """Re-use this model's level-0 (already cross-fitted) and refit only the meta-model with other settings.

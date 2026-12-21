@@ -22,10 +22,10 @@ weights, strata and PSUs.
 | File | What it is |
 |---|---|
 | `safsbench.py` | Shared module: data loaders (outcomes, predictors, groups, splits), all models including SAFS, metrics, survey bootstrap, linearised variance, Holm correction. Every notebook imports it. |
-| `nb6_*.ipynb` … `nb29_*.ipynb` | The analysis notebooks, in run order (Section 4). `nb6b_fairgbm_colab` is an optional FairGBM baseline for Google Colab (not used in the paper). |
+| `nb6_*.ipynb` … `nb30_*.ipynb` | The analysis notebooks, in run order (Section 4). `nb6b_fairgbm_colab` is an optional FairGBM baseline for Google Colab (not used in the paper). |
 | `run_all.sh` | Step 1: trains all models on the three surveys and evaluates them. |
 | `run_final.sh` | Step 2: extra baselines, BRFSS without access items, extra random splits, held-out floor checks. |
-| `run_review2.sh` | Steps 16–19: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control. |
+| `run_review2.sh` | Steps 16–20: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control, refitting experiment. |
 | `requirements.txt`, `versions.txt` | Python packages and the exact versions used. |
 
 The survey data files are **not** included (see Section 2). Results are written to `outputs_nbXX/` folders, which
@@ -97,17 +97,18 @@ later notebook reads. All later notebooks keep the model scores fixed, except `n
 | 10 | `nb20_uncertifiable` | First version of the uncertifiable-group analysis (now in nb27). |
 | 11 | `nb21_paired_mc` | First version of the paired cost split (now in nb27). |
 | 12 | `nb22_review_fixed_scores` | Data description (S1–S4); screening metrics (Table 2, Tables S20–S22); SAFS ablations (Table S8); monotone reference bill and five DAT orders (Tables S18–S19, checks M1, M2). |
-| 13 | `nb23_review_refit` | Reweighting rounds (Table S9); coverage with the model refitted in every replicate (Table S15, check PIPE). |
+| 13 | `nb23_review_refit` | Reweighting rounds (Table S9). Its Part P (model refitted in every replicate) is superseded by `nb30`. |
 | 14 | `nb24_access_items` | BRFSS with vs without access-to-care predictors (Table S2). |
 | 15 | `nb25_nsduh_one_psu` | First version of the NSDUH one-PSU-per-stratum design (now in nb27). |
 | 16 | `nb26_singleton_check` | Read-only diagnostic: share of single-PSU strata in every split; naive vs Rao–Wu vs linearised standard errors; Korn–Graubard size with and without merged strata (S4). |
 | 17 | `nb27_review2_rerun` | **Rerun of everything that uses a design-based variance or the simulation**, with single-PSU strata merged: all coverage results (Table 3, Table 4, Tables S12–S13, S11, Table S16; checks P1, P2, R3, K1–K3); Korn–Graubard code check with unequal weights (S9); DAT-split with the skip rule (S7); matched coverage (Table S14); exact reference bill (S12, Table S19); own-floor counts (Table S6); paired model comparisons (Table S23; checks F3, T2, T3). |
 | 18 | `nb28_bill_bootstrap_fixed` | Bootstrap of the bill with a fixed game (same floors and effective sizes in every replicate): intervals, check B1, Monte Carlo vs sampling error (Section 5.4, S12, Table S17). |
 | 19 | `nb29_conformal_risk_control` | Group-wise conformal risk control (unweighted, as published) and a weighted analogue, on the same draws as Table 3 and on the held-out sets (Table 3, Table 1, S9). |
+| 20 | `nb30_refit_pipeline_corrected` | Coverage with the model refitted in every replicate (Table S15, check PIPE), using the merged-strata Rao–Wu bootstrap with its fractional multipliers kept as training weights. |
 
 **Which results are current.** Every result in the paper that uses a survey bootstrap, a design-based variance or
-the coverage simulation comes from `nb27`–`nb29`. The earlier notebooks `nb17`, `nb19` (coverage part), `nb20`,
-`nb21`, `nb22` (simulation part) and `nb25` computed the same kinds of results with the original bootstrap and are
+the coverage simulation comes from `nb27`–`nb30`. The earlier notebooks `nb17`, `nb19` (coverage part), `nb20`,
+`nb21`, `nb22` (simulation part), `nb23` (Part P) and `nb25` computed the same kinds of results with the original bootstrap and are
 kept so that every step is visible.
 
 The pre-specified success criteria of each analysis are written in the first cell of its notebook. All checks and
@@ -133,6 +134,10 @@ too small.
 `ClusterBootstrap(..., method='naive')`, or the environment variable `SAFS_BOOT=naive`, gives the original version
 (n_h PSUs drawn within the original strata). It is kept only so that the saved outputs of `nb7`–`nb23` can be
 reproduced exactly; it should not be used for new analyses.
+
+Rao–Wu multipliers are fractional (for example n_h/(n_h − 1) = 1.5 in a stratum with three PSUs), so they must not be
+rounded. To refit a model on a bootstrap replicate, pass them as training weights: `SAFS(seed).fit(D, idx, wmult=m)`,
+where `idx` are the rows with a positive multiplier and `m` their multipliers (`nb30`).
 
 ---
 
