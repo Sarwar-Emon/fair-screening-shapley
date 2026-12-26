@@ -1,7 +1,7 @@
 # The Cost of Fair Depression Screening — code
 
 Code for the paper **"The Cost of Fair Depression Screening: Survey-Weighted Sensitivity Floors and Shapley
-Attribution of the Extra False Alarms"** (Sayem Sarwar, Xiaoli Huan, Majharul Islam Shanto and Bernard Chen, Troy University; under review).
+Attribution of the Extra False Alarms"** (Sayem Sarwar, Xiaoli Huan, Majharul Islam Shanto and Bernard Chen, Troy University; manuscript in preparation).
 
 The paper asks two questions:
 
