@@ -1,0 +1,8 @@
+dataset,test,time test,clear violation rate,T1 (<= 5%),FA saved vs V3,"T2 (fewer FA than V3, Holm)",FA vs XGB (w),"T3 (SAFS cheaper than XGB, Holm)"
+brfss,test_2024,False,0.0,True,-332.87114055212214,True,-117.17341184372617,True
+brfss,test_2025,True,0.013333333333333334,True,-339.11732413939217,True,-114.73194506336995,True
+nhis,test_2019_2022,False,0.013333333333333334,True,-424.7403974796689,True,-219.55835888145566,True
+nhis,test_2025,True,0.0,True,-337.4145180852611,True,-78.39930912095679,True
+nsduh,test_2021_2024,False,0.0,True,-419.0597709343592,True,-383.25219174776885,True
+nsduh,test_2024,True,0.0,True,-373.78088155161277,True,-212.90851312953146,True
+nsduh,test_2025,True,0.0,True,-417.1010632459329,True,-327.3625203247475,True

@@ -1,0 +1,8 @@
+dataset,test,1. non-inferior vs SAFS+group (CI low > -0.02),2. smaller generalization shift,3. not worse than XGB+group (Holm),worst-group diff vs SAFS+group
+brfss,test_2024,True,False,True,0.011922436611048859
+brfss,test_2025,False,True,True,-0.017038782004843656
+nhis,test_2019_2022,True,True,True,0.00904969305776171
+nhis,test_2025,True,True,True,0.04022077945919955
+nsduh,test_2021_2024,True,True,True,0.018288927389552012
+nsduh,test_2024,True,False,True,0.0095455750384692
+nsduh,test_2025,True,False,True,0.028288289642831033

@@ -1,0 +1,8 @@
+dataset,test,AUROC: non-inferior (CI low > -0.01),AUROC: superior (CI low > 0),worst_group_sens: non-inferior (CI low > -0.02),worst_group_sens: superior (CI low > 0),sens: non-inferior (CI low > -0.05),sens: superior (CI low > 0)
+brfss,test_2024,10/11,3/11,13/13,10/13,4/13,2/13
+brfss,test_2025,11/11,4/11,11/13,10/13,9/13,2/13
+nhis,test_2019_2022,11/11,6/11,3/13,2/13,13/13,2/13
+nhis,test_2025,11/11,7/11,1/13,1/13,13/13,2/13
+nsduh,test_2021_2024,11/11,3/11,13/13,12/13,5/13,3/13
+nsduh,test_2024,11/11,7/11,12/13,12/13,5/13,3/13
+nsduh,test_2025,10/11,5/11,10/13,10/13,4/13,1/13

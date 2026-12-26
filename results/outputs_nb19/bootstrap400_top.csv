@@ -1,0 +1,21 @@
+dataset,kind,name,on top
+brfss,family,g_racexsex,0.97
+brfss,family,g_agexsex,0.03
+brfss,group,g_sex=Male,0.4325
+brfss,group,g_age=65+,0.3225
+brfss,group,g_race=Asian,0.2375
+brfss,group,g_pov=>=$50k,0.005
+brfss,group,g_race=Hispanic,0.0025
+nhis,family,g_agexsex,0.705
+nhis,family,g_race,0.17
+nhis,family,g_racexsex,0.125
+nhis,group,g_race=Asian,0.535
+nhis,group,g_pov=>2x poverty,0.2825
+nhis,group,g_sex=Male,0.0825
+nhis,group,g_age=26-34,0.0375
+nhis,group,g_age=35-49,0.03
+nhis,group,g_race=Other,0.025
+nhis,group,g_race=Hispanic,0.005
+nhis,group,g_age=65+,0.0025
+nsduh,family,g_agexsex,1.0
+nsduh,group,g_age=65+,1.0

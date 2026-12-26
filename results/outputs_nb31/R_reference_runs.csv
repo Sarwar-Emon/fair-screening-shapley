@@ -1,0 +1,4 @@
+dataset,seed,exp,test,validation adults,test adults,floors (players),mean validation multiplier,mean test multiplier,share non-integer multipliers (validation)
+nsduh,42,A_random_2021_2024,test_2021_2024,30345,34072,15,1.0001609820398747,0.9996026062455976,0.0
+nhis,42,A_random_2019_2022,test_2019_2022,9099,11641,15,1.000441170275122,1.0000344114194082,0.3967271128695461
+brfss,42,A_random_2024,test_2024,30000,89390,15,1.0,1.0,0.613988

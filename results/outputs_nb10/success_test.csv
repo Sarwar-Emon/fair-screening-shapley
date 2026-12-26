@@ -1,0 +1,8 @@
+dataset,test,random split,V3 clear violation rate,V1 clear violation rate,"S1 (<= 5%, random splits)",S2 (V3 < V1),S3 SAFS cheaper than XGB (w)
+brfss,test_2024,True,0.0,0.0,True,True,True
+brfss,test_2025,False,0.0,0.032,,True,True
+nhis,test_2019_2022,True,0.0,0.018666666666666668,True,True,True
+nhis,test_2025,False,0.0,0.014666666666666666,,True,True
+nsduh,test_2021_2024,True,0.0,0.009333333333333334,True,True,True
+nsduh,test_2024,False,0.0,0.0,,True,True
+nsduh,test_2025,False,0.0,0.0,,True,True

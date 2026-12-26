@@ -1,5 +1,5 @@
 # results and checkpoints (large; regenerate with the notebooks)
-outputs_*/
+/outputs_*/
 *_done.ipynb
 *.pkl
 *log*.txt

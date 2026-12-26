@@ -1,0 +1,31 @@
+dataset,seed,exp,expert group
+nsduh,42,A_random_2021_2024,g_age=65+
+nsduh,42,B_temporal,g_age=26-34
+nsduh,43,A_random_2021_2024,g_age=65+
+nsduh,43,B_temporal,g_sex=Male
+nsduh,44,A_random_2021_2024,g_sex=Male
+nsduh,44,B_temporal,g_age=65+
+nsduh,45,A_random_2021_2024,g_age=65+
+nsduh,45,B_temporal,g_race=Asian
+nsduh,46,A_random_2021_2024,g_age=65+
+nsduh,46,B_temporal,g_age=65+
+nhis,42,A_random_2019_2022,g_pov=>2x poverty
+nhis,42,B_temporal,g_pov=>2x poverty
+nhis,43,A_random_2019_2022,g_race=Black
+nhis,43,B_temporal,g_pov=>2x poverty
+nhis,44,A_random_2019_2022,g_pov=>2x poverty
+nhis,44,B_temporal,g_age=65+
+nhis,45,A_random_2019_2022,g_age=18-25
+nhis,45,B_temporal,g_pov=>2x poverty
+nhis,46,A_random_2019_2022,g_pov=>2x poverty
+nhis,46,B_temporal,g_race=Hispanic
+brfss,42,A_random_2024,g_age=65+
+brfss,42,B_temporal,g_pov=>=$50k
+brfss,43,A_random_2024,g_age=65+
+brfss,43,B_temporal,g_pov=>=$50k
+brfss,44,A_random_2024,g_sex=Male
+brfss,44,B_temporal,g_sex=Male
+brfss,45,A_random_2024,g_pov=>=$50k
+brfss,45,B_temporal,g_sex=Male
+brfss,46,A_random_2024,g_pov=>=$50k
+brfss,46,B_temporal,g_pov=>=$50k

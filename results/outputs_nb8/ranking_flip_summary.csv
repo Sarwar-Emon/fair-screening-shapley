@@ -1,0 +1,17 @@
+scoring,metric,pairs,flips,real_flips,flip %,real flip %
+measure,AUROC,546,34,5,6.2,0.9
+measure,g_age_gap,735,70,8,9.5,1.1
+measure,g_pov_gap,735,77,1,10.5,0.1
+measure,g_race_gap,735,106,1,14.4,0.1
+measure,g_sex_gap,735,67,3,9.1,0.4
+measure,max_fpr_gap,735,68,13,9.3,1.8
+measure,max_tpr_gap,735,74,8,10.1,1.1
+measure,worst_group_sens,735,79,10,10.7,1.4
+naive,AUROC,546,34,5,6.2,0.9
+naive,g_age_gap,735,78,8,10.6,1.1
+naive,g_pov_gap,735,109,7,14.8,1.0
+naive,g_race_gap,735,106,4,14.4,0.5
+naive,g_sex_gap,735,106,21,14.4,2.9
+naive,max_fpr_gap,735,74,15,10.1,2.0
+naive,max_tpr_gap,735,88,8,12.0,1.1
+naive,worst_group_sens,735,84,10,11.4,1.4

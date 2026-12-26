@@ -1,0 +1,1366 @@
+dataset,test,exp,seed,base,variant,FA per 10k
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),V3,4235.992756477713
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),DAT-full,3815.7778615754055
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),DAT-split,4588.803531190537
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),V3,4765.539317042041
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),DAT-full,4154.929160652035
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),DAT-split,4966.582000400735
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,V3,4473.832461166055
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,DAT-full,4047.4892179308854
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,DAT-split,4612.2353768411485
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),V3,4539.171172619549
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),DAT-full,4184.3068085255
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),DAT-split,4548.806955622197
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),V3,4889.9557006796385
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),DAT-full,4346.902309200715
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),DAT-split,4910.007948876687
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),V3,4569.184436324295
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),DAT-full,4011.883382751233
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),DAT-split,4824.269111905256
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),V3,4522.546851636171
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),DAT-full,4084.0937127090947
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),DAT-split,4876.132405349823
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),V3,4985.074564133633
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),DAT-full,4478.753640642238
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),DAT-split,5118.267863569918
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),V3,4562.914168929672
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),DAT-full,4038.714813849914
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),DAT-split,4717.206800178231
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,V3,4965.276880584504
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,DAT-full,4429.645500077485
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,DAT-split,4937.589968961182
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),V3,4407.870792075456
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),DAT-full,4017.4263125699017
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),DAT-split,4744.763162137949
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),V3,4531.222148473753
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),DAT-full,3997.802259739451
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),DAT-split,4839.195606190054
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),V3,4649.263712162538
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),DAT-full,4120.650540106895
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),DAT-split,4939.830689640189
+nsduh,test_2024,B_temporal,42,SAFS (ours),V3,5545.514389038453
+nsduh,test_2024,B_temporal,42,SAFS (ours),DAT-full,5055.0200615878275
+nsduh,test_2024,B_temporal,42,SAFS (ours),DAT-split,5432.140777356608
+nsduh,test_2025,B_temporal,42,SAFS (ours),V3,6962.1938924968445
+nsduh,test_2025,B_temporal,42,SAFS (ours),DAT-full,6420.245825991869
+nsduh,test_2025,B_temporal,42,SAFS (ours),DAT-split,6830.710056982431
+nsduh,test_2024,B_temporal,42,XGB (w),V3,5480.388946002174
+nsduh,test_2024,B_temporal,42,XGB (w),DAT-full,4952.68811298025
+nsduh,test_2024,B_temporal,42,XGB (w),DAT-split,5727.50700986929
+nsduh,test_2025,B_temporal,42,XGB (w),V3,6981.488095887936
+nsduh,test_2025,B_temporal,42,XGB (w),DAT-full,6462.82781443384
+nsduh,test_2025,B_temporal,42,XGB (w),DAT-split,7086.761844451827
+nsduh,test_2024,B_temporal,42,XGB no weights,V3,5305.147135420112
+nsduh,test_2024,B_temporal,42,XGB no weights,DAT-full,4733.365533127243
+nsduh,test_2024,B_temporal,42,XGB no weights,DAT-split,5802.9373297375305
+nsduh,test_2025,B_temporal,42,XGB no weights,V3,7180.332562957579
+nsduh,test_2025,B_temporal,42,XGB no weights,DAT-full,6533.502841925532
+nsduh,test_2025,B_temporal,42,XGB no weights,DAT-split,7312.7527181523365
+nsduh,test_2024,B_temporal,42,XGB tuned (w),V3,5439.488675295175
+nsduh,test_2024,B_temporal,42,XGB tuned (w),DAT-full,4909.413065636778
+nsduh,test_2024,B_temporal,42,XGB tuned (w),DAT-split,5684.256859340262
+nsduh,test_2025,B_temporal,42,XGB tuned (w),V3,7218.988462240634
+nsduh,test_2025,B_temporal,42,XGB tuned (w),DAT-full,6712.814044692808
+nsduh,test_2025,B_temporal,42,XGB tuned (w),DAT-split,7413.711724468948
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),V3,5559.803459633328
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),DAT-full,4985.103459457323
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),DAT-split,5611.037343262764
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),V3,7068.417496101037
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,6458.621373572365
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,7030.348116349684
+nsduh,test_2024,B_temporal,42,LR (w),V3,5393.7867906447445
+nsduh,test_2024,B_temporal,42,LR (w),DAT-full,4899.590202779498
+nsduh,test_2024,B_temporal,42,LR (w),DAT-split,5763.4023685302855
+nsduh,test_2025,B_temporal,42,LR (w),V3,6333.01210848818
+nsduh,test_2025,B_temporal,42,LR (w),DAT-full,5791.168529004366
+nsduh,test_2025,B_temporal,42,LR (w),DAT-split,6653.708963673226
+nsduh,test_2024,B_temporal,42,RF (w),V3,5816.441712832375
+nsduh,test_2024,B_temporal,42,RF (w),DAT-full,5352.3498519154655
+nsduh,test_2024,B_temporal,42,RF (w),DAT-split,5857.5546167851435
+nsduh,test_2025,B_temporal,42,RF (w),V3,7150.565256500486
+nsduh,test_2025,B_temporal,42,RF (w),DAT-full,6682.344011328447
+nsduh,test_2025,B_temporal,42,RF (w),DAT-split,7253.192566130256
+nsduh,test_2024,B_temporal,42,LightGBM (w),V3,6053.25239534781
+nsduh,test_2024,B_temporal,42,LightGBM (w),DAT-full,5452.123093436212
+nsduh,test_2024,B_temporal,42,LightGBM (w),DAT-split,6070.507015465495
+nsduh,test_2025,B_temporal,42,LightGBM (w),V3,7519.929257866547
+nsduh,test_2025,B_temporal,42,LightGBM (w),DAT-full,6892.306406895438
+nsduh,test_2025,B_temporal,42,LightGBM (w),DAT-split,7540.309989757493
+nsduh,test_2024,B_temporal,42,Stacking (w),V3,5604.160642147041
+nsduh,test_2024,B_temporal,42,Stacking (w),DAT-full,5092.966026384083
+nsduh,test_2024,B_temporal,42,Stacking (w),DAT-split,5430.851315783534
+nsduh,test_2025,B_temporal,42,Stacking (w),V3,6911.2137882052575
+nsduh,test_2025,B_temporal,42,Stacking (w),DAT-full,6383.275865311171
+nsduh,test_2025,B_temporal,42,Stacking (w),DAT-split,6672.355800202528
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,V3,5727.301509146889
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,DAT-full,5186.30830555473
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,DAT-split,5762.942769633156
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,V3,7201.766846407828
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,6632.052142123159
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,7237.86371870861
+nsduh,test_2024,B_temporal,42,MLP (w),V3,5082.0509729725
+nsduh,test_2024,B_temporal,42,MLP (w),DAT-full,4566.262952056968
+nsduh,test_2024,B_temporal,42,MLP (w),DAT-split,5507.0452596168725
+nsduh,test_2025,B_temporal,42,MLP (w),V3,6435.035513693855
+nsduh,test_2025,B_temporal,42,MLP (w),DAT-full,5903.337547902802
+nsduh,test_2025,B_temporal,42,MLP (w),DAT-split,6790.679340517777
+nsduh,test_2024,B_temporal,42,Linear SVM (w),V3,5397.6440689616575
+nsduh,test_2024,B_temporal,42,Linear SVM (w),DAT-full,4958.845411872974
+nsduh,test_2024,B_temporal,42,Linear SVM (w),DAT-split,5783.6593242558565
+nsduh,test_2025,B_temporal,42,Linear SVM (w),V3,6436.502641345293
+nsduh,test_2025,B_temporal,42,Linear SVM (w),DAT-full,5969.26578421533
+nsduh,test_2025,B_temporal,42,Linear SVM (w),DAT-split,6719.696376690543
+nsduh,test_2024,B_temporal,42,Voting (w),V3,5746.067442284347
+nsduh,test_2024,B_temporal,42,Voting (w),DAT-full,5128.466964519551
+nsduh,test_2024,B_temporal,42,Voting (w),DAT-split,5513.31464326972
+nsduh,test_2025,B_temporal,42,Voting (w),V3,7149.721496620558
+nsduh,test_2025,B_temporal,42,Voting (w),DAT-full,6465.453493825207
+nsduh,test_2025,B_temporal,42,Voting (w),DAT-split,6873.718669227783
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),V3,4567.8198333473465
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),DAT-full,4137.842081661108
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),DAT-split,4995.551693983987
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),V3,5334.069366969672
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),DAT-full,4859.7759961899565
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),DAT-split,5330.841975801217
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,V3,4420.190529930507
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,DAT-full,4016.378429988359
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,DAT-split,4635.954287910488
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),V3,4680.500573712339
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),DAT-full,4274.54052182801
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),DAT-split,5008.069637008102
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),V3,5228.704576535872
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),DAT-full,4778.044966036546
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),DAT-split,5311.534868304546
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),V3,4683.407993488053
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),DAT-full,4054.102555138112
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),DAT-split,5104.522586379248
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),V3,4861.716667403186
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),DAT-full,4456.75444302989
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),DAT-split,5314.927152045815
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),V3,5068.352844043004
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),DAT-full,4552.355553541641
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),DAT-split,5585.300228430287
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),V3,4565.258159629046
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),DAT-full,4130.550538653256
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),DAT-split,5060.727743408265
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,V3,5048.808916357898
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,DAT-full,4653.528830835082
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,DAT-split,5352.121824154713
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),V3,5064.912614963066
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),DAT-full,4601.741551309188
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),DAT-split,5225.811291123659
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),V3,4651.066860722013
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),DAT-full,4108.160714512872
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),DAT-split,5063.057245750499
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),V3,4716.920870605089
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),DAT-full,4289.633034568345
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),DAT-split,5169.6790367569165
+nsduh,test_2024,B_temporal,43,SAFS (ours),V3,4847.26758648031
+nsduh,test_2024,B_temporal,43,SAFS (ours),DAT-full,4627.471693708749
+nsduh,test_2024,B_temporal,43,SAFS (ours),DAT-split,6043.966738350413
+nsduh,test_2025,B_temporal,43,SAFS (ours),V3,6435.025648288099
+nsduh,test_2025,B_temporal,43,SAFS (ours),DAT-full,6182.030502894399
+nsduh,test_2025,B_temporal,43,SAFS (ours),DAT-split,7394.49596395327
+nsduh,test_2024,B_temporal,43,XGB (w),V3,5174.6589935253105
+nsduh,test_2024,B_temporal,43,XGB (w),DAT-full,4786.787537687805
+nsduh,test_2024,B_temporal,43,XGB (w),DAT-split,6198.447753133694
+nsduh,test_2025,B_temporal,43,XGB (w),V3,6803.337482038606
+nsduh,test_2025,B_temporal,43,XGB (w),DAT-full,6438.378074963338
+nsduh,test_2025,B_temporal,43,XGB (w),DAT-split,7593.644217986935
+nsduh,test_2024,B_temporal,43,XGB no weights,V3,5051.477459874244
+nsduh,test_2024,B_temporal,43,XGB no weights,DAT-full,4665.539924918673
+nsduh,test_2024,B_temporal,43,XGB no weights,DAT-split,5801.327048214404
+nsduh,test_2025,B_temporal,43,XGB no weights,V3,7311.062115291804
+nsduh,test_2025,B_temporal,43,XGB no weights,DAT-full,6897.087215214934
+nsduh,test_2025,B_temporal,43,XGB no weights,DAT-split,7591.701153124594
+nsduh,test_2024,B_temporal,43,XGB tuned (w),V3,4804.357843021821
+nsduh,test_2024,B_temporal,43,XGB tuned (w),DAT-full,4327.626195120066
+nsduh,test_2024,B_temporal,43,XGB tuned (w),DAT-split,5888.5836164068505
+nsduh,test_2025,B_temporal,43,XGB tuned (w),V3,6587.2431735799455
+nsduh,test_2025,B_temporal,43,XGB tuned (w),DAT-full,6118.902148365217
+nsduh,test_2025,B_temporal,43,XGB tuned (w),DAT-split,7334.90496031776
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),V3,5244.186283702535
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),DAT-full,4849.775052087122
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),DAT-split,6097.566982275673
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),V3,6990.280602338553
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,6604.919782598217
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,7554.299721092023
+nsduh,test_2024,B_temporal,43,LR (w),V3,5082.325133934974
+nsduh,test_2024,B_temporal,43,LR (w),DAT-full,4732.671177334134
+nsduh,test_2024,B_temporal,43,LR (w),DAT-split,5998.934998782317
+nsduh,test_2025,B_temporal,43,LR (w),V3,5962.20061298517
+nsduh,test_2025,B_temporal,43,LR (w),DAT-full,5576.894719289493
+nsduh,test_2025,B_temporal,43,LR (w),DAT-split,6811.149940560033
+nsduh,test_2024,B_temporal,43,RF (w),V3,4944.79268603619
+nsduh,test_2024,B_temporal,43,RF (w),DAT-full,4614.348649013523
+nsduh,test_2024,B_temporal,43,RF (w),DAT-split,5472.37785239101
+nsduh,test_2025,B_temporal,43,RF (w),V3,6748.5449279146205
+nsduh,test_2025,B_temporal,43,RF (w),DAT-full,6387.013121822075
+nsduh,test_2025,B_temporal,43,RF (w),DAT-split,7251.126606566799
+nsduh,test_2024,B_temporal,43,LightGBM (w),V3,5615.317815206878
+nsduh,test_2024,B_temporal,43,LightGBM (w),DAT-full,5211.778778607044
+nsduh,test_2024,B_temporal,43,LightGBM (w),DAT-split,6392.188321898636
+nsduh,test_2025,B_temporal,43,LightGBM (w),V3,7246.30279093701
+nsduh,test_2025,B_temporal,43,LightGBM (w),DAT-full,6870.600201880159
+nsduh,test_2025,B_temporal,43,LightGBM (w),DAT-split,7690.320517341575
+nsduh,test_2024,B_temporal,43,Stacking (w),V3,4944.669906159072
+nsduh,test_2024,B_temporal,43,Stacking (w),DAT-full,4561.56598935148
+nsduh,test_2024,B_temporal,43,Stacking (w),DAT-split,5908.019469058845
+nsduh,test_2025,B_temporal,43,Stacking (w),V3,6300.549461141388
+nsduh,test_2025,B_temporal,43,Stacking (w),DAT-full,5882.5039755474045
+nsduh,test_2025,B_temporal,43,Stacking (w),DAT-split,7082.57623556242
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,V3,4932.174538129221
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,DAT-full,4636.025666088514
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,DAT-split,6143.049999767157
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,V3,6641.460755711537
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,6365.235205563784
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,7673.650513290143
+nsduh,test_2024,B_temporal,43,MLP (w),V3,5239.331265563965
+nsduh,test_2024,B_temporal,43,MLP (w),DAT-full,4799.629962912202
+nsduh,test_2024,B_temporal,43,MLP (w),DAT-split,5940.092757151077
+nsduh,test_2025,B_temporal,43,MLP (w),V3,6322.694414305743
+nsduh,test_2025,B_temporal,43,MLP (w),DAT-full,5873.075377072714
+nsduh,test_2025,B_temporal,43,MLP (w),DAT-split,6844.586532846048
+nsduh,test_2024,B_temporal,43,Linear SVM (w),V3,5061.274159595033
+nsduh,test_2024,B_temporal,43,Linear SVM (w),DAT-full,4690.1816573856195
+nsduh,test_2024,B_temporal,43,Linear SVM (w),DAT-split,5946.253380126066
+nsduh,test_2025,B_temporal,43,Linear SVM (w),V3,6036.813266000805
+nsduh,test_2025,B_temporal,43,Linear SVM (w),DAT-full,5634.382003389411
+nsduh,test_2025,B_temporal,43,Linear SVM (w),DAT-split,6840.916191123962
+nsduh,test_2024,B_temporal,43,Voting (w),V3,5109.8597806845355
+nsduh,test_2024,B_temporal,43,Voting (w),DAT-full,4750.034240162169
+nsduh,test_2024,B_temporal,43,Voting (w),DAT-split,5896.017711366301
+nsduh,test_2025,B_temporal,43,Voting (w),V3,6678.286613921239
+nsduh,test_2025,B_temporal,43,Voting (w),DAT-full,6299.682360569696
+nsduh,test_2025,B_temporal,43,Voting (w),DAT-split,7250.6688941747525
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),V3,4762.834025249253
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),DAT-full,4239.246452859974
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),DAT-split,5146.502913739053
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),V3,5223.773376930409
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),DAT-full,4615.62542069473
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),DAT-split,5526.860854218546
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,V3,4904.998208210763
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,DAT-full,4308.182020387452
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,DAT-split,5259.976773771556
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),V3,4899.329694004807
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),DAT-full,4345.96967981544
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),DAT-split,5333.263543067822
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),V3,5191.187155073349
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),DAT-full,4587.711076721224
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),DAT-split,5221.810732257064
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),V3,4816.837524921779
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),DAT-full,4203.504434874209
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),DAT-split,5698.728680262217
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),V3,5144.918928183828
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),DAT-full,4639.560508863889
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),DAT-split,5382.070535179271
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),V3,5124.135480295944
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),DAT-full,4570.5204211751
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),DAT-split,5271.331866647255
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),V3,4901.518894546636
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),DAT-full,4303.325807730151
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),DAT-split,5598.573263198973
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,V3,5059.700353595848
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,DAT-full,4687.9821922604915
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,DAT-split,5329.724765340819
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),V3,5210.141224355288
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),DAT-full,4735.795098171078
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),DAT-split,5345.181726335089
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),V3,4798.560896938897
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),DAT-full,4198.7390267159435
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),DAT-split,5648.466966307417
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),V3,5024.749370707517
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),DAT-full,4384.764079048494
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),DAT-split,5512.295831105642
+nsduh,test_2024,B_temporal,44,SAFS (ours),V3,4224.473718419415
+nsduh,test_2024,B_temporal,44,SAFS (ours),DAT-full,3957.6893405597198
+nsduh,test_2024,B_temporal,44,SAFS (ours),DAT-split,4730.435373065475
+nsduh,test_2025,B_temporal,44,SAFS (ours),V3,5604.5161499860005
+nsduh,test_2025,B_temporal,44,SAFS (ours),DAT-full,5283.266718955446
+nsduh,test_2025,B_temporal,44,SAFS (ours),DAT-split,6150.502741724963
+nsduh,test_2024,B_temporal,44,XGB (w),V3,4483.207323979487
+nsduh,test_2024,B_temporal,44,XGB (w),DAT-full,4132.808422172327
+nsduh,test_2024,B_temporal,44,XGB (w),DAT-split,4811.824423753087
+nsduh,test_2025,B_temporal,44,XGB (w),V3,5869.991868469609
+nsduh,test_2025,B_temporal,44,XGB (w),DAT-full,5516.671057388216
+nsduh,test_2025,B_temporal,44,XGB (w),DAT-split,6225.026528304946
+nsduh,test_2024,B_temporal,44,XGB no weights,V3,4262.874183963856
+nsduh,test_2024,B_temporal,44,XGB no weights,DAT-full,3935.2652405374124
+nsduh,test_2024,B_temporal,44,XGB no weights,DAT-split,4619.565393932987
+nsduh,test_2025,B_temporal,44,XGB no weights,V3,6145.403124748609
+nsduh,test_2025,B_temporal,44,XGB no weights,DAT-full,5804.740776333265
+nsduh,test_2025,B_temporal,44,XGB no weights,DAT-split,6555.902501537267
+nsduh,test_2024,B_temporal,44,XGB tuned (w),V3,4441.328591332021
+nsduh,test_2024,B_temporal,44,XGB tuned (w),DAT-full,4079.7954933831584
+nsduh,test_2024,B_temporal,44,XGB tuned (w),DAT-split,4524.089971994968
+nsduh,test_2025,B_temporal,44,XGB tuned (w),V3,5983.35447538541
+nsduh,test_2025,B_temporal,44,XGB tuned (w),DAT-full,5607.749438057503
+nsduh,test_2025,B_temporal,44,XGB tuned (w),DAT-split,6128.810921615351
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),V3,4171.808888490367
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),DAT-full,3808.496360933541
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),DAT-split,4737.657993589349
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),V3,5525.813447635444
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,5133.253876071536
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,6108.805420669107
+nsduh,test_2024,B_temporal,44,LR (w),V3,4427.333053810562
+nsduh,test_2024,B_temporal,44,LR (w),DAT-full,4063.0262820451712
+nsduh,test_2024,B_temporal,44,LR (w),DAT-split,4909.1892454676545
+nsduh,test_2025,B_temporal,44,LR (w),V3,5388.191768482414
+nsduh,test_2025,B_temporal,44,LR (w),DAT-full,5034.406062608664
+nsduh,test_2025,B_temporal,44,LR (w),DAT-split,5881.234002770094
+nsduh,test_2024,B_temporal,44,RF (w),V3,4811.248961523528
+nsduh,test_2024,B_temporal,44,RF (w),DAT-full,4383.67094799307
+nsduh,test_2024,B_temporal,44,RF (w),DAT-split,5564.702719515425
+nsduh,test_2025,B_temporal,44,RF (w),V3,6460.966877096277
+nsduh,test_2025,B_temporal,44,RF (w),DAT-full,6016.753117831784
+nsduh,test_2025,B_temporal,44,RF (w),DAT-split,7193.001544766843
+nsduh,test_2024,B_temporal,44,LightGBM (w),V3,4534.347897514859
+nsduh,test_2024,B_temporal,44,LightGBM (w),DAT-full,4100.21705489743
+nsduh,test_2024,B_temporal,44,LightGBM (w),DAT-split,4765.524551322531
+nsduh,test_2025,B_temporal,44,LightGBM (w),V3,6497.689064169374
+nsduh,test_2025,B_temporal,44,LightGBM (w),DAT-full,6086.0540434785025
+nsduh,test_2025,B_temporal,44,LightGBM (w),DAT-split,6757.846967104249
+nsduh,test_2024,B_temporal,44,Stacking (w),V3,4183.882103587491
+nsduh,test_2024,B_temporal,44,Stacking (w),DAT-full,3821.64303141059
+nsduh,test_2024,B_temporal,44,Stacking (w),DAT-split,4734.589567428244
+nsduh,test_2025,B_temporal,44,Stacking (w),V3,5368.270106208099
+nsduh,test_2025,B_temporal,44,Stacking (w),DAT-full,5008.487544866952
+nsduh,test_2025,B_temporal,44,Stacking (w),DAT-split,6101.365796157162
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,V3,4490.54051311494
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,DAT-full,4167.451534518552
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,DAT-split,4596.38909651619
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,V3,6076.250442707513
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,5752.444199984771
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,6200.002939017044
+nsduh,test_2024,B_temporal,44,MLP (w),V3,4325.251036623999
+nsduh,test_2024,B_temporal,44,MLP (w),DAT-full,4020.392012863323
+nsduh,test_2024,B_temporal,44,MLP (w),DAT-split,4877.983484389544
+nsduh,test_2025,B_temporal,44,MLP (w),V3,4975.862732155466
+nsduh,test_2025,B_temporal,44,MLP (w),DAT-full,4650.754815276259
+nsduh,test_2025,B_temporal,44,MLP (w),DAT-split,5616.349423607394
+nsduh,test_2024,B_temporal,44,Linear SVM (w),V3,4395.503348448833
+nsduh,test_2024,B_temporal,44,Linear SVM (w),DAT-full,4048.855381597454
+nsduh,test_2024,B_temporal,44,Linear SVM (w),DAT-split,4908.515868467199
+nsduh,test_2025,B_temporal,44,Linear SVM (w),V3,5456.70340793715
+nsduh,test_2025,B_temporal,44,Linear SVM (w),DAT-full,5128.111826379787
+nsduh,test_2025,B_temporal,44,Linear SVM (w),DAT-split,5993.593598093925
+nsduh,test_2024,B_temporal,44,Voting (w),V3,4310.764811415475
+nsduh,test_2024,B_temporal,44,Voting (w),DAT-full,3960.8889738732114
+nsduh,test_2024,B_temporal,44,Voting (w),DAT-split,4726.87239369322
+nsduh,test_2025,B_temporal,44,Voting (w),V3,5855.959029096821
+nsduh,test_2025,B_temporal,44,Voting (w),DAT-full,5495.314405179341
+nsduh,test_2025,B_temporal,44,Voting (w),DAT-split,6341.4458506679475
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),V3,4332.01950812048
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),DAT-full,3909.129178981608
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),DAT-split,5062.663750212234
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),V3,4519.7775797313225
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),DAT-full,4132.807562423614
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),DAT-split,5078.3870252226525
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,V3,4456.388054260258
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,DAT-full,3965.843742391673
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,DAT-split,4814.636623166383
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),V3,4581.943712186489
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),DAT-full,4146.6988752590005
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),DAT-split,5078.9016501247825
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),V3,4655.446804626845
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),DAT-full,4196.0550832831905
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),DAT-split,5063.2093135977
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),V3,4410.123128083012
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),DAT-full,3902.2950831764138
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),DAT-split,5069.3786753040395
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),V3,4840.594745044592
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),DAT-full,4426.301146081132
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),DAT-split,5530.463987802326
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),V3,4912.275649432311
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),DAT-full,4367.622796555237
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),DAT-split,5464.129578152163
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),V3,4337.123891449668
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),DAT-full,3836.6897901703924
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),DAT-split,5098.906603072452
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,V3,4583.070226205575
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,DAT-full,4207.361992091783
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,DAT-split,5411.201220225413
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),V3,4236.715465690491
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),DAT-full,3811.7185694249797
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),DAT-split,5246.885903162865
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),V3,4445.625082665591
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),DAT-full,3965.7392682152
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),DAT-split,5115.109680961256
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),V3,4457.377274914599
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),DAT-full,3990.4685461612144
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),DAT-split,5086.634386994075
+nsduh,test_2024,B_temporal,45,SAFS (ours),V3,4983.959506548882
+nsduh,test_2024,B_temporal,45,SAFS (ours),DAT-full,4494.4905942662535
+nsduh,test_2024,B_temporal,45,SAFS (ours),DAT-split,5497.779739181731
+nsduh,test_2025,B_temporal,45,SAFS (ours),V3,6497.655368514995
+nsduh,test_2025,B_temporal,45,SAFS (ours),DAT-full,5958.778390383977
+nsduh,test_2025,B_temporal,45,SAFS (ours),DAT-split,6941.33017136261
+nsduh,test_2024,B_temporal,45,XGB (w),V3,5384.150615982873
+nsduh,test_2024,B_temporal,45,XGB (w),DAT-full,4816.78608697788
+nsduh,test_2024,B_temporal,45,XGB (w),DAT-split,5550.787412231051
+nsduh,test_2025,B_temporal,45,XGB (w),V3,6989.947360212602
+nsduh,test_2025,B_temporal,45,XGB (w),DAT-full,6460.4795405712175
+nsduh,test_2025,B_temporal,45,XGB (w),DAT-split,7145.713539136162
+nsduh,test_2024,B_temporal,45,XGB no weights,V3,4899.501670352179
+nsduh,test_2024,B_temporal,45,XGB no weights,DAT-full,4354.3491754352635
+nsduh,test_2024,B_temporal,45,XGB no weights,DAT-split,5456.380569296994
+nsduh,test_2025,B_temporal,45,XGB no weights,V3,7071.4815454164445
+nsduh,test_2025,B_temporal,45,XGB no weights,DAT-full,6519.657346979703
+nsduh,test_2025,B_temporal,45,XGB no weights,DAT-split,7393.260560005709
+nsduh,test_2024,B_temporal,45,XGB tuned (w),V3,5111.990500865212
+nsduh,test_2024,B_temporal,45,XGB tuned (w),DAT-full,4601.291037447269
+nsduh,test_2024,B_temporal,45,XGB tuned (w),DAT-split,5485.631504253316
+nsduh,test_2025,B_temporal,45,XGB tuned (w),V3,7012.177179894973
+nsduh,test_2025,B_temporal,45,XGB tuned (w),DAT-full,6578.454457350438
+nsduh,test_2025,B_temporal,45,XGB tuned (w),DAT-split,7339.55682344363
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),V3,5319.578193079239
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),DAT-full,4861.770011093699
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),DAT-split,5760.161988352009
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),V3,6974.050339575716
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,6553.8007260915665
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,7348.3788506370765
+nsduh,test_2024,B_temporal,45,LR (w),V3,5042.3595427630735
+nsduh,test_2024,B_temporal,45,LR (w),DAT-full,4447.357342462482
+nsduh,test_2024,B_temporal,45,LR (w),DAT-split,5686.694349864179
+nsduh,test_2025,B_temporal,45,LR (w),V3,6005.881388247414
+nsduh,test_2025,B_temporal,45,LR (w),DAT-full,5364.460649738844
+nsduh,test_2025,B_temporal,45,LR (w),DAT-split,6558.85239209202
+nsduh,test_2024,B_temporal,45,RF (w),V3,5622.926916964554
+nsduh,test_2024,B_temporal,45,RF (w),DAT-full,5083.430823506706
+nsduh,test_2024,B_temporal,45,RF (w),DAT-split,5836.9995360132425
+nsduh,test_2025,B_temporal,45,RF (w),V3,7246.437795956543
+nsduh,test_2025,B_temporal,45,RF (w),DAT-full,6633.0165729529335
+nsduh,test_2025,B_temporal,45,RF (w),DAT-split,7415.008133945017
+nsduh,test_2024,B_temporal,45,LightGBM (w),V3,5482.796990444898
+nsduh,test_2024,B_temporal,45,LightGBM (w),DAT-full,5034.054423917231
+nsduh,test_2024,B_temporal,45,LightGBM (w),DAT-split,5440.707635477558
+nsduh,test_2025,B_temporal,45,LightGBM (w),V3,6903.9086571896
+nsduh,test_2025,B_temporal,45,LightGBM (w),DAT-full,6441.51848002494
+nsduh,test_2025,B_temporal,45,LightGBM (w),DAT-split,6851.815031907284
+nsduh,test_2024,B_temporal,45,Stacking (w),V3,5183.161843380258
+nsduh,test_2024,B_temporal,45,Stacking (w),DAT-full,4647.326572966848
+nsduh,test_2024,B_temporal,45,Stacking (w),DAT-split,5873.364498134481
+nsduh,test_2025,B_temporal,45,Stacking (w),V3,6482.070732767574
+nsduh,test_2025,B_temporal,45,Stacking (w),DAT-full,5902.443933765174
+nsduh,test_2025,B_temporal,45,Stacking (w),DAT-split,7123.846188291818
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,V3,5046.460224892023
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,DAT-full,4509.842467714082
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,DAT-split,5179.745218401675
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,V3,7066.190552607204
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,6505.914992907138
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,7095.920092308076
+nsduh,test_2024,B_temporal,45,MLP (w),V3,5168.09149628287
+nsduh,test_2024,B_temporal,45,MLP (w),DAT-full,4685.85249245074
+nsduh,test_2024,B_temporal,45,MLP (w),DAT-split,5582.776762645931
+nsduh,test_2025,B_temporal,45,MLP (w),V3,5313.359094559208
+nsduh,test_2025,B_temporal,45,MLP (w),DAT-full,4811.469385234114
+nsduh,test_2025,B_temporal,45,MLP (w),DAT-split,5805.155847834692
+nsduh,test_2024,B_temporal,45,Linear SVM (w),V3,5079.657885201693
+nsduh,test_2024,B_temporal,45,Linear SVM (w),DAT-full,4522.62117534608
+nsduh,test_2024,B_temporal,45,Linear SVM (w),DAT-split,5667.778624709122
+nsduh,test_2025,B_temporal,45,Linear SVM (w),V3,6051.187696190279
+nsduh,test_2025,B_temporal,45,Linear SVM (w),DAT-full,5468.974877871344
+nsduh,test_2025,B_temporal,45,Linear SVM (w),DAT-split,6538.923821408233
+nsduh,test_2024,B_temporal,45,Voting (w),V3,5299.155021234439
+nsduh,test_2024,B_temporal,45,Voting (w),DAT-full,4785.201157014938
+nsduh,test_2024,B_temporal,45,Voting (w),DAT-split,5736.03947894573
+nsduh,test_2025,B_temporal,45,Voting (w),V3,6835.244734856819
+nsduh,test_2025,B_temporal,45,Voting (w),DAT-full,6289.49229461598
+nsduh,test_2025,B_temporal,45,Voting (w),DAT-split,7188.733956003583
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),V3,4461.510423782242
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),DAT-full,4162.88211722714
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),DAT-split,5047.77654894851
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),V3,4911.8386425832605
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),DAT-full,4418.000511083739
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),DAT-split,5235.296730369989
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,V3,4802.438367566245
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,DAT-full,4317.392932231484
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,DAT-split,5132.018172078903
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),V3,4925.98637182252
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),DAT-full,4455.7766053461855
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),DAT-split,4954.156590921326
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),V3,4934.614659808792
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),DAT-full,4472.797265888101
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),DAT-split,5030.402380654882
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),V3,4916.492631832255
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),DAT-full,4464.523293523321
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),DAT-split,5314.227542508161
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),V3,4835.230690287766
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),DAT-full,4450.779872989039
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),DAT-split,5484.182654676237
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),V3,4847.501903733266
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),DAT-full,4440.408856512125
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),DAT-split,5372.39995528012
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),V3,4536.463422755243
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),DAT-full,4111.326382946198
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),DAT-split,5175.130040297359
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,V3,4671.487668561391
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,DAT-full,4307.500880701258
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,DAT-split,5002.54509151345
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),V3,4948.500927053025
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),DAT-full,4608.624083992854
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),DAT-split,5255.26721615697
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),V3,4835.3974445578615
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),DAT-full,4377.3463188333835
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),DAT-split,5295.206326808553
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),V3,4810.289503581317
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),DAT-full,4345.90310087025
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),DAT-split,5147.332719945638
+nsduh,test_2024,B_temporal,46,SAFS (ours),V3,5154.593080613007
+nsduh,test_2024,B_temporal,46,SAFS (ours),DAT-full,4752.232183219447
+nsduh,test_2024,B_temporal,46,SAFS (ours),DAT-split,6394.18538570641
+nsduh,test_2025,B_temporal,46,SAFS (ours),V3,6510.859548159834
+nsduh,test_2025,B_temporal,46,SAFS (ours),DAT-full,6080.423852990417
+nsduh,test_2025,B_temporal,46,SAFS (ours),DAT-split,7401.916269005705
+nsduh,test_2024,B_temporal,46,XGB (w),V3,5800.0609223881875
+nsduh,test_2024,B_temporal,46,XGB (w),DAT-full,5262.3762791714
+nsduh,test_2024,B_temporal,46,XGB (w),DAT-split,6651.226312265755
+nsduh,test_2025,B_temporal,46,XGB (w),V3,7150.5973888401395
+nsduh,test_2025,B_temporal,46,XGB (w),DAT-full,6683.201405483235
+nsduh,test_2025,B_temporal,46,XGB (w),DAT-split,7675.8186751213025
+nsduh,test_2024,B_temporal,46,XGB no weights,V3,5707.156326350123
+nsduh,test_2024,B_temporal,46,XGB no weights,DAT-full,5270.178096812398
+nsduh,test_2024,B_temporal,46,XGB no weights,DAT-split,6275.985341601574
+nsduh,test_2025,B_temporal,46,XGB no weights,V3,7737.969697162417
+nsduh,test_2025,B_temporal,46,XGB no weights,DAT-full,7321.424294819796
+nsduh,test_2025,B_temporal,46,XGB no weights,DAT-split,7859.484272081533
+nsduh,test_2024,B_temporal,46,XGB tuned (w),V3,5383.4940364052
+nsduh,test_2024,B_temporal,46,XGB tuned (w),DAT-full,4954.680059939785
+nsduh,test_2024,B_temporal,46,XGB tuned (w),DAT-split,6633.01694738558
+nsduh,test_2025,B_temporal,46,XGB tuned (w),V3,6968.444983771966
+nsduh,test_2025,B_temporal,46,XGB tuned (w),DAT-full,6603.170220599823
+nsduh,test_2025,B_temporal,46,XGB tuned (w),DAT-split,7734.918399821529
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),V3,5773.043433859171
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),DAT-full,5247.189076716841
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),DAT-split,6614.714516602694
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),V3,7116.635124787976
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,6631.4765160899615
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,7656.320790151811
+nsduh,test_2024,B_temporal,46,LR (w),V3,5453.5312914320875
+nsduh,test_2024,B_temporal,46,LR (w),DAT-full,4975.368438015506
+nsduh,test_2024,B_temporal,46,LR (w),DAT-split,6424.9541653130855
+nsduh,test_2025,B_temporal,46,LR (w),V3,6319.035323514152
+nsduh,test_2025,B_temporal,46,LR (w),DAT-full,5814.296814842147
+nsduh,test_2025,B_temporal,46,LR (w),DAT-split,7050.16649004338
+nsduh,test_2024,B_temporal,46,RF (w),V3,5625.808191808931
+nsduh,test_2024,B_temporal,46,RF (w),DAT-full,5078.475363128485
+nsduh,test_2024,B_temporal,46,RF (w),DAT-split,6172.372508000437
+nsduh,test_2025,B_temporal,46,RF (w),V3,7107.443393461136
+nsduh,test_2025,B_temporal,46,RF (w),DAT-full,6543.351597007122
+nsduh,test_2025,B_temporal,46,RF (w),DAT-split,7565.592394253976
+nsduh,test_2024,B_temporal,46,LightGBM (w),V3,6134.676927439082
+nsduh,test_2024,B_temporal,46,LightGBM (w),DAT-full,5639.884293628225
+nsduh,test_2024,B_temporal,46,LightGBM (w),DAT-split,6699.982187267185
+nsduh,test_2025,B_temporal,46,LightGBM (w),V3,7243.507268399558
+nsduh,test_2025,B_temporal,46,LightGBM (w),DAT-full,6771.709736299592
+nsduh,test_2025,B_temporal,46,LightGBM (w),DAT-split,7659.002956672715
+nsduh,test_2024,B_temporal,46,Stacking (w),V3,5379.903839575654
+nsduh,test_2024,B_temporal,46,Stacking (w),DAT-full,4929.46329829767
+nsduh,test_2024,B_temporal,46,Stacking (w),DAT-split,6399.485869696644
+nsduh,test_2025,B_temporal,46,Stacking (w),V3,6639.494056200121
+nsduh,test_2025,B_temporal,46,Stacking (w),DAT-full,6194.511580634402
+nsduh,test_2025,B_temporal,46,Stacking (w),DAT-split,7356.301378471041
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,V3,5475.806289031672
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,DAT-full,4955.345868490765
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,DAT-split,6670.832468347589
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,V3,6935.809206712376
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,6412.1863399280255
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,7766.103879835024
+nsduh,test_2024,B_temporal,46,MLP (w),V3,5556.944969752328
+nsduh,test_2024,B_temporal,46,MLP (w),DAT-full,5073.350601132599
+nsduh,test_2024,B_temporal,46,MLP (w),DAT-split,6568.07900955409
+nsduh,test_2025,B_temporal,46,MLP (w),V3,6222.542866772919
+nsduh,test_2025,B_temporal,46,MLP (w),DAT-full,5785.611079018715
+nsduh,test_2025,B_temporal,46,MLP (w),DAT-split,7159.673017454315
+nsduh,test_2024,B_temporal,46,Linear SVM (w),V3,5440.162592421608
+nsduh,test_2024,B_temporal,46,Linear SVM (w),DAT-full,4992.616684975097
+nsduh,test_2024,B_temporal,46,Linear SVM (w),DAT-split,6427.72596698851
+nsduh,test_2025,B_temporal,46,Linear SVM (w),V3,6309.278169278763
+nsduh,test_2025,B_temporal,46,Linear SVM (w),DAT-full,5848.124562883474
+nsduh,test_2025,B_temporal,46,Linear SVM (w),DAT-split,7041.648720852323
+nsduh,test_2024,B_temporal,46,Voting (w),V3,5577.445043771471
+nsduh,test_2024,B_temporal,46,Voting (w),DAT-full,5075.429534178392
+nsduh,test_2024,B_temporal,46,Voting (w),DAT-split,6313.548981807177
+nsduh,test_2025,B_temporal,46,Voting (w),V3,6913.3448988625
+nsduh,test_2025,B_temporal,46,Voting (w),DAT-full,6419.06305429838
+nsduh,test_2025,B_temporal,46,Voting (w),DAT-split,7325.539469739689
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),V3,3696.744202723642
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),DAT-full,3093.408121045245
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),DAT-split,4059.8262788324255
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),V3,3885.810411670798
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),DAT-full,3210.272330137618
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),DAT-split,3936.20873396052
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,V3,3753.7049611394937
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,DAT-full,3259.4832772103546
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,DAT-split,4135.030329297662
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),V3,3528.9747568509256
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),DAT-full,3200.291817916514
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),DAT-split,3911.879801343748
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),V3,3754.7776596729923
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),DAT-full,3160.9144435337153
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),DAT-split,4218.95758314605
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),V3,3867.626842559484
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),DAT-full,3330.5214189986186
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),DAT-split,4241.165032089846
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),V3,3561.9760204240997
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),DAT-full,2956.234716448745
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),DAT-split,3762.1311351079894
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),V3,3980.992223471882
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),DAT-full,3519.462530750189
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),DAT-split,4419.736048132484
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),V3,3550.5435994620993
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),DAT-full,2983.95998974937
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),DAT-split,3910.8170546234032
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,V3,4053.4781486664797
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,DAT-full,3309.9902597733676
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,DAT-split,4565.189031656017
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),V3,3732.299905093358
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),DAT-full,3193.7910647422264
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),DAT-split,3661.7449748338545
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),V3,3765.456097384266
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),DAT-full,3162.4844920443657
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),DAT-split,4210.16093471857
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),V3,3680.2252679618628
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),DAT-full,3263.10485085077
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),DAT-split,3883.9039078634805
+nhis,test_2025,B_temporal,42,SAFS (ours),V3,3957.38523381873
+nhis,test_2025,B_temporal,42,SAFS (ours),DAT-full,3579.4079856181384
+nhis,test_2025,B_temporal,42,SAFS (ours),DAT-split,4808.729602835136
+nhis,test_2025,B_temporal,42,XGB (w),V3,3963.161002825004
+nhis,test_2025,B_temporal,42,XGB (w),DAT-full,3609.509978605312
+nhis,test_2025,B_temporal,42,XGB (w),DAT-split,4635.945522532372
+nhis,test_2025,B_temporal,42,XGB no weights,V3,3918.4864805018206
+nhis,test_2025,B_temporal,42,XGB no weights,DAT-full,3568.987392017561
+nhis,test_2025,B_temporal,42,XGB no weights,DAT-split,4509.055846875892
+nhis,test_2025,B_temporal,42,XGB tuned (w),V3,3959.277971371031
+nhis,test_2025,B_temporal,42,XGB tuned (w),DAT-full,3618.212588154667
+nhis,test_2025,B_temporal,42,XGB tuned (w),DAT-split,4556.194235979817
+nhis,test_2025,B_temporal,42,XGB bag5 (w),V3,4048.199681898054
+nhis,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,3514.910517246054
+nhis,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,4446.175346632979
+nhis,test_2025,B_temporal,42,LR (w),V3,4070.542751016986
+nhis,test_2025,B_temporal,42,LR (w),DAT-full,3559.1322906997725
+nhis,test_2025,B_temporal,42,LR (w),DAT-split,4580.533693658391
+nhis,test_2025,B_temporal,42,RF (w),V3,4135.1584345557185
+nhis,test_2025,B_temporal,42,RF (w),DAT-full,3676.347487871768
+nhis,test_2025,B_temporal,42,RF (w),DAT-split,4502.748505142425
+nhis,test_2025,B_temporal,42,LightGBM (w),V3,4119.177957912363
+nhis,test_2025,B_temporal,42,LightGBM (w),DAT-full,3682.6145401357853
+nhis,test_2025,B_temporal,42,LightGBM (w),DAT-split,4495.489031465165
+nhis,test_2025,B_temporal,42,Stacking (w),V3,3932.258142233514
+nhis,test_2025,B_temporal,42,Stacking (w),DAT-full,3511.6572495284054
+nhis,test_2025,B_temporal,42,Stacking (w),DAT-split,4605.478751331092
+nhis,test_2025,B_temporal,42,Reweighing + XGB,V3,4470.296246949941
+nhis,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,3974.8925581467083
+nhis,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,4751.344085845412
+nhis,test_2025,B_temporal,42,MLP (w),V3,4052.6585052095206
+nhis,test_2025,B_temporal,42,MLP (w),DAT-full,3740.342248295707
+nhis,test_2025,B_temporal,42,MLP (w),DAT-split,4446.768437246181
+nhis,test_2025,B_temporal,42,Linear SVM (w),V3,4034.985533054592
+nhis,test_2025,B_temporal,42,Linear SVM (w),DAT-full,3610.601938016308
+nhis,test_2025,B_temporal,42,Linear SVM (w),DAT-split,4654.764451504734
+nhis,test_2025,B_temporal,42,Voting (w),V3,3918.362230810621
+nhis,test_2025,B_temporal,42,Voting (w),DAT-full,3596.2101131786676
+nhis,test_2025,B_temporal,42,Voting (w),DAT-split,4657.409367328947
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),V3,3094.625415615183
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),DAT-full,2696.8137036522758
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),DAT-split,3644.9551936838757
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),V3,3357.8308715187854
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),DAT-full,3030.966717032553
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),DAT-split,3783.148803737919
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,V3,3382.025360194646
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,DAT-full,3220.0030431056834
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,DAT-split,3688.3238304119877
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),V3,3171.5176229065437
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),DAT-full,3001.510795788968
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),DAT-split,3730.1665891838447
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),V3,3866.873418752804
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),DAT-full,3230.398993932697
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),DAT-split,3570.0131583901557
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),V3,3485.7613099211335
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),DAT-full,3177.1410841068887
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),DAT-split,3850.390428698043
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),V3,3674.0234263339953
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),DAT-full,3366.9436974815085
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),DAT-split,3735.198864948733
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),V3,3701.4062163710723
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),DAT-full,3184.7863136815777
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),DAT-split,3799.895539653141
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),V3,3389.56152501207
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),DAT-full,3165.153696963087
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),DAT-split,3631.807097017005
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,V3,3881.83573568074
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,DAT-full,3236.3307660830737
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,DAT-split,3882.5909133902273
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),V3,3484.225672294173
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),DAT-full,3264.244344913049
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),DAT-split,3457.2571187667836
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),V3,3496.9941080429307
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),DAT-full,3153.279821588928
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),DAT-split,3806.3709509266523
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),V3,3336.153513042636
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),DAT-full,3064.168825841722
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),DAT-split,3618.25280839861
+nhis,test_2025,B_temporal,43,SAFS (ours),V3,3728.643938880103
+nhis,test_2025,B_temporal,43,SAFS (ours),DAT-full,3428.4254272408384
+nhis,test_2025,B_temporal,43,SAFS (ours),DAT-split,4514.758610883386
+nhis,test_2025,B_temporal,43,XGB (w),V3,3819.204394835201
+nhis,test_2025,B_temporal,43,XGB (w),DAT-full,3492.357851615085
+nhis,test_2025,B_temporal,43,XGB (w),DAT-split,4586.250326838032
+nhis,test_2025,B_temporal,43,XGB no weights,V3,3600.193231124783
+nhis,test_2025,B_temporal,43,XGB no weights,DAT-full,3304.2492465875907
+nhis,test_2025,B_temporal,43,XGB no weights,DAT-split,4740.970932741878
+nhis,test_2025,B_temporal,43,XGB tuned (w),V3,3773.543687749211
+nhis,test_2025,B_temporal,43,XGB tuned (w),DAT-full,3318.1540412685476
+nhis,test_2025,B_temporal,43,XGB tuned (w),DAT-split,4423.540513570909
+nhis,test_2025,B_temporal,43,XGB bag5 (w),V3,3736.4651693908536
+nhis,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,3419.878806073691
+nhis,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,4424.398735423186
+nhis,test_2025,B_temporal,43,LR (w),V3,3892.2633635552716
+nhis,test_2025,B_temporal,43,LR (w),DAT-full,3439.9110761720394
+nhis,test_2025,B_temporal,43,LR (w),DAT-split,4566.8271389244155
+nhis,test_2025,B_temporal,43,RF (w),V3,4083.751282778225
+nhis,test_2025,B_temporal,43,RF (w),DAT-full,3521.3448324043125
+nhis,test_2025,B_temporal,43,RF (w),DAT-split,4562.25942814854
+nhis,test_2025,B_temporal,43,LightGBM (w),V3,4010.9492107429874
+nhis,test_2025,B_temporal,43,LightGBM (w),DAT-full,3611.9470791857957
+nhis,test_2025,B_temporal,43,LightGBM (w),DAT-split,5059.560994786464
+nhis,test_2025,B_temporal,43,Stacking (w),V3,3746.5231568740724
+nhis,test_2025,B_temporal,43,Stacking (w),DAT-full,3269.4760364089793
+nhis,test_2025,B_temporal,43,Stacking (w),DAT-split,4465.9509594551
+nhis,test_2025,B_temporal,43,Reweighing + XGB,V3,4056.106633298316
+nhis,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,3568.890292255435
+nhis,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,4773.087376040524
+nhis,test_2025,B_temporal,43,MLP (w),V3,3681.340976126102
+nhis,test_2025,B_temporal,43,MLP (w),DAT-full,3359.8010052331824
+nhis,test_2025,B_temporal,43,MLP (w),DAT-split,4313.687915905374
+nhis,test_2025,B_temporal,43,Linear SVM (w),V3,3894.0243207335207
+nhis,test_2025,B_temporal,43,Linear SVM (w),DAT-full,3423.587478501824
+nhis,test_2025,B_temporal,43,Linear SVM (w),DAT-split,4627.925562549799
+nhis,test_2025,B_temporal,43,Voting (w),V3,3743.506543845573
+nhis,test_2025,B_temporal,43,Voting (w),DAT-full,3265.3631477865265
+nhis,test_2025,B_temporal,43,Voting (w),DAT-split,4485.17342492015
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),V3,3309.8863732149125
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),DAT-full,2878.567523691829
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),DAT-split,4007.3227667906085
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),V3,3575.0639567072503
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),DAT-full,3169.709698023999
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),DAT-split,3999.997514991153
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,V3,3352.8614641201393
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,DAT-full,2918.08363286193
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,DAT-split,4142.2626830367035
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),V3,3362.658273789269
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),DAT-full,2993.8438343204093
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),DAT-split,3757.1952708367303
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),V3,3578.402748014242
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),DAT-full,3027.29331949849
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),DAT-split,4341.751776921359
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),V3,3429.1430538624827
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),DAT-full,2983.162941969247
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),DAT-split,3824.2779560050003
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),V3,3166.713178241987
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),DAT-full,2918.794187296451
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),DAT-split,3702.3973191815653
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),V3,3704.5129848173547
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),DAT-full,3308.812540518401
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),DAT-split,4339.596973617233
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),V3,3211.5231263313717
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),DAT-full,2870.7713268300286
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),DAT-split,3777.2743136532545
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,V3,3858.92425107669
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,DAT-full,3162.3324406397114
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,DAT-split,4452.899843415695
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),V3,3596.589353920888
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),DAT-full,3159.990819000851
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),DAT-split,4021.8475824965885
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),V3,3437.1866383484003
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),DAT-full,3052.3883017510125
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),DAT-split,3863.36707641626
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),V3,3164.25531293365
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),DAT-full,2754.93456692534
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),DAT-split,3879.2860488925658
+nhis,test_2025,B_temporal,44,SAFS (ours),V3,3397.42159355781
+nhis,test_2025,B_temporal,44,SAFS (ours),DAT-full,3157.681026718125
+nhis,test_2025,B_temporal,44,SAFS (ours),DAT-split,4093.2585083389768
+nhis,test_2025,B_temporal,44,XGB (w),V3,3627.9242219935113
+nhis,test_2025,B_temporal,44,XGB (w),DAT-full,3284.6524177963615
+nhis,test_2025,B_temporal,44,XGB (w),DAT-split,4160.487952693053
+nhis,test_2025,B_temporal,44,XGB no weights,V3,3447.7391186742766
+nhis,test_2025,B_temporal,44,XGB no weights,DAT-full,3168.7316446073182
+nhis,test_2025,B_temporal,44,XGB no weights,DAT-split,3917.4705872686764
+nhis,test_2025,B_temporal,44,XGB tuned (w),V3,3442.846927843995
+nhis,test_2025,B_temporal,44,XGB tuned (w),DAT-full,3160.851117771894
+nhis,test_2025,B_temporal,44,XGB tuned (w),DAT-split,3977.285086089971
+nhis,test_2025,B_temporal,44,XGB bag5 (w),V3,3593.701535919387
+nhis,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,3310.3180150654225
+nhis,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,4178.115691131089
+nhis,test_2025,B_temporal,44,LR (w),V3,3591.2503363019064
+nhis,test_2025,B_temporal,44,LR (w),DAT-full,3255.9551090831474
+nhis,test_2025,B_temporal,44,LR (w),DAT-split,4052.5872584343683
+nhis,test_2025,B_temporal,44,RF (w),V3,3674.4629424699474
+nhis,test_2025,B_temporal,44,RF (w),DAT-full,3330.282593049698
+nhis,test_2025,B_temporal,44,RF (w),DAT-split,4233.1672056693615
+nhis,test_2025,B_temporal,44,LightGBM (w),V3,3526.5065178322666
+nhis,test_2025,B_temporal,44,LightGBM (w),DAT-full,3048.849366626224
+nhis,test_2025,B_temporal,44,LightGBM (w),DAT-split,4251.046188405871
+nhis,test_2025,B_temporal,44,Stacking (w),V3,3452.1655561039447
+nhis,test_2025,B_temporal,44,Stacking (w),DAT-full,3191.3288489292236
+nhis,test_2025,B_temporal,44,Stacking (w),DAT-split,3957.9291510448875
+nhis,test_2025,B_temporal,44,Reweighing + XGB,V3,3767.1409363906964
+nhis,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,3272.6734728836327
+nhis,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,4433.256712118319
+nhis,test_2025,B_temporal,44,MLP (w),V3,3744.330747833811
+nhis,test_2025,B_temporal,44,MLP (w),DAT-full,3476.668635151987
+nhis,test_2025,B_temporal,44,MLP (w),DAT-split,4181.459483428667
+nhis,test_2025,B_temporal,44,Linear SVM (w),V3,3533.930039321936
+nhis,test_2025,B_temporal,44,Linear SVM (w),DAT-full,3274.072140440294
+nhis,test_2025,B_temporal,44,Linear SVM (w),DAT-split,4010.281584754846
+nhis,test_2025,B_temporal,44,Voting (w),V3,3440.773251971308
+nhis,test_2025,B_temporal,44,Voting (w),DAT-full,3184.573836729452
+nhis,test_2025,B_temporal,44,Voting (w),DAT-split,4098.227364702734
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),V3,3066.2759184271213
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),DAT-full,2813.142227937039
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),DAT-split,4066.3230847455907
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),V3,3642.509690109233
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),DAT-full,3100.560904596432
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),DAT-split,4459.415544709774
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,V3,3449.939538998263
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,DAT-full,2955.541927050855
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,DAT-split,4230.351557629967
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),V3,3240.790640748749
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),DAT-full,2842.4281439131564
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),DAT-split,3945.2063279159192
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),V3,3564.369967617229
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),DAT-full,3141.235346029257
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),DAT-split,4573.989436307588
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),V3,3226.6850631852176
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),DAT-full,2948.193998221687
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),DAT-split,4056.25738930499
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),V3,3356.6583753829614
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),DAT-full,2989.238457674685
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),DAT-split,3955.739327962609
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),V3,3572.886572545128
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),DAT-full,3080.572256059399
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),DAT-split,4182.718396720687
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),V3,3205.632525122436
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),DAT-full,2810.8379772006156
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),DAT-split,4051.737858428537
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,V3,3904.5579127406063
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,DAT-full,3350.455706497436
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,DAT-split,4937.163563924488
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),V3,3168.258175577859
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),DAT-full,2825.793155413506
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),DAT-split,3796.621578535033
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),V3,3193.513319314577
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),DAT-full,2944.852744938824
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),DAT-split,4064.679479542988
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),V3,3256.3174048623437
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),DAT-full,2802.421184547008
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),DAT-split,4110.1094416707065
+nhis,test_2025,B_temporal,45,SAFS (ours),V3,3502.8274397154787
+nhis,test_2025,B_temporal,45,SAFS (ours),DAT-full,3172.6801828492667
+nhis,test_2025,B_temporal,45,SAFS (ours),DAT-split,4970.959856650192
+nhis,test_2025,B_temporal,45,XGB (w),V3,3675.02493665587
+nhis,test_2025,B_temporal,45,XGB (w),DAT-full,3451.928635896646
+nhis,test_2025,B_temporal,45,XGB (w),DAT-split,5215.205381976403
+nhis,test_2025,B_temporal,45,XGB no weights,V3,3814.336430867811
+nhis,test_2025,B_temporal,45,XGB no weights,DAT-full,3538.971880355497
+nhis,test_2025,B_temporal,45,XGB no weights,DAT-split,5228.998433786565
+nhis,test_2025,B_temporal,45,XGB tuned (w),V3,3621.786472451432
+nhis,test_2025,B_temporal,45,XGB tuned (w),DAT-full,3414.1385535726863
+nhis,test_2025,B_temporal,45,XGB tuned (w),DAT-split,4740.559141521157
+nhis,test_2025,B_temporal,45,XGB bag5 (w),V3,3704.8581550169984
+nhis,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,3418.550491244001
+nhis,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,5112.780524489763
+nhis,test_2025,B_temporal,45,LR (w),V3,3475.750987513601
+nhis,test_2025,B_temporal,45,LR (w),DAT-full,3261.2339052789844
+nhis,test_2025,B_temporal,45,LR (w),DAT-split,4956.176707952056
+nhis,test_2025,B_temporal,45,RF (w),V3,3753.1980068401485
+nhis,test_2025,B_temporal,45,RF (w),DAT-full,3556.4411176490526
+nhis,test_2025,B_temporal,45,RF (w),DAT-split,4387.159758984859
+nhis,test_2025,B_temporal,45,LightGBM (w),V3,3666.007746371005
+nhis,test_2025,B_temporal,45,LightGBM (w),DAT-full,3308.276194852945
+nhis,test_2025,B_temporal,45,LightGBM (w),DAT-split,5150.996531017727
+nhis,test_2025,B_temporal,45,Stacking (w),V3,3500.9011345626736
+nhis,test_2025,B_temporal,45,Stacking (w),DAT-full,3229.4870997119556
+nhis,test_2025,B_temporal,45,Stacking (w),DAT-split,4863.840900623607
+nhis,test_2025,B_temporal,45,Reweighing + XGB,V3,4059.1366593384714
+nhis,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,3539.595006448459
+nhis,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,5583.23372553361
+nhis,test_2025,B_temporal,45,MLP (w),V3,3707.9042769116745
+nhis,test_2025,B_temporal,45,MLP (w),DAT-full,3531.899158387371
+nhis,test_2025,B_temporal,45,MLP (w),DAT-split,5305.584351116727
+nhis,test_2025,B_temporal,45,Linear SVM (w),V3,3510.719407768298
+nhis,test_2025,B_temporal,45,Linear SVM (w),DAT-full,3287.3075181658633
+nhis,test_2025,B_temporal,45,Linear SVM (w),DAT-split,5022.170564918152
+nhis,test_2025,B_temporal,45,Voting (w),V3,3620.659691871488
+nhis,test_2025,B_temporal,45,Voting (w),DAT-full,3405.0783405410234
+nhis,test_2025,B_temporal,45,Voting (w),DAT-split,4821.1033439060475
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),V3,3393.4916899777454
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),DAT-full,2955.3900362338754
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),DAT-split,4282.508551115325
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),V3,3371.696955578471
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),DAT-full,3023.60375717694
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),DAT-split,4340.51631534314
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,V3,3611.0435191899533
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,DAT-full,3177.5120333948844
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,DAT-split,4152.648349318529
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),V3,3230.9746078908242
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),DAT-full,2892.0976196463994
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),DAT-split,4311.680397887613
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),V3,3432.5419849521486
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),DAT-full,2975.9261217222042
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),DAT-split,4580.913010096174
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),V3,3358.9648748492946
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),DAT-full,3019.800655349704
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),DAT-split,4131.12676711734
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),V3,3482.6306221517484
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),DAT-full,3109.6443787901726
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),DAT-split,4051.009249236318
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),V3,3442.1135121217085
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),DAT-full,3061.774913117663
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),DAT-split,4509.133515810407
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),V3,3134.284952189641
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),DAT-full,2880.6077400526397
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),DAT-split,4185.540239922674
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,V3,3639.3488091437075
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,DAT-full,2947.549804885084
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,DAT-split,4316.817660909828
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),V3,3262.6933395078927
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),DAT-full,2980.308397569496
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),DAT-split,4286.176380940047
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),V3,3351.850222931894
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),DAT-full,2992.7143399059114
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),DAT-split,4087.8322512483915
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),V3,3245.58277955367
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),DAT-full,2995.825076314856
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),DAT-split,4275.252387690949
+nhis,test_2025,B_temporal,46,SAFS (ours),V3,3473.4236048982616
+nhis,test_2025,B_temporal,46,SAFS (ours),DAT-full,3034.434598017707
+nhis,test_2025,B_temporal,46,SAFS (ours),DAT-split,3540.5696968436864
+nhis,test_2025,B_temporal,46,XGB (w),V3,3212.0171363558397
+nhis,test_2025,B_temporal,46,XGB (w),DAT-full,2926.1768821354535
+nhis,test_2025,B_temporal,46,XGB (w),DAT-split,3575.114478080752
+nhis,test_2025,B_temporal,46,XGB no weights,V3,3136.2082194037557
+nhis,test_2025,B_temporal,46,XGB no weights,DAT-full,2779.7464883765647
+nhis,test_2025,B_temporal,46,XGB no weights,DAT-split,3505.5514757581946
+nhis,test_2025,B_temporal,46,XGB tuned (w),V3,3297.120753859051
+nhis,test_2025,B_temporal,46,XGB tuned (w),DAT-full,3110.9035380761784
+nhis,test_2025,B_temporal,46,XGB tuned (w),DAT-split,3784.5682287223312
+nhis,test_2025,B_temporal,46,XGB bag5 (w),V3,3286.488371669875
+nhis,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,3008.899596533106
+nhis,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,3419.192908565072
+nhis,test_2025,B_temporal,46,LR (w),V3,3528.3634943496522
+nhis,test_2025,B_temporal,46,LR (w),DAT-full,3309.6601057845573
+nhis,test_2025,B_temporal,46,LR (w),DAT-split,3974.5731770960106
+nhis,test_2025,B_temporal,46,RF (w),V3,3603.6007960788706
+nhis,test_2025,B_temporal,46,RF (w),DAT-full,3199.329940906581
+nhis,test_2025,B_temporal,46,RF (w),DAT-split,3922.3310710652863
+nhis,test_2025,B_temporal,46,LightGBM (w),V3,3439.0107737666776
+nhis,test_2025,B_temporal,46,LightGBM (w),DAT-full,3085.9935130868835
+nhis,test_2025,B_temporal,46,LightGBM (w),DAT-split,3511.0342231017394
+nhis,test_2025,B_temporal,46,Stacking (w),V3,3317.9919822041456
+nhis,test_2025,B_temporal,46,Stacking (w),DAT-full,3100.7676678426637
+nhis,test_2025,B_temporal,46,Stacking (w),DAT-split,3873.6702771278365
+nhis,test_2025,B_temporal,46,Reweighing + XGB,V3,3700.9379984693546
+nhis,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,3196.205131792827
+nhis,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,3755.678321158933
+nhis,test_2025,B_temporal,46,MLP (w),V3,3235.2350068870464
+nhis,test_2025,B_temporal,46,MLP (w),DAT-full,3082.829061733263
+nhis,test_2025,B_temporal,46,MLP (w),DAT-split,3725.233756337611
+nhis,test_2025,B_temporal,46,Linear SVM (w),V3,3539.7932798761776
+nhis,test_2025,B_temporal,46,Linear SVM (w),DAT-full,3226.2733926466994
+nhis,test_2025,B_temporal,46,Linear SVM (w),DAT-split,4037.409574945052
+nhis,test_2025,B_temporal,46,Voting (w),V3,3300.789372385559
+nhis,test_2025,B_temporal,46,Voting (w),DAT-full,3052.4311646751303
+nhis,test_2025,B_temporal,46,Voting (w),DAT-split,3602.7486106909323
+brfss,test_2024,A_random_2024,42,SAFS (ours),V3,3489.573617969795
+brfss,test_2024,A_random_2024,42,SAFS (ours),DAT-full,3243.629938978736
+brfss,test_2024,A_random_2024,42,SAFS (ours),DAT-split,3687.781435610621
+brfss,test_2024,A_random_2024,42,XGB (w),V3,3672.300042485889
+brfss,test_2024,A_random_2024,42,XGB (w),DAT-full,3310.4488228188934
+brfss,test_2024,A_random_2024,42,XGB (w),DAT-split,3780.8360338162106
+brfss,test_2024,A_random_2024,42,XGB no weights,V3,3562.0496765538865
+brfss,test_2024,A_random_2024,42,XGB no weights,DAT-full,3205.6968947754513
+brfss,test_2024,A_random_2024,42,XGB no weights,DAT-split,3829.946327587293
+brfss,test_2024,A_random_2024,42,XGB tuned (w),V3,3580.8569850194813
+brfss,test_2024,A_random_2024,42,XGB tuned (w),DAT-full,3277.771457025694
+brfss,test_2024,A_random_2024,42,XGB tuned (w),DAT-split,3838.2230091814677
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),V3,3654.5351986780242
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),DAT-full,3346.9471729010424
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),DAT-split,3887.888533672282
+brfss,test_2024,A_random_2024,42,LR (w),V3,3653.7470948283612
+brfss,test_2024,A_random_2024,42,LR (w),DAT-full,3200.3910147771935
+brfss,test_2024,A_random_2024,42,LR (w),DAT-split,3765.6036820066265
+brfss,test_2024,A_random_2024,42,RF (w),V3,3833.0438689381103
+brfss,test_2024,A_random_2024,42,RF (w),DAT-full,3548.968861994166
+brfss,test_2024,A_random_2024,42,RF (w),DAT-split,4185.060240000382
+brfss,test_2024,A_random_2024,42,LightGBM (w),V3,3630.8631809150042
+brfss,test_2024,A_random_2024,42,LightGBM (w),DAT-full,3267.9282128536165
+brfss,test_2024,A_random_2024,42,LightGBM (w),DAT-split,3861.6786989715815
+brfss,test_2024,A_random_2024,42,Stacking (w),V3,3909.9844020450482
+brfss,test_2024,A_random_2024,42,Stacking (w),DAT-full,3631.0008050836946
+brfss,test_2024,A_random_2024,42,Stacking (w),DAT-split,4205.673698138068
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,V3,3647.401501792581
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,DAT-full,3334.645235137867
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,DAT-split,3757.266752718285
+brfss,test_2024,A_random_2024,42,MLP (w),V3,3585.9419824103456
+brfss,test_2024,A_random_2024,42,MLP (w),DAT-full,3246.8858772737876
+brfss,test_2024,A_random_2024,42,MLP (w),DAT-split,3824.286150164092
+brfss,test_2024,A_random_2024,42,Linear SVM (w),V3,3683.7219365836268
+brfss,test_2024,A_random_2024,42,Linear SVM (w),DAT-full,3256.4583618928127
+brfss,test_2024,A_random_2024,42,Linear SVM (w),DAT-split,3818.971321840657
+brfss,test_2024,A_random_2024,42,Voting (w),V3,3570.5526774941172
+brfss,test_2024,A_random_2024,42,Voting (w),DAT-full,3242.445196988911
+brfss,test_2024,A_random_2024,42,Voting (w),DAT-split,3819.072004774599
+brfss,test_2025,B_temporal,42,SAFS (ours),V3,3482.6332508980086
+brfss,test_2025,B_temporal,42,SAFS (ours),DAT-full,3199.5936528621746
+brfss,test_2025,B_temporal,42,SAFS (ours),DAT-split,3916.84967597832
+brfss,test_2025,B_temporal,42,XGB (w),V3,3777.6374763119015
+brfss,test_2025,B_temporal,42,XGB (w),DAT-full,3316.428032040404
+brfss,test_2025,B_temporal,42,XGB (w),DAT-split,4308.186117823209
+brfss,test_2025,B_temporal,42,XGB no weights,V3,3661.8266356435092
+brfss,test_2025,B_temporal,42,XGB no weights,DAT-full,3265.284162551828
+brfss,test_2025,B_temporal,42,XGB no weights,DAT-split,4213.831713305303
+brfss,test_2025,B_temporal,42,XGB tuned (w),V3,3793.0001125633817
+brfss,test_2025,B_temporal,42,XGB tuned (w),DAT-full,3352.1222367083283
+brfss,test_2025,B_temporal,42,XGB tuned (w),DAT-split,4246.62565327568
+brfss,test_2025,B_temporal,42,XGB bag5 (w),V3,3777.1700596538694
+brfss,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,3337.8473442401732
+brfss,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,4237.602173747194
+brfss,test_2025,B_temporal,42,LR (w),V3,3876.1448574839155
+brfss,test_2025,B_temporal,42,LR (w),DAT-full,3350.657134532057
+brfss,test_2025,B_temporal,42,LR (w),DAT-split,4305.666638016431
+brfss,test_2025,B_temporal,42,RF (w),V3,3842.0267494929712
+brfss,test_2025,B_temporal,42,RF (w),DAT-full,3477.0902703122683
+brfss,test_2025,B_temporal,42,RF (w),DAT-split,4237.101634559986
+brfss,test_2025,B_temporal,42,LightGBM (w),V3,3761.5670882576874
+brfss,test_2025,B_temporal,42,LightGBM (w),DAT-full,3365.1583910539734
+brfss,test_2025,B_temporal,42,LightGBM (w),DAT-split,4251.5704265380045
+brfss,test_2025,B_temporal,42,Stacking (w),V3,3807.4501793331588
+brfss,test_2025,B_temporal,42,Stacking (w),DAT-full,3458.945760947302
+brfss,test_2025,B_temporal,42,Stacking (w),DAT-split,4306.915867029839
+brfss,test_2025,B_temporal,42,Reweighing + XGB,V3,3547.103511649874
+brfss,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,3174.3422950600843
+brfss,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,4001.576795151523
+brfss,test_2025,B_temporal,42,MLP (w),V3,3825.948465365794
+brfss,test_2025,B_temporal,42,MLP (w),DAT-full,3337.6874554298824
+brfss,test_2025,B_temporal,42,MLP (w),DAT-split,4197.35397384436
+brfss,test_2025,B_temporal,42,Linear SVM (w),V3,3889.147779784597
+brfss,test_2025,B_temporal,42,Linear SVM (w),DAT-full,3421.9164225891623
+brfss,test_2025,B_temporal,42,Linear SVM (w),DAT-split,4271.616703665587
+brfss,test_2025,B_temporal,42,Voting (w),V3,3691.6340240808113
+brfss,test_2025,B_temporal,42,Voting (w),DAT-full,3258.9474436142023
+brfss,test_2025,B_temporal,42,Voting (w),DAT-split,4251.074933024062
+brfss,test_2024,A_random_2024,43,SAFS (ours),V3,3663.2649894461665
+brfss,test_2024,A_random_2024,43,SAFS (ours),DAT-full,3219.5487795609088
+brfss,test_2024,A_random_2024,43,SAFS (ours),DAT-split,3757.509377769589
+brfss,test_2024,A_random_2024,43,XGB (w),V3,3895.0692342958723
+brfss,test_2024,A_random_2024,43,XGB (w),DAT-full,3484.4216174974044
+brfss,test_2024,A_random_2024,43,XGB (w),DAT-split,3939.9063301383944
+brfss,test_2024,A_random_2024,43,XGB no weights,V3,3585.788366109367
+brfss,test_2024,A_random_2024,43,XGB no weights,DAT-full,3201.665580787947
+brfss,test_2024,A_random_2024,43,XGB no weights,DAT-split,3700.047773872445
+brfss,test_2024,A_random_2024,43,XGB tuned (w),V3,3771.7544720054743
+brfss,test_2024,A_random_2024,43,XGB tuned (w),DAT-full,3367.558545854668
+brfss,test_2024,A_random_2024,43,XGB tuned (w),DAT-split,3760.1147295521537
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),V3,3924.465265346235
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),DAT-full,3464.5940698399363
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),DAT-split,3791.1948120162515
+brfss,test_2024,A_random_2024,43,LR (w),V3,3927.0192405510875
+brfss,test_2024,A_random_2024,43,LR (w),DAT-full,3347.5077486787814
+brfss,test_2024,A_random_2024,43,LR (w),DAT-split,3919.0575927620384
+brfss,test_2024,A_random_2024,43,RF (w),V3,3855.418085982547
+brfss,test_2024,A_random_2024,43,RF (w),DAT-full,3481.630230794324
+brfss,test_2024,A_random_2024,43,RF (w),DAT-split,4092.4707505439596
+brfss,test_2024,A_random_2024,43,LightGBM (w),V3,3953.44865267724
+brfss,test_2024,A_random_2024,43,LightGBM (w),DAT-full,3487.613061406458
+brfss,test_2024,A_random_2024,43,LightGBM (w),DAT-split,4034.085775429123
+brfss,test_2024,A_random_2024,43,Stacking (w),V3,3867.5628187002662
+brfss,test_2024,A_random_2024,43,Stacking (w),DAT-full,3562.7657602951876
+brfss,test_2024,A_random_2024,43,Stacking (w),DAT-split,4126.422569262986
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,V3,3832.0345966099194
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,DAT-full,3354.1027231554385
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,DAT-split,3957.056112956606
+brfss,test_2024,A_random_2024,43,MLP (w),V3,3834.5822054770683
+brfss,test_2024,A_random_2024,43,MLP (w),DAT-full,3320.5542262551794
+brfss,test_2024,A_random_2024,43,MLP (w),DAT-split,3974.032594475596
+brfss,test_2024,A_random_2024,43,Linear SVM (w),V3,3920.9635270795807
+brfss,test_2024,A_random_2024,43,Linear SVM (w),DAT-full,3339.7744670720713
+brfss,test_2024,A_random_2024,43,Linear SVM (w),DAT-split,3916.467772197287
+brfss,test_2024,A_random_2024,43,Voting (w),V3,3929.0987887025994
+brfss,test_2024,A_random_2024,43,Voting (w),DAT-full,3485.794077443011
+brfss,test_2024,A_random_2024,43,Voting (w),DAT-split,3874.336627487958
+brfss,test_2025,B_temporal,43,SAFS (ours),V3,3478.909833499876
+brfss,test_2025,B_temporal,43,SAFS (ours),DAT-full,3207.251258033471
+brfss,test_2025,B_temporal,43,SAFS (ours),DAT-split,3628.292229874704
+brfss,test_2025,B_temporal,43,XGB (w),V3,4021.63129136636
+brfss,test_2025,B_temporal,43,XGB (w),DAT-full,3554.2788029738813
+brfss,test_2025,B_temporal,43,XGB (w),DAT-split,3809.974106509736
+brfss,test_2025,B_temporal,43,XGB no weights,V3,3893.21712758021
+brfss,test_2025,B_temporal,43,XGB no weights,DAT-full,3412.107280426666
+brfss,test_2025,B_temporal,43,XGB no weights,DAT-split,3856.749951450424
+brfss,test_2025,B_temporal,43,XGB tuned (w),V3,3931.653117642713
+brfss,test_2025,B_temporal,43,XGB tuned (w),DAT-full,3485.2926809589694
+brfss,test_2025,B_temporal,43,XGB tuned (w),DAT-split,3867.909460486364
+brfss,test_2025,B_temporal,43,XGB bag5 (w),V3,4030.4993280311064
+brfss,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,3512.957644173891
+brfss,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,4013.6945932193753
+brfss,test_2025,B_temporal,43,LR (w),V3,3990.026763608047
+brfss,test_2025,B_temporal,43,LR (w),DAT-full,3543.8377271183103
+brfss,test_2025,B_temporal,43,LR (w),DAT-split,3844.119878302716
+brfss,test_2025,B_temporal,43,RF (w),V3,3962.7025137635624
+brfss,test_2025,B_temporal,43,RF (w),DAT-full,3622.945476149527
+brfss,test_2025,B_temporal,43,RF (w),DAT-split,4011.299823784332
+brfss,test_2025,B_temporal,43,LightGBM (w),V3,3952.1407998176583
+brfss,test_2025,B_temporal,43,LightGBM (w),DAT-full,3562.6052660232695
+brfss,test_2025,B_temporal,43,LightGBM (w),DAT-split,4053.9748556682453
+brfss,test_2025,B_temporal,43,Stacking (w),V3,4015.634124148465
+brfss,test_2025,B_temporal,43,Stacking (w),DAT-full,3705.7502287701095
+brfss,test_2025,B_temporal,43,Stacking (w),DAT-split,4045.803060046185
+brfss,test_2025,B_temporal,43,Reweighing + XGB,V3,3867.6419143020985
+brfss,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,3330.0492234629132
+brfss,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,3690.702548824981
+brfss,test_2025,B_temporal,43,MLP (w),V3,3726.7842031267096
+brfss,test_2025,B_temporal,43,MLP (w),DAT-full,3317.5399799756265
+brfss,test_2025,B_temporal,43,MLP (w),DAT-split,3746.599686858565
+brfss,test_2025,B_temporal,43,Linear SVM (w),V3,4000.008939039651
+brfss,test_2025,B_temporal,43,Linear SVM (w),DAT-full,3527.298470337456
+brfss,test_2025,B_temporal,43,Linear SVM (w),DAT-split,3796.6562762104713
+brfss,test_2025,B_temporal,43,Voting (w),V3,3925.926159743903
+brfss,test_2025,B_temporal,43,Voting (w),DAT-full,3480.752755082913
+brfss,test_2025,B_temporal,43,Voting (w),DAT-split,3999.4854191011173
+brfss,test_2024,A_random_2024,44,SAFS (ours),V3,3683.1362970778478
+brfss,test_2024,A_random_2024,44,SAFS (ours),DAT-full,3326.3435067991477
+brfss,test_2024,A_random_2024,44,SAFS (ours),DAT-split,3837.3480006355912
+brfss,test_2024,A_random_2024,44,XGB (w),V3,3787.0251797470128
+brfss,test_2024,A_random_2024,44,XGB (w),DAT-full,3321.6069946472953
+brfss,test_2024,A_random_2024,44,XGB (w),DAT-split,4029.471645666398
+brfss,test_2024,A_random_2024,44,XGB no weights,V3,3801.5219359220864
+brfss,test_2024,A_random_2024,44,XGB no weights,DAT-full,3351.1563244078557
+brfss,test_2024,A_random_2024,44,XGB no weights,DAT-split,4011.833456826733
+brfss,test_2024,A_random_2024,44,XGB tuned (w),V3,3888.206296067811
+brfss,test_2024,A_random_2024,44,XGB tuned (w),DAT-full,3498.4201538990055
+brfss,test_2024,A_random_2024,44,XGB tuned (w),DAT-split,4157.544843615383
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),V3,3734.1876109476366
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),DAT-full,3249.139461112895
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),DAT-split,4006.990980597547
+brfss,test_2024,A_random_2024,44,LR (w),V3,3973.7800827749543
+brfss,test_2024,A_random_2024,44,LR (w),DAT-full,3492.794593122071
+brfss,test_2024,A_random_2024,44,LR (w),DAT-split,4225.029723471447
+brfss,test_2024,A_random_2024,44,RF (w),V3,3937.2009299022957
+brfss,test_2024,A_random_2024,44,RF (w),DAT-full,3530.465758920999
+brfss,test_2024,A_random_2024,44,RF (w),DAT-split,4118.048732783688
+brfss,test_2024,A_random_2024,44,LightGBM (w),V3,3796.7964230183725
+brfss,test_2024,A_random_2024,44,LightGBM (w),DAT-full,3377.544894502246
+brfss,test_2024,A_random_2024,44,LightGBM (w),DAT-split,4026.670308164098
+brfss,test_2024,A_random_2024,44,Stacking (w),V3,3932.408111317954
+brfss,test_2024,A_random_2024,44,Stacking (w),DAT-full,3521.4353504716173
+brfss,test_2024,A_random_2024,44,Stacking (w),DAT-split,4109.550678558732
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,V3,3698.978929643344
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,DAT-full,3244.7362976644213
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,DAT-split,3857.785557755836
+brfss,test_2024,A_random_2024,44,MLP (w),V3,4047.0499336619746
+brfss,test_2024,A_random_2024,44,MLP (w),DAT-full,3505.7179543855686
+brfss,test_2024,A_random_2024,44,MLP (w),DAT-split,4193.875179633472
+brfss,test_2024,A_random_2024,44,Linear SVM (w),V3,3941.886951992321
+brfss,test_2024,A_random_2024,44,Linear SVM (w),DAT-full,3517.0085570562787
+brfss,test_2024,A_random_2024,44,Linear SVM (w),DAT-split,4208.140086709767
+brfss,test_2024,A_random_2024,44,Voting (w),V3,3781.3300740589525
+brfss,test_2024,A_random_2024,44,Voting (w),DAT-full,3343.064010760822
+brfss,test_2024,A_random_2024,44,Voting (w),DAT-split,4071.2071686413624
+brfss,test_2025,B_temporal,44,SAFS (ours),V3,3889.55351213841
+brfss,test_2025,B_temporal,44,SAFS (ours),DAT-full,3499.198877991236
+brfss,test_2025,B_temporal,44,SAFS (ours),DAT-split,3547.864727501628
+brfss,test_2025,B_temporal,44,XGB (w),V3,4103.289916060422
+brfss,test_2025,B_temporal,44,XGB (w),DAT-full,3480.622978738817
+brfss,test_2025,B_temporal,44,XGB (w),DAT-split,4101.09111079968
+brfss,test_2025,B_temporal,44,XGB no weights,V3,3892.5110250171715
+brfss,test_2025,B_temporal,44,XGB no weights,DAT-full,3244.800774374867
+brfss,test_2025,B_temporal,44,XGB no weights,DAT-split,3689.75658081187
+brfss,test_2025,B_temporal,44,XGB tuned (w),V3,3978.6602313817502
+brfss,test_2025,B_temporal,44,XGB tuned (w),DAT-full,3396.682806230928
+brfss,test_2025,B_temporal,44,XGB tuned (w),DAT-split,3824.3873891068715
+brfss,test_2025,B_temporal,44,XGB bag5 (w),V3,4218.5448599450865
+brfss,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,3503.813560167657
+brfss,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,4046.6790624995588
+brfss,test_2025,B_temporal,44,LR (w),V3,4304.79064667578
+brfss,test_2025,B_temporal,44,LR (w),DAT-full,3590.083213000645
+brfss,test_2025,B_temporal,44,LR (w),DAT-split,4092.228839642439
+brfss,test_2025,B_temporal,44,RF (w),V3,3663.681517967232
+brfss,test_2025,B_temporal,44,RF (w),DAT-full,3297.566476340346
+brfss,test_2025,B_temporal,44,RF (w),DAT-split,3564.2656646896576
+brfss,test_2025,B_temporal,44,LightGBM (w),V3,4070.7229100366335
+brfss,test_2025,B_temporal,44,LightGBM (w),DAT-full,3505.6236136177736
+brfss,test_2025,B_temporal,44,LightGBM (w),DAT-split,3822.1596757975217
+brfss,test_2025,B_temporal,44,Stacking (w),V3,3754.437272706202
+brfss,test_2025,B_temporal,44,Stacking (w),DAT-full,3382.192226950441
+brfss,test_2025,B_temporal,44,Stacking (w),DAT-split,3660.685254772011
+brfss,test_2025,B_temporal,44,Reweighing + XGB,V3,3889.119662290113
+brfss,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,3318.2522430528816
+brfss,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,3544.5964620555355
+brfss,test_2025,B_temporal,44,MLP (w),V3,4274.247996633081
+brfss,test_2025,B_temporal,44,MLP (w),DAT-full,3513.491626285028
+brfss,test_2025,B_temporal,44,MLP (w),DAT-split,3809.5370102553984
+brfss,test_2025,B_temporal,44,Linear SVM (w),V3,4224.128442310192
+brfss,test_2025,B_temporal,44,Linear SVM (w),DAT-full,3562.559276339907
+brfss,test_2025,B_temporal,44,Linear SVM (w),DAT-split,3982.0092927169408
+brfss,test_2025,B_temporal,44,Voting (w),V3,4115.015955700506
+brfss,test_2025,B_temporal,44,Voting (w),DAT-full,3508.3838556258
+brfss,test_2025,B_temporal,44,Voting (w),DAT-split,3860.851545555345
+brfss,test_2024,A_random_2024,45,SAFS (ours),V3,3548.499432210862
+brfss,test_2024,A_random_2024,45,SAFS (ours),DAT-full,3245.5208577798076
+brfss,test_2024,A_random_2024,45,SAFS (ours),DAT-split,3902.4873584409006
+brfss,test_2024,A_random_2024,45,XGB (w),V3,3737.812872474991
+brfss,test_2024,A_random_2024,45,XGB (w),DAT-full,3380.2386795165194
+brfss,test_2024,A_random_2024,45,XGB (w),DAT-split,3966.5227424857344
+brfss,test_2024,A_random_2024,45,XGB no weights,V3,3766.7523466826997
+brfss,test_2024,A_random_2024,45,XGB no weights,DAT-full,3359.7511259414505
+brfss,test_2024,A_random_2024,45,XGB no weights,DAT-split,3992.8446962193266
+brfss,test_2024,A_random_2024,45,XGB tuned (w),V3,3752.729144295169
+brfss,test_2024,A_random_2024,45,XGB tuned (w),DAT-full,3334.7606868960297
+brfss,test_2024,A_random_2024,45,XGB tuned (w),DAT-split,3914.744348080996
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),V3,3688.145364868376
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),DAT-full,3301.7979085845272
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),DAT-split,3971.395587251165
+brfss,test_2024,A_random_2024,45,LR (w),V3,3988.1349306411703
+brfss,test_2024,A_random_2024,45,LR (w),DAT-full,3463.6230418814193
+brfss,test_2024,A_random_2024,45,LR (w),DAT-split,4195.274476832593
+brfss,test_2024,A_random_2024,45,RF (w),V3,3919.7816911679897
+brfss,test_2024,A_random_2024,45,RF (w),DAT-full,3569.766309629175
+brfss,test_2024,A_random_2024,45,RF (w),DAT-split,3977.973319886164
+brfss,test_2024,A_random_2024,45,LightGBM (w),V3,3716.32088126384
+brfss,test_2024,A_random_2024,45,LightGBM (w),DAT-full,3297.56337894007
+brfss,test_2024,A_random_2024,45,LightGBM (w),DAT-split,3993.3984383412917
+brfss,test_2024,A_random_2024,45,Stacking (w),V3,3965.7396656441074
+brfss,test_2024,A_random_2024,45,Stacking (w),DAT-full,3582.5109366181573
+brfss,test_2024,A_random_2024,45,Stacking (w),DAT-split,4148.854286556367
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,V3,3755.5722142223067
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,DAT-full,3277.7391518038544
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,DAT-split,3932.370581535875
+brfss,test_2024,A_random_2024,45,MLP (w),V3,3693.3542847404383
+brfss,test_2024,A_random_2024,45,MLP (w),DAT-full,3221.393664681732
+brfss,test_2024,A_random_2024,45,MLP (w),DAT-split,3947.5179477053243
+brfss,test_2024,A_random_2024,45,Linear SVM (w),V3,3989.4430881483336
+brfss,test_2024,A_random_2024,45,Linear SVM (w),DAT-full,3447.0056806496814
+brfss,test_2024,A_random_2024,45,Linear SVM (w),DAT-split,4150.932570718629
+brfss,test_2024,A_random_2024,45,Voting (w),V3,3639.8831057956363
+brfss,test_2024,A_random_2024,45,Voting (w),DAT-full,3286.6525832358825
+brfss,test_2024,A_random_2024,45,Voting (w),DAT-split,3912.8575295892756
+brfss,test_2025,B_temporal,45,SAFS (ours),V3,3787.944623342704
+brfss,test_2025,B_temporal,45,SAFS (ours),DAT-full,3425.3881466209054
+brfss,test_2025,B_temporal,45,SAFS (ours),DAT-split,4248.587972209305
+brfss,test_2025,B_temporal,45,XGB (w),V3,4160.322125841726
+brfss,test_2025,B_temporal,45,XGB (w),DAT-full,3532.188852021526
+brfss,test_2025,B_temporal,45,XGB (w),DAT-split,4880.841435998898
+brfss,test_2025,B_temporal,45,XGB no weights,V3,3856.5702312492595
+brfss,test_2025,B_temporal,45,XGB no weights,DAT-full,3297.2438749220137
+brfss,test_2025,B_temporal,45,XGB no weights,DAT-split,4593.588140454212
+brfss,test_2025,B_temporal,45,XGB tuned (w),V3,3911.0224571677113
+brfss,test_2025,B_temporal,45,XGB tuned (w),DAT-full,3336.462385058642
+brfss,test_2025,B_temporal,45,XGB tuned (w),DAT-split,4741.261674658327
+brfss,test_2025,B_temporal,45,XGB bag5 (w),V3,4114.295976261682
+brfss,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,3499.3569403300676
+brfss,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,4719.0408215859
+brfss,test_2025,B_temporal,45,LR (w),V3,3968.639570747694
+brfss,test_2025,B_temporal,45,LR (w),DAT-full,3437.061799793495
+brfss,test_2025,B_temporal,45,LR (w),DAT-split,4873.349926801093
+brfss,test_2025,B_temporal,45,RF (w),V3,3986.333557726779
+brfss,test_2025,B_temporal,45,RF (w),DAT-full,3555.7595218146366
+brfss,test_2025,B_temporal,45,RF (w),DAT-split,4477.889187084175
+brfss,test_2025,B_temporal,45,LightGBM (w),V3,4202.359137508377
+brfss,test_2025,B_temporal,45,LightGBM (w),DAT-full,3644.4395847196874
+brfss,test_2025,B_temporal,45,LightGBM (w),DAT-split,4773.095892171531
+brfss,test_2025,B_temporal,45,Stacking (w),V3,4134.1697673292065
+brfss,test_2025,B_temporal,45,Stacking (w),DAT-full,3684.8508840910954
+brfss,test_2025,B_temporal,45,Stacking (w),DAT-split,4570.953521559329
+brfss,test_2025,B_temporal,45,Reweighing + XGB,V3,3995.8042996909
+brfss,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,3450.954661133137
+brfss,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,4493.8501176159425
+brfss,test_2025,B_temporal,45,MLP (w),V3,3946.9917829784167
+brfss,test_2025,B_temporal,45,MLP (w),DAT-full,3514.506582055468
+brfss,test_2025,B_temporal,45,MLP (w),DAT-split,4512.078021138999
+brfss,test_2025,B_temporal,45,Linear SVM (w),V3,3944.059286514089
+brfss,test_2025,B_temporal,45,Linear SVM (w),DAT-full,3436.73829231321
+brfss,test_2025,B_temporal,45,Linear SVM (w),DAT-split,4847.875342901931
+brfss,test_2025,B_temporal,45,Voting (w),V3,3895.3294866419337
+brfss,test_2025,B_temporal,45,Voting (w),DAT-full,3367.3664601723176
+brfss,test_2025,B_temporal,45,Voting (w),DAT-split,4707.915967850504
+brfss,test_2024,A_random_2024,46,SAFS (ours),V3,3891.4915149951767
+brfss,test_2024,A_random_2024,46,SAFS (ours),DAT-full,3576.567065820636
+brfss,test_2024,A_random_2024,46,SAFS (ours),DAT-split,4018.303837448869
+brfss,test_2024,A_random_2024,46,XGB (w),V3,4182.642953884408
+brfss,test_2024,A_random_2024,46,XGB (w),DAT-full,3700.7610936777564
+brfss,test_2024,A_random_2024,46,XGB (w),DAT-split,4355.200517225684
+brfss,test_2024,A_random_2024,46,XGB no weights,V3,4140.395607014219
+brfss,test_2024,A_random_2024,46,XGB no weights,DAT-full,3726.9924087023464
+brfss,test_2024,A_random_2024,46,XGB no weights,DAT-split,4186.346781702118
+brfss,test_2024,A_random_2024,46,XGB tuned (w),V3,4127.143357918915
+brfss,test_2024,A_random_2024,46,XGB tuned (w),DAT-full,3724.2951328466747
+brfss,test_2024,A_random_2024,46,XGB tuned (w),DAT-split,4017.931668216926
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),V3,4149.974207097764
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),DAT-full,3677.847991968119
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),DAT-split,4061.1115230866667
+brfss,test_2024,A_random_2024,46,LR (w),V3,4355.389788816173
+brfss,test_2024,A_random_2024,46,LR (w),DAT-full,3903.9458503054216
+brfss,test_2024,A_random_2024,46,LR (w),DAT-split,4288.304271706264
+brfss,test_2024,A_random_2024,46,RF (w),V3,4027.0251643661722
+brfss,test_2024,A_random_2024,46,RF (w),DAT-full,3723.684789510619
+brfss,test_2024,A_random_2024,46,RF (w),DAT-split,4280.047149364335
+brfss,test_2024,A_random_2024,46,LightGBM (w),V3,4232.6854530836445
+brfss,test_2024,A_random_2024,46,LightGBM (w),DAT-full,3812.145316106179
+brfss,test_2024,A_random_2024,46,LightGBM (w),DAT-split,4356.950546196734
+brfss,test_2024,A_random_2024,46,Stacking (w),V3,4186.543472330879
+brfss,test_2024,A_random_2024,46,Stacking (w),DAT-full,3820.0876986137578
+brfss,test_2024,A_random_2024,46,Stacking (w),DAT-split,4224.979214353205
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,V3,4120.523361541566
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,DAT-full,3724.8604442297087
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,DAT-split,3971.172651027711
+brfss,test_2024,A_random_2024,46,MLP (w),V3,4367.838843371557
+brfss,test_2024,A_random_2024,46,MLP (w),DAT-full,3879.2570332910245
+brfss,test_2024,A_random_2024,46,MLP (w),DAT-split,4213.982723898932
+brfss,test_2024,A_random_2024,46,Linear SVM (w),V3,4290.130654219528
+brfss,test_2024,A_random_2024,46,Linear SVM (w),DAT-full,3907.614565391915
+brfss,test_2024,A_random_2024,46,Linear SVM (w),DAT-split,4243.226453306009
+brfss,test_2024,A_random_2024,46,Voting (w),V3,4058.422620332683
+brfss,test_2024,A_random_2024,46,Voting (w),DAT-full,3633.715483137738
+brfss,test_2024,A_random_2024,46,Voting (w),DAT-split,4357.962417566827
+brfss,test_2025,B_temporal,46,SAFS (ours),V3,3591.7445798170106
+brfss,test_2025,B_temporal,46,SAFS (ours),DAT-full,3203.7672434912633
+brfss,test_2025,B_temporal,46,SAFS (ours),DAT-split,3660.192067270449
+brfss,test_2025,B_temporal,46,XGB (w),V3,3690.0735862770466
+brfss,test_2025,B_temporal,46,XGB (w),DAT-full,3225.340238541275
+brfss,test_2025,B_temporal,46,XGB (w),DAT-split,3820.136319953149
+brfss,test_2025,B_temporal,46,XGB no weights,V3,3567.7205511734487
+brfss,test_2025,B_temporal,46,XGB no weights,DAT-full,3126.2672769250403
+brfss,test_2025,B_temporal,46,XGB no weights,DAT-split,3500.7245509748514
+brfss,test_2025,B_temporal,46,XGB tuned (w),V3,3754.4101041369067
+brfss,test_2025,B_temporal,46,XGB tuned (w),DAT-full,3372.7741310098295
+brfss,test_2025,B_temporal,46,XGB tuned (w),DAT-split,3758.5716842904685
+brfss,test_2025,B_temporal,46,XGB bag5 (w),V3,3821.099695388421
+brfss,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,3379.148326862324
+brfss,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,3700.0632474447507
+brfss,test_2025,B_temporal,46,LR (w),V3,3721.415708500653
+brfss,test_2025,B_temporal,46,LR (w),DAT-full,3291.9126493958775
+brfss,test_2025,B_temporal,46,LR (w),DAT-split,3795.1668787026565
+brfss,test_2025,B_temporal,46,RF (w),V3,3767.5035622123874
+brfss,test_2025,B_temporal,46,RF (w),DAT-full,3340.8958981866076
+brfss,test_2025,B_temporal,46,RF (w),DAT-split,3663.5435237281795
+brfss,test_2025,B_temporal,46,LightGBM (w),V3,3707.257528743473
+brfss,test_2025,B_temporal,46,LightGBM (w),DAT-full,3326.1190509045105
+brfss,test_2025,B_temporal,46,LightGBM (w),DAT-split,3810.8187542964774
+brfss,test_2025,B_temporal,46,Stacking (w),V3,3747.9363745165406
+brfss,test_2025,B_temporal,46,Stacking (w),DAT-full,3376.7450794134556
+brfss,test_2025,B_temporal,46,Stacking (w),DAT-split,3694.8898553635095
+brfss,test_2025,B_temporal,46,Reweighing + XGB,V3,3999.5232527793696
+brfss,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,3502.6040360130305
+brfss,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,3874.5935242334285
+brfss,test_2025,B_temporal,46,MLP (w),V3,3679.0404567100218
+brfss,test_2025,B_temporal,46,MLP (w),DAT-full,3261.3210741456246
+brfss,test_2025,B_temporal,46,MLP (w),DAT-split,3702.791047004685
+brfss,test_2025,B_temporal,46,Linear SVM (w),V3,3771.843845390652
+brfss,test_2025,B_temporal,46,Linear SVM (w),DAT-full,3325.300530381411
+brfss,test_2025,B_temporal,46,Linear SVM (w),DAT-split,3839.3882453036217
+brfss,test_2025,B_temporal,46,Voting (w),V3,3673.3871264839786
+brfss,test_2025,B_temporal,46,Voting (w),DAT-full,3266.9655590734096
+brfss,test_2025,B_temporal,46,Voting (w),DAT-split,3699.103191255428

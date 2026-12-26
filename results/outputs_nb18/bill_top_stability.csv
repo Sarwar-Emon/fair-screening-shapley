@@ -1,0 +1,10 @@
+dataset,group,share of replicates on top
+brfss,g_sex=Male,0.45
+brfss,g_age=65+,0.3
+brfss,g_race=Asian,0.25
+nhis,g_race=Asian,0.45
+nhis,g_pov=>2x poverty,0.35
+nhis,g_age=35-49,0.1
+nhis,g_race=Other,0.075
+nhis,g_sex=Male,0.025
+nsduh,g_age=65+,1.0

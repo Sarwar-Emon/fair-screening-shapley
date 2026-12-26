@@ -1,0 +1,17 @@
+scoring,metric,tests where the best method changes,tests
+measure,AUROC,1,7
+measure,g_age_gap,2,7
+measure,g_pov_gap,4,7
+measure,g_race_gap,1,7
+measure,g_sex_gap,3,7
+measure,max_fpr_gap,0,7
+measure,max_tpr_gap,2,7
+measure,worst_group_sens,3,7
+naive,AUROC,1,7
+naive,g_age_gap,4,7
+naive,g_pov_gap,6,7
+naive,g_race_gap,1,7
+naive,g_sex_gap,4,7
+naive,max_fpr_gap,1,7
+naive,max_tpr_gap,2,7
+naive,worst_group_sens,4,7

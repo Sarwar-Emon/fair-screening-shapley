@@ -1,0 +1,19 @@
+dataset,structure,intersection share %
+brfss,S1 marginal only,0.0
+brfss,S2 marginal + age x sex (Owen 5),38.474332355960996
+brfss,S3 marginal + race x sex (Owen 5),44.67328582985589
+brfss,"S4 all, 6 families (Owen)",62.49109183297339
+brfss,"S5 all, 4 nested families (Owen)",60.051391134913985
+brfss,"S6 all, plain Shapley",58.12259334342807
+nhis,S1 marginal only,0.0
+nhis,S2 marginal + age x sex (Owen 5),48.36647187550704
+nhis,S3 marginal + race x sex (Owen 5),67.7605372709366
+nhis,"S4 all, 6 families (Owen)",82.43118479562887
+nhis,"S5 all, 4 nested families (Owen)",79.75735924028793
+nhis,"S6 all, plain Shapley",79.53629113266818
+nsduh,S1 marginal only,0.0
+nsduh,S2 marginal + age x sex (Owen 5),52.28988433901331
+nsduh,S3 marginal + race x sex (Owen 5),25.29142754601591
+nsduh,"S4 all, 6 families (Owen)",60.40105228178307
+nsduh,"S5 all, 4 nested families (Owen)",60.09567082508664
+nsduh,"S6 all, plain Shapley",56.9524029110821

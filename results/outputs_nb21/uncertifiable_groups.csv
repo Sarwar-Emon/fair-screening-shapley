@@ -1,0 +1,16 @@
+dataset,population,group,share of draws uncertifiable
+brfss,test_2025,g_race=Asian,0.006666666666666667
+nhis,test_2025,g_race=Other,0.92
+nhis,test_2025,g_race=Asian,0.75
+nhis,test_2025,g_age=18-25,0.001
+nhis,test_2025,g_race=Black,0.001
+nsduh,test_2024,g_race=Asian,0.652
+nsduh,test_2024,g_race=Other,0.212
+nsduh,test_2024,g_age=65+,0.167
+nsduh,test_2024,g_age=50-64,0.01
+nsduh,test_2025,g_race=Asian,0.755
+nsduh,test_2025,g_age=65+,0.611
+nsduh,test_2025,g_race=Other,0.225
+nsduh,test_2025,g_race=Black,0.034
+nsduh,test_2025,g_age=50-64,0.029
+nsduh,test_2025,g_race=Hispanic,0.002

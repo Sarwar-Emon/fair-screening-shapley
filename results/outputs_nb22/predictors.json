@@ -1,0 +1,153 @@
+{
+ "nsduh": {
+  "outcome": "Past-year major depressive episode (AMDEYR)",
+  "views": {
+   "demographics": [
+    "AGE3",
+    "IRSEX",
+    "NEWRACE2",
+    "COUTYP4",
+    "SERVICE"
+   ],
+   "social": [
+    "IRMARIT",
+    "IRHHSIZ2",
+    "EDFAM18",
+    "NRCH17_2"
+   ],
+   "socioeconomic": [
+    "EDUHIGHCAT",
+    "IRWRKSTAT18",
+    "INCOME",
+    "POVERTY3",
+    "GOVTPROG"
+   ],
+   "health_access": [
+    "HEALTH2",
+    "IRINSUR4",
+    "PRVHLTIN",
+    "CAIDCHIP",
+    "MEDICARE",
+    "CHAMPUS"
+   ],
+   "substance_use": [
+    "CIGMON",
+    "TOBMON",
+    "NICVAPMON",
+    "ALCMON",
+    "BNGDRKMON",
+    "HVYDRKMON",
+    "MRJMON",
+    "MRJYR",
+    "COCYR",
+    "HERYR",
+    "HALLUCYR",
+    "METHAMYR",
+    "PNRNMYR",
+    "TRQNMYR",
+    "STMNMYR",
+    "SEDNMYR",
+    "ILLYR",
+    "ILLMON"
+   ],
+   "justice": [
+    "BOOKED"
+   ]
+  }
+ },
+ "nhis": {
+  "outcome": "Current depressive symptoms (PHQ-8 >= 10)",
+  "views": {
+   "demographics": [
+    "AGEBIN",
+    "SEX_A",
+    "HISPALLP_A",
+    "URBRRL_H",
+    "REGION"
+   ],
+   "social": [
+    "MARSTAT_A",
+    "PCNTADLT_A",
+    "PCNTKIDS_A"
+   ],
+   "socioeconomic": [
+    "EDU4",
+    "RATCAT_A",
+    "EMPLWK"
+   ],
+   "health_access": [
+    "PHSTAT_A",
+    "HICOV_A",
+    "MEDICARE_A",
+    "MEDICAID_A",
+    "PRIVATE_A",
+    "HYPEV_A",
+    "CHDEV_A",
+    "DIBEV_A",
+    "ASEV_A",
+    "ARTHEV_A",
+    "COPDEV_A",
+    "CANEV_A",
+    "BMICAT_A"
+   ],
+   "substance_use": [
+    "SMKCIGST_A",
+    "ECIGNOW_A"
+   ]
+  }
+ },
+ "brfss": {
+  "outcome": "Ever told by a health professional: depressive disorder (ADDEPEV3)",
+  "views": {
+   "demographics": [
+    "AGEBIN",
+    "SEX",
+    "RACE",
+    "URBAN",
+    "STATE"
+   ],
+   "social": [
+    "MARITAL",
+    "KIDS",
+    "ADULTS",
+    "RENT",
+    "VET"
+   ],
+   "socioeconomic": [
+    "EDUC",
+    "INCOME",
+    "EMPLOY"
+   ],
+   "health_access": [
+    "GENHLTH",
+    "PHYSDAYS",
+    "HLTHPLN",
+    "PERSDOC",
+    "MEDCOST",
+    "CHECKUP",
+    "EXERCISE",
+    "BMI",
+    "HEARTATK",
+    "CHD",
+    "STROKE",
+    "ASTHMA",
+    "COPD",
+    "KIDNEY",
+    "DIABETES",
+    "ARTHRITIS",
+    "SKINCANCER",
+    "OTHCANCER",
+    "DIFFWALK",
+    "DIFFDRES",
+    "DIFFALON",
+    "DEAF",
+    "BLIND"
+   ],
+   "substance_use": [
+    "SMOKER",
+    "BINGE",
+    "HEAVYDRK"
+   ]
+  }
+ }
+}

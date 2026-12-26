@@ -1,0 +1,18 @@
+dataset,name,on top
+brfss,g_sex=Male,0.45
+brfss,g_age=65+,0.345
+brfss,g_race=Asian,0.1925
+brfss,g_pov=>=$50k,0.0075
+brfss,g_race=Hispanic,0.005
+nhis,g_pov=>2x poverty,0.3325
+nhis,g_race=Other,0.245
+nhis,g_age=26-34,0.12
+nhis,g_sex=Male,0.11
+nhis,g_race=Asian,0.0875
+nhis,g_age=35-49,0.0525
+nhis,g_race=Hispanic,0.0275
+nhis,g_age=65+,0.02
+nhis,g_race=Black,0.005
+nsduh,g_age=65+,0.975
+nsduh,g_age=50-64,0.02
+nsduh,g_sex=Male,0.005

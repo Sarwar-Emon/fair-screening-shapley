@@ -1,0 +1,9 @@
+dataset,population,design,draws with KG falling back to Kish
+nsduh,test_2024,poisson,0.176
+nsduh,test_2024,onepsu,0.0
+nsduh,test_2025,poisson,0.488
+nsduh,test_2025,onepsu,0.0
+nhis,test_2025,poisson,0.917
+nhis,test_2025,stratified,0.92
+brfss,test_2025,poisson,0.0
+brfss,test_2025,stratified,0.0

@@ -1,0 +1,113 @@
+dataset,test,metric,scoring,best_correct,best_if_weights_ignored,pick_changes
+nsduh,test_2021_2024,worst_group_sens,measure,SAFS + age thr,SAFS + group thr,True
+nsduh,test_2021_2024,worst_group_sens,naive,SAFS + age thr,ThresholdOptimizer (label),True
+nsduh,test_2021_2024,max_tpr_gap,measure,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2021_2024,max_tpr_gap,naive,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2021_2024,g_age_gap,measure,SAFS + age thr,SAFS + group thr,True
+nsduh,test_2021_2024,g_age_gap,naive,SAFS + age thr,SAFS + age thr,False
+nsduh,test_2021_2024,g_race_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2021_2024,g_race_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2021_2024,g_sex_gap,measure,ExpGrad TPR (label),RF (w),True
+nsduh,test_2021_2024,g_sex_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2021_2024,g_pov_gap,measure,Reweighing + XGB,ExpGrad TPR (label),True
+nsduh,test_2021_2024,g_pov_gap,naive,Reweighing + XGB,ExpGrad TPR (label),True
+nsduh,test_2021_2024,max_fpr_gap,measure,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2021_2024,max_fpr_gap,naive,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2021_2024,AUROC,measure,XGB no weights,XGB no weights,False
+nsduh,test_2021_2024,AUROC,naive,XGB no weights,XGB no weights,False
+nsduh,test_2024,worst_group_sens,measure,SAFS + group thr,Reweighing + XGB,True
+nsduh,test_2024,worst_group_sens,naive,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2024,max_tpr_gap,measure,SAFS + group thr,ExpGrad TPR (label),True
+nsduh,test_2024,max_tpr_gap,naive,SAFS + group thr,ExpGrad TPR (label),True
+nsduh,test_2024,g_age_gap,measure,SAFS + group thr,SAFS + group thr,False
+nsduh,test_2024,g_age_gap,naive,SAFS + group thr,SAFS + age thr,True
+nsduh,test_2024,g_race_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2024,g_race_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2024,g_sex_gap,measure,RF (w),RF (w),False
+nsduh,test_2024,g_sex_gap,naive,RF (w),ExpGrad TPR (label),True
+nsduh,test_2024,g_pov_gap,measure,ExpGrad TPR (label),Reweighing + XGB,True
+nsduh,test_2024,g_pov_gap,naive,ExpGrad TPR (label),Reweighing + XGB,True
+nsduh,test_2024,max_fpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2024,max_fpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2024,AUROC,measure,Stacking (w),XGB no weights,True
+nsduh,test_2024,AUROC,naive,Stacking (w),XGB no weights,True
+nsduh,test_2025,worst_group_sens,measure,SAFS + age thr,Reweighing + XGB,True
+nsduh,test_2025,worst_group_sens,naive,SAFS + age thr,ThresholdOptimizer (label),True
+nsduh,test_2025,max_tpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,max_tpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,g_age_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,g_age_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,g_race_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,g_race_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,g_sex_gap,measure,RF (w),ExpGrad TPR (label),True
+nsduh,test_2025,g_sex_gap,naive,RF (w),ExpGrad TPR (label),True
+nsduh,test_2025,g_pov_gap,measure,ExpGrad TPR (label),Reweighing + XGB,True
+nsduh,test_2025,g_pov_gap,naive,ExpGrad TPR (label),Reweighing + XGB,True
+nsduh,test_2025,max_fpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,max_fpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nsduh,test_2025,AUROC,measure,Stacking (w),Stacking (w),False
+nsduh,test_2025,AUROC,naive,Stacking (w),Stacking (w),False
+nhis,test_2019_2022,worst_group_sens,measure,RF (w),RF (w),False
+nhis,test_2019_2022,worst_group_sens,naive,RF (w),RF (w),False
+nhis,test_2019_2022,max_tpr_gap,measure,SAFS + group thr,RF (w),True
+nhis,test_2019_2022,max_tpr_gap,naive,SAFS + group thr,RF (w),True
+nhis,test_2019_2022,g_age_gap,measure,LR (w),LR (w),False
+nhis,test_2019_2022,g_age_gap,naive,LR (w),LR (w),False
+nhis,test_2019_2022,g_race_gap,measure,RF (w),RF (w),False
+nhis,test_2019_2022,g_race_gap,naive,RF (w),RF (w),False
+nhis,test_2019_2022,g_sex_gap,measure,RF (w),RF (w),False
+nhis,test_2019_2022,g_sex_gap,naive,RF (w),RF (w),False
+nhis,test_2019_2022,g_pov_gap,measure,ExpGrad TPR (label),Reweighing + XGB,True
+nhis,test_2019_2022,g_pov_gap,naive,ExpGrad TPR (label),SAFS + group thr,True
+nhis,test_2019_2022,max_fpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nhis,test_2019_2022,max_fpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nhis,test_2019_2022,AUROC,measure,Stacking (w),Stacking (w),False
+nhis,test_2019_2022,AUROC,naive,Stacking (w),Stacking (w),False
+nhis,test_2025,worst_group_sens,measure,RF (w),RF (w),False
+nhis,test_2025,worst_group_sens,naive,RF (w),RF (w),False
+nhis,test_2025,max_tpr_gap,measure,LightGBM (w),LightGBM (w),False
+nhis,test_2025,max_tpr_gap,naive,LightGBM (w),LightGBM (w),False
+nhis,test_2025,g_age_gap,measure,XGB no weights,XGB (w),True
+nhis,test_2025,g_age_gap,naive,XGB no weights,XGB (w),True
+nhis,test_2025,g_race_gap,measure,RF (w),RF (w),False
+nhis,test_2025,g_race_gap,naive,RF (w),RF (w),False
+nhis,test_2025,g_sex_gap,measure,SAFS + group thr,SAFS + group thr,False
+nhis,test_2025,g_sex_gap,naive,SAFS + group thr,ExpGrad TPR (label),True
+nhis,test_2025,g_pov_gap,measure,ThresholdOptimizer (label),ThresholdOptimizer (label),False
+nhis,test_2025,g_pov_gap,naive,ThresholdOptimizer (label),ThresholdOptimizer (label),False
+nhis,test_2025,max_fpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+nhis,test_2025,max_fpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+nhis,test_2025,AUROC,measure,SAFS + age thr,SAFS + age thr,False
+nhis,test_2025,AUROC,naive,SAFS + age thr,SAFS + age thr,False
+brfss,test_2024,worst_group_sens,measure,SAFS + group thr,SAFS + group thr,False
+brfss,test_2024,worst_group_sens,naive,SAFS + group thr,ThresholdOptimizer (label),True
+brfss,test_2024,max_tpr_gap,measure,SAFS + group thr,SAFS + group thr,False
+brfss,test_2024,max_tpr_gap,naive,SAFS + group thr,SAFS + group thr,False
+brfss,test_2024,g_age_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2024,g_age_gap,naive,ExpGrad TPR (label),SAFS + age thr,True
+brfss,test_2024,g_race_gap,measure,Reweighing + XGB,ExpGrad TPR (label),True
+brfss,test_2024,g_race_gap,naive,Reweighing + XGB,SAFS + group thr,True
+brfss,test_2024,g_sex_gap,measure,SAFS + group thr,SAFS + age thr,True
+brfss,test_2024,g_sex_gap,naive,SAFS + group thr,SAFS + age thr,True
+brfss,test_2024,g_pov_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2024,g_pov_gap,naive,ExpGrad TPR (label),SAFS + group thr,True
+brfss,test_2024,max_fpr_gap,measure,SAFS + group thr,SAFS + group thr,False
+brfss,test_2024,max_fpr_gap,naive,SAFS + group thr,SAFS + group thr,False
+brfss,test_2024,AUROC,measure,XGB no weights,XGB no weights,False
+brfss,test_2024,AUROC,naive,XGB no weights,XGB no weights,False
+brfss,test_2025,worst_group_sens,measure,Reweighing + XGB,Reweighing + XGB,False
+brfss,test_2025,worst_group_sens,naive,Reweighing + XGB,ThresholdOptimizer (label),True
+brfss,test_2025,max_tpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,max_tpr_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,g_age_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,g_age_gap,naive,ExpGrad TPR (label),SAFS + age thr,True
+brfss,test_2025,g_race_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,g_race_gap,naive,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,g_sex_gap,measure,SAFS + age thr,SAFS + age thr,False
+brfss,test_2025,g_sex_gap,naive,SAFS + age thr,SAFS + age thr,False
+brfss,test_2025,g_pov_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,g_pov_gap,naive,ExpGrad TPR (label),XGB (w) + group thr,True
+brfss,test_2025,max_fpr_gap,measure,ExpGrad TPR (label),ExpGrad TPR (label),False
+brfss,test_2025,max_fpr_gap,naive,ExpGrad TPR (label),SAFS + group thr,True
+brfss,test_2025,AUROC,measure,XGB no weights,XGB no weights,False
+brfss,test_2025,AUROC,naive,XGB no weights,XGB no weights,False

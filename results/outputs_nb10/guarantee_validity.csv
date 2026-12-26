@@ -1,0 +1,295 @@
+dataset,test,base,variant,groups,raw,clear,worst,raw violation rate,clear violation rate
+brfss,test_2024,LR (w),V1 naive floor,75,4,0,0.6977134423094921,0.05333333333333334,0.0
+brfss,test_2024,LR (w),"V2 floor, unweighted CI",75,4,2,0.680444593553701,0.05333333333333334,0.02666666666666667
+brfss,test_2024,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.7538893649172727,0.0,0.0
+brfss,test_2024,LR (w),V3s simultaneous,75,0,0,0.7829772933994449,0.0,0.0
+brfss,test_2024,LightGBM (w),V1 naive floor,75,4,0,0.7012233260554515,0.05333333333333334,0.0
+brfss,test_2024,LightGBM (w),"V2 floor, unweighted CI",75,8,2,0.6782898500774704,0.10666666666666667,0.02666666666666667
+brfss,test_2024,LightGBM (w),"V3 floor, survey-weighted CI",75,0,0,0.7528885463349132,0.0,0.0
+brfss,test_2024,LightGBM (w),V3s simultaneous,75,0,0,0.7940775292365779,0.0,0.0
+brfss,test_2024,RF (w),V1 naive floor,75,1,0,0.7182513499459187,0.013333333333333334,0.0
+brfss,test_2024,RF (w),"V2 floor, unweighted CI",75,0,0,0.7214014091719032,0.0,0.0
+brfss,test_2024,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.76294078177423,0.0,0.0
+brfss,test_2024,RF (w),V3s simultaneous,75,0,0,0.7887015952487487,0.0,0.0
+brfss,test_2024,Reweighing + XGB,V1 naive floor,75,1,0,0.715947302522328,0.013333333333333334,0.0
+brfss,test_2024,Reweighing + XGB,"V2 floor, unweighted CI",75,5,0,0.6927186148124729,0.06666666666666667,0.0
+brfss,test_2024,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.7501658028001033,0.0,0.0
+brfss,test_2024,Reweighing + XGB,V3s simultaneous,75,0,0,0.7763616102605135,0.0,0.0
+brfss,test_2024,SAFS (ours),V0 equal-sens,75,67,44,0.5510728449429843,0.8933333333333333,0.5866666666666667
+brfss,test_2024,SAFS (ours),V1 naive floor,75,1,0,0.7200616162825273,0.013333333333333334,0.0
+brfss,test_2024,SAFS (ours),"V2 floor, unweighted CI",75,5,0,0.7023721270487993,0.06666666666666667,0.0
+brfss,test_2024,SAFS (ours),"V3 floor, survey-weighted CI",75,0,0,0.7652267092207693,0.0,0.0
+brfss,test_2024,SAFS (ours),V3s simultaneous,75,0,0,0.790505682840503,0.0,0.0
+brfss,test_2024,Stacking (w),V1 naive floor,75,0,0,0.716997534038556,0.0,0.0
+brfss,test_2024,Stacking (w),"V2 floor, unweighted CI",75,0,0,0.7235148835240086,0.0,0.0
+brfss,test_2024,Stacking (w),"V3 floor, survey-weighted CI",75,0,0,0.753344128856533,0.0,0.0
+brfss,test_2024,Stacking (w),V3s simultaneous,75,0,0,0.7873697975348932,0.0,0.0
+brfss,test_2024,XGB (w),V0 equal-sens,75,67,47,0.48312282191328837,0.8933333333333333,0.6266666666666667
+brfss,test_2024,XGB (w),V1 naive floor,75,5,0,0.6868949792993437,0.06666666666666667,0.0
+brfss,test_2024,XGB (w),"V2 floor, unweighted CI",75,5,1,0.6727338670926293,0.06666666666666667,0.013333333333333334
+brfss,test_2024,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.7570237694872166,0.0,0.0
+brfss,test_2024,XGB (w),V3s simultaneous,75,0,0,0.7845649514112157,0.0,0.0
+brfss,test_2024,XGB bag5 (w),V1 naive floor,75,4,0,0.6986151168689877,0.05333333333333334,0.0
+brfss,test_2024,XGB bag5 (w),"V2 floor, unweighted CI",75,6,1,0.6664006033281973,0.08,0.013333333333333334
+brfss,test_2024,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.751797001796801,0.0,0.0
+brfss,test_2024,XGB bag5 (w),V3s simultaneous,75,0,0,0.7869642818013703,0.0,0.0
+brfss,test_2024,XGB no weights,V1 naive floor,75,5,0,0.70608025881684,0.06666666666666667,0.0
+brfss,test_2024,XGB no weights,"V2 floor, unweighted CI",75,4,0,0.6904705101614004,0.05333333333333334,0.0
+brfss,test_2024,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.7517115149877507,0.0,0.0
+brfss,test_2024,XGB no weights,V3s simultaneous,75,0,0,0.7810010984069642,0.0,0.0
+brfss,test_2024,XGB tuned (w),V1 naive floor,75,6,0,0.6911501928550627,0.08,0.0
+brfss,test_2024,XGB tuned (w),"V2 floor, unweighted CI",75,4,1,0.6774378346293222,0.05333333333333334,0.013333333333333334
+brfss,test_2024,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.749640286214649,0.0,0.0
+brfss,test_2024,XGB tuned (w),V3s simultaneous,75,0,0,0.7810050115750216,0.0,0.0
+brfss,test_2025,LR (w),V1 naive floor,75,6,2,0.6520994175953113,0.08,0.02666666666666667
+brfss,test_2025,LR (w),"V2 floor, unweighted CI",75,4,1,0.6909041949676178,0.05333333333333334,0.013333333333333334
+brfss,test_2025,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.7522487414933501,0.0,0.0
+brfss,test_2025,LR (w),V3s simultaneous,75,0,0,0.788899352320698,0.0,0.0
+brfss,test_2025,LightGBM (w),V1 naive floor,75,6,3,0.6694410414401535,0.08,0.04
+brfss,test_2025,LightGBM (w),"V2 floor, unweighted CI",75,6,3,0.6974231147067913,0.08,0.04
+brfss,test_2025,LightGBM (w),"V3 floor, survey-weighted CI",75,0,0,0.7529801067626773,0.0,0.0
+brfss,test_2025,LightGBM (w),V3s simultaneous,75,0,0,0.7851233867547089,0.0,0.0
+brfss,test_2025,RF (w),V1 naive floor,75,8,3,0.6622068647717624,0.10666666666666667,0.04
+brfss,test_2025,RF (w),"V2 floor, unweighted CI",75,0,0,0.722949513687669,0.0,0.0
+brfss,test_2025,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.7471306882039279,0.0,0.0
+brfss,test_2025,RF (w),V3s simultaneous,75,0,0,0.7743458372987962,0.0,0.0
+brfss,test_2025,Reweighing + XGB,V1 naive floor,75,3,1,0.6788509660903411,0.04,0.013333333333333334
+brfss,test_2025,Reweighing + XGB,"V2 floor, unweighted CI",75,3,1,0.6981293592545329,0.04,0.013333333333333334
+brfss,test_2025,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.7530249721071879,0.0,0.0
+brfss,test_2025,Reweighing + XGB,V3s simultaneous,75,0,0,0.777127327772144,0.0,0.0
+brfss,test_2025,SAFS (ours),V0 equal-sens,75,60,48,0.5043606930939283,0.8,0.64
+brfss,test_2025,SAFS (ours),V1 naive floor,75,8,3,0.6576948100544138,0.10666666666666667,0.04
+brfss,test_2025,SAFS (ours),"V2 floor, unweighted CI",75,10,2,0.6895675578867435,0.13333333333333333,0.02666666666666667
+brfss,test_2025,SAFS (ours),"V3 floor, survey-weighted CI",75,0,0,0.7420591690079633,0.0,0.0
+brfss,test_2025,SAFS (ours),V3s simultaneous,75,0,0,0.7743615521208735,0.0,0.0
+brfss,test_2025,Stacking (w),V1 naive floor,75,6,3,0.6664221146042489,0.08,0.04
+brfss,test_2025,Stacking (w),"V2 floor, unweighted CI",75,0,0,0.7260983317454873,0.0,0.0
+brfss,test_2025,Stacking (w),"V3 floor, survey-weighted CI",75,0,0,0.7444408177266062,0.0,0.0
+brfss,test_2025,Stacking (w),V3s simultaneous,75,0,0,0.7714720373805133,0.0,0.0
+brfss,test_2025,XGB (w),V0 equal-sens,75,56,50,0.460783712783204,0.7466666666666667,0.6666666666666666
+brfss,test_2025,XGB (w),V1 naive floor,75,7,2,0.6560301483177475,0.09333333333333334,0.02666666666666667
+brfss,test_2025,XGB (w),"V2 floor, unweighted CI",75,8,2,0.6851950536601936,0.10666666666666667,0.02666666666666667
+brfss,test_2025,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.7572281970715061,0.0,0.0
+brfss,test_2025,XGB (w),V3s simultaneous,75,0,0,0.7944385373056145,0.0,0.0
+brfss,test_2025,XGB bag5 (w),V1 naive floor,75,5,2,0.6675302492828842,0.06666666666666667,0.02666666666666667
+brfss,test_2025,XGB bag5 (w),"V2 floor, unweighted CI",75,8,3,0.6901879753333418,0.10666666666666667,0.04
+brfss,test_2025,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.7592748563096915,0.0,0.0
+brfss,test_2025,XGB bag5 (w),V3s simultaneous,75,0,0,0.7964808347231862,0.0,0.0
+brfss,test_2025,XGB no weights,V1 naive floor,75,7,2,0.6752610568757674,0.09333333333333334,0.02666666666666667
+brfss,test_2025,XGB no weights,"V2 floor, unweighted CI",75,2,0,0.705200446788389,0.02666666666666667,0.0
+brfss,test_2025,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.7536744674363971,0.0,0.0
+brfss,test_2025,XGB no weights,V3s simultaneous,75,0,0,0.7832862225740577,0.0,0.0
+brfss,test_2025,XGB tuned (w),V1 naive floor,75,6,3,0.6447854750829503,0.08,0.04
+brfss,test_2025,XGB tuned (w),"V2 floor, unweighted CI",75,6,3,0.6859990127732996,0.08,0.04
+brfss,test_2025,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.7518000834861435,0.0,0.0
+brfss,test_2025,XGB tuned (w),V3s simultaneous,75,0,0,0.7880693127165909,0.0,0.0
+nhis,test_2019_2022,LR (w),V1 naive floor,75,25,2,0.6132821053245623,0.3333333333333333,0.02666666666666667
+nhis,test_2019_2022,LR (w),"V2 floor, unweighted CI",75,6,0,0.6868148561769929,0.08,0.0
+nhis,test_2019_2022,LR (w),"V3 floor, survey-weighted CI",75,2,0,0.7081931253217548,0.02666666666666667,0.0
+nhis,test_2019_2022,LR (w),V3s simultaneous,75,0,0,0.7860450618024479,0.0,0.0
+nhis,test_2019_2022,LightGBM (w),V1 naive floor,75,25,0,0.6177697389753866,0.3333333333333333,0.0
+nhis,test_2019_2022,LightGBM (w),"V2 floor, unweighted CI",75,8,0,0.6688664766870002,0.10666666666666667,0.0
+nhis,test_2019_2022,LightGBM (w),"V3 floor, survey-weighted CI",75,1,0,0.7284762119077008,0.013333333333333334,0.0
+nhis,test_2019_2022,LightGBM (w),V3s simultaneous,75,0,0,0.7935795032259545,0.0,0.0
+nhis,test_2019_2022,RF (w),V1 naive floor,75,14,0,0.6518581591686525,0.18666666666666668,0.0
+nhis,test_2019_2022,RF (w),"V2 floor, unweighted CI",75,3,0,0.7140534718923466,0.04,0.0
+nhis,test_2019_2022,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.7352802140168169,0.0,0.0
+nhis,test_2019_2022,RF (w),V3s simultaneous,75,0,0,0.7856060847282145,0.0,0.0
+nhis,test_2019_2022,Reweighing + XGB,V1 naive floor,75,18,0,0.6082100453885143,0.24,0.0
+nhis,test_2019_2022,Reweighing + XGB,"V2 floor, unweighted CI",75,6,0,0.683455315656729,0.08,0.0
+nhis,test_2019_2022,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.7490769804507004,0.0,0.0
+nhis,test_2019_2022,Reweighing + XGB,V3s simultaneous,75,0,0,0.806866207554312,0.0,0.0
+nhis,test_2019_2022,SAFS (ours),V0 equal-sens,75,25,0,0.6056462387667276,0.3333333333333333,0.0
+nhis,test_2019_2022,SAFS (ours),V1 naive floor,75,28,4,0.6067263860165448,0.37333333333333335,0.05333333333333334
+nhis,test_2019_2022,SAFS (ours),"V2 floor, unweighted CI",75,6,0,0.6871579936011896,0.08,0.0
+nhis,test_2019_2022,SAFS (ours),"V3 floor, survey-weighted CI",75,3,0,0.7045002804259595,0.04,0.0
+nhis,test_2019_2022,SAFS (ours),V3s simultaneous,75,0,0,0.7807059795759542,0.0,0.0
+nhis,test_2019_2022,Stacking (w),V1 naive floor,75,23,3,0.6161254167729716,0.30666666666666664,0.04
+nhis,test_2019_2022,Stacking (w),"V2 floor, unweighted CI",75,7,0,0.6916431760898226,0.09333333333333334,0.0
+nhis,test_2019_2022,Stacking (w),"V3 floor, survey-weighted CI",75,2,0,0.7006931967877416,0.02666666666666667,0.0
+nhis,test_2019_2022,Stacking (w),V3s simultaneous,75,0,0,0.7685414378678701,0.0,0.0
+nhis,test_2019_2022,XGB (w),V0 equal-sens,75,31,2,0.5766273298182966,0.41333333333333333,0.02666666666666667
+nhis,test_2019_2022,XGB (w),V1 naive floor,75,18,1,0.6323006298203107,0.24,0.013333333333333334
+nhis,test_2019_2022,XGB (w),"V2 floor, unweighted CI",75,4,0,0.696889013687567,0.05333333333333334,0.0
+nhis,test_2019_2022,XGB (w),"V3 floor, survey-weighted CI",75,1,0,0.7258192695634639,0.013333333333333334,0.0
+nhis,test_2019_2022,XGB (w),V3s simultaneous,75,0,0,0.7809130190150577,0.0,0.0
+nhis,test_2019_2022,XGB bag5 (w),V1 naive floor,75,18,0,0.6091335253866517,0.24,0.0
+nhis,test_2019_2022,XGB bag5 (w),"V2 floor, unweighted CI",75,3,0,0.6994464155265204,0.04,0.0
+nhis,test_2019_2022,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.7470605025424448,0.0,0.0
+nhis,test_2019_2022,XGB bag5 (w),V3s simultaneous,75,0,0,0.7888471641427524,0.0,0.0
+nhis,test_2019_2022,XGB no weights,V1 naive floor,75,24,0,0.6246141621485266,0.32,0.0
+nhis,test_2019_2022,XGB no weights,"V2 floor, unweighted CI",75,3,0,0.706687062382437,0.04,0.0
+nhis,test_2019_2022,XGB no weights,"V3 floor, survey-weighted CI",75,1,0,0.7347599176239813,0.013333333333333334,0.0
+nhis,test_2019_2022,XGB no weights,V3s simultaneous,75,0,0,0.8178433545492542,0.0,0.0
+nhis,test_2019_2022,XGB tuned (w),V1 naive floor,75,27,4,0.6026731255990475,0.36,0.05333333333333334
+nhis,test_2019_2022,XGB tuned (w),"V2 floor, unweighted CI",75,2,0,0.7113179884292886,0.02666666666666667,0.0
+nhis,test_2019_2022,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.7303269835863146,0.0,0.0
+nhis,test_2019_2022,XGB tuned (w),V3s simultaneous,75,0,0,0.7975355347141011,0.0,0.0
+nhis,test_2025,LR (w),V1 naive floor,75,8,1,0.6229844166216083,0.10666666666666667,0.013333333333333334
+nhis,test_2025,LR (w),"V2 floor, unweighted CI",75,0,0,0.7463224678322911,0.0,0.0
+nhis,test_2025,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.756973263342761,0.0,0.0
+nhis,test_2025,LR (w),V3s simultaneous,75,0,0,0.7965426770716579,0.0,0.0
+nhis,test_2025,LightGBM (w),V1 naive floor,75,18,1,0.6454986292797132,0.24,0.013333333333333334
+nhis,test_2025,LightGBM (w),"V2 floor, unweighted CI",75,1,0,0.7231008734795655,0.013333333333333334,0.0
+nhis,test_2025,LightGBM (w),"V3 floor, survey-weighted CI",75,0,0,0.76260349690582,0.0,0.0
+nhis,test_2025,LightGBM (w),V3s simultaneous,75,0,0,0.8061640149856515,0.0,0.0
+nhis,test_2025,RF (w),V1 naive floor,75,12,2,0.6746244969334472,0.16,0.02666666666666667
+nhis,test_2025,RF (w),"V2 floor, unweighted CI",75,2,0,0.719719871069038,0.02666666666666667,0.0
+nhis,test_2025,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.7462160393654199,0.0,0.0
+nhis,test_2025,RF (w),V3s simultaneous,75,0,0,0.7841201368689334,0.0,0.0
+nhis,test_2025,Reweighing + XGB,V1 naive floor,75,6,0,0.6675373914760628,0.08,0.0
+nhis,test_2025,Reweighing + XGB,"V2 floor, unweighted CI",75,0,0,0.7357890251186779,0.0,0.0
+nhis,test_2025,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.7639927920788396,0.0,0.0
+nhis,test_2025,Reweighing + XGB,V3s simultaneous,75,0,0,0.8083498262365977,0.0,0.0
+nhis,test_2025,SAFS (ours),V0 equal-sens,75,19,2,0.56037869394094,0.25333333333333335,0.02666666666666667
+nhis,test_2025,SAFS (ours),V1 naive floor,75,13,0,0.6507417557037314,0.17333333333333334,0.0
+nhis,test_2025,SAFS (ours),"V2 floor, unweighted CI",75,0,0,0.7467854933778726,0.0,0.0
+nhis,test_2025,SAFS (ours),"V3 floor, survey-weighted CI",75,0,0,0.7632309594620567,0.0,0.0
+nhis,test_2025,SAFS (ours),V3s simultaneous,75,0,0,0.8045391289664552,0.0,0.0
+nhis,test_2025,Stacking (w),V1 naive floor,75,14,2,0.630645743618613,0.18666666666666668,0.02666666666666667
+nhis,test_2025,Stacking (w),"V2 floor, unweighted CI",75,0,0,0.7317494542820091,0.0,0.0
+nhis,test_2025,Stacking (w),"V3 floor, survey-weighted CI",75,0,0,0.7417738140755328,0.0,0.0
+nhis,test_2025,Stacking (w),V3s simultaneous,75,0,0,0.7869592099866086,0.0,0.0
+nhis,test_2025,XGB (w),V0 equal-sens,75,20,4,0.5325597607273853,0.26666666666666666,0.05333333333333334
+nhis,test_2025,XGB (w),V1 naive floor,75,12,1,0.6394860184970388,0.16,0.013333333333333334
+nhis,test_2025,XGB (w),"V2 floor, unweighted CI",75,0,0,0.7195187077496967,0.0,0.0
+nhis,test_2025,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.7492237286069472,0.0,0.0
+nhis,test_2025,XGB (w),V3s simultaneous,75,0,0,0.7918974565452723,0.0,0.0
+nhis,test_2025,XGB bag5 (w),V1 naive floor,75,12,1,0.658748976188859,0.16,0.013333333333333334
+nhis,test_2025,XGB bag5 (w),"V2 floor, unweighted CI",75,1,0,0.7166441833678255,0.013333333333333334,0.0
+nhis,test_2025,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.7423893737723966,0.0,0.0
+nhis,test_2025,XGB bag5 (w),V3s simultaneous,75,0,0,0.7926459798767553,0.0,0.0
+nhis,test_2025,XGB no weights,V1 naive floor,75,12,2,0.6465984705780455,0.16,0.02666666666666667
+nhis,test_2025,XGB no weights,"V2 floor, unweighted CI",75,0,0,0.7404689817009333,0.0,0.0
+nhis,test_2025,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.7431464117838404,0.0,0.0
+nhis,test_2025,XGB no weights,V3s simultaneous,75,0,0,0.7911185084238361,0.0,0.0
+nhis,test_2025,XGB tuned (w),V1 naive floor,75,11,1,0.6609438572549342,0.14666666666666667,0.013333333333333334
+nhis,test_2025,XGB tuned (w),"V2 floor, unweighted CI",75,0,0,0.7305923507877133,0.0,0.0
+nhis,test_2025,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.7444627238273297,0.0,0.0
+nhis,test_2025,XGB tuned (w),V3s simultaneous,75,0,0,0.7874666767355321,0.0,0.0
+nsduh,test_2021_2024,LR (w),V1 naive floor,75,9,2,0.5865100571392021,0.12,0.02666666666666667
+nsduh,test_2021_2024,LR (w),"V2 floor, unweighted CI",75,15,2,0.6502153279789074,0.2,0.02666666666666667
+nsduh,test_2021_2024,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.7408981020667754,0.0,0.0
+nsduh,test_2021_2024,LR (w),V3s simultaneous,75,0,0,0.7886623838891121,0.0,0.0
+nsduh,test_2021_2024,LightGBM (w),V1 naive floor,75,7,0,0.6199687308528362,0.09333333333333334,0.0
+nsduh,test_2021_2024,LightGBM (w),"V2 floor, unweighted CI",75,8,1,0.6548779083207361,0.10666666666666667,0.013333333333333334
+nsduh,test_2021_2024,LightGBM (w),"V3 floor, survey-weighted CI",75,1,0,0.7441606052803521,0.013333333333333334,0.0
+nsduh,test_2021_2024,LightGBM (w),V3s simultaneous,75,0,0,0.820420055566894,0.0,0.0
+nsduh,test_2021_2024,RF (w),V1 naive floor,75,7,1,0.6151523254614961,0.09333333333333334,0.013333333333333334
+nsduh,test_2021_2024,RF (w),"V2 floor, unweighted CI",75,6,1,0.667310050416146,0.08,0.013333333333333334
+nsduh,test_2021_2024,RF (w),"V3 floor, survey-weighted CI",75,4,0,0.6900142975182353,0.05333333333333334,0.0
+nsduh,test_2021_2024,RF (w),V3s simultaneous,75,0,0,0.8024518249943583,0.0,0.0
+nsduh,test_2021_2024,Reweighing + XGB,V1 naive floor,75,5,0,0.6271523618738393,0.06666666666666667,0.0
+nsduh,test_2021_2024,Reweighing + XGB,"V2 floor, unweighted CI",75,2,0,0.6994491083605395,0.02666666666666667,0.0
+nsduh,test_2021_2024,Reweighing + XGB,"V3 floor, survey-weighted CI",75,2,0,0.7343591261164013,0.02666666666666667,0.0
+nsduh,test_2021_2024,Reweighing + XGB,V3s simultaneous,75,0,0,0.7984136595555541,0.0,0.0
+nsduh,test_2021_2024,SAFS (ours),V0 equal-sens,75,58,25,0.517533063073097,0.7733333333333333,0.3333333333333333
+nsduh,test_2021_2024,SAFS (ours),V1 naive floor,75,8,0,0.6067456154560803,0.10666666666666667,0.0
+nsduh,test_2021_2024,SAFS (ours),"V2 floor, unweighted CI",75,5,0,0.6923236686293919,0.06666666666666667,0.0
+nsduh,test_2021_2024,SAFS (ours),"V3 floor, survey-weighted CI",75,0,0,0.7533630030261063,0.0,0.0
+nsduh,test_2021_2024,SAFS (ours),V3s simultaneous,75,0,0,0.8031317652395987,0.0,0.0
+nsduh,test_2021_2024,Stacking (w),V1 naive floor,75,10,0,0.5987320991114133,0.13333333333333333,0.0
+nsduh,test_2021_2024,Stacking (w),"V2 floor, unweighted CI",75,10,2,0.6585636970523001,0.13333333333333333,0.02666666666666667
+nsduh,test_2021_2024,Stacking (w),"V3 floor, survey-weighted CI",75,1,0,0.7280762634045341,0.013333333333333334,0.0
+nsduh,test_2021_2024,Stacking (w),V3s simultaneous,75,0,0,0.8056083299610843,0.0,0.0
+nsduh,test_2021_2024,XGB (w),V0 equal-sens,75,61,38,0.48495689890841354,0.8133333333333334,0.5066666666666667
+nsduh,test_2021_2024,XGB (w),V1 naive floor,75,9,1,0.6273620617751383,0.12,0.013333333333333334
+nsduh,test_2021_2024,XGB (w),"V2 floor, unweighted CI",75,7,1,0.6579689874072595,0.09333333333333334,0.013333333333333334
+nsduh,test_2021_2024,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.755401125767231,0.0,0.0
+nsduh,test_2021_2024,XGB (w),V3s simultaneous,75,0,0,0.8120858895856007,0.0,0.0
+nsduh,test_2021_2024,XGB bag5 (w),V1 naive floor,75,8,0,0.6374103350106216,0.10666666666666667,0.0
+nsduh,test_2021_2024,XGB bag5 (w),"V2 floor, unweighted CI",75,11,1,0.6650043201153746,0.14666666666666667,0.013333333333333334
+nsduh,test_2021_2024,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.7657049216867915,0.0,0.0
+nsduh,test_2021_2024,XGB bag5 (w),V3s simultaneous,75,0,0,0.8017872575030601,0.0,0.0
+nsduh,test_2021_2024,XGB no weights,V1 naive floor,75,7,1,0.6198635274062088,0.09333333333333334,0.013333333333333334
+nsduh,test_2021_2024,XGB no weights,"V2 floor, unweighted CI",75,3,0,0.6905490472641332,0.04,0.0
+nsduh,test_2021_2024,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.7586342914662093,0.0,0.0
+nsduh,test_2021_2024,XGB no weights,V3s simultaneous,75,0,0,0.8075758236618729,0.0,0.0
+nsduh,test_2021_2024,XGB tuned (w),V1 naive floor,75,11,2,0.6304929930914567,0.14666666666666667,0.02666666666666667
+nsduh,test_2021_2024,XGB tuned (w),"V2 floor, unweighted CI",75,8,1,0.6649336260057017,0.10666666666666667,0.013333333333333334
+nsduh,test_2021_2024,XGB tuned (w),"V3 floor, survey-weighted CI",75,1,0,0.7329956606888854,0.013333333333333334,0.0
+nsduh,test_2021_2024,XGB tuned (w),V3s simultaneous,75,0,0,0.7882127240319836,0.0,0.0
+nsduh,test_2024,LR (w),V1 naive floor,75,5,0,0.6708519603906262,0.06666666666666667,0.0
+nsduh,test_2024,LR (w),"V2 floor, unweighted CI",75,4,0,0.6813866192251232,0.05333333333333334,0.0
+nsduh,test_2024,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.7630718298785225,0.0,0.0
+nsduh,test_2024,LR (w),V3s simultaneous,75,0,0,0.8110291460986121,0.0,0.0
+nsduh,test_2024,LightGBM (w),V1 naive floor,75,3,0,0.7091565916721813,0.04,0.0
+nsduh,test_2024,LightGBM (w),"V2 floor, unweighted CI",75,1,0,0.7079272820894922,0.013333333333333334,0.0
+nsduh,test_2024,LightGBM (w),"V3 floor, survey-weighted CI",75,0,0,0.8019948312951011,0.0,0.0
+nsduh,test_2024,LightGBM (w),V3s simultaneous,75,0,0,0.860962730777205,0.0,0.0
+nsduh,test_2024,RF (w),V1 naive floor,75,0,0,0.7316488224851345,0.0,0.0
+nsduh,test_2024,RF (w),"V2 floor, unweighted CI",75,0,0,0.7174696975697847,0.0,0.0
+nsduh,test_2024,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.8030450385944514,0.0,0.0
+nsduh,test_2024,RF (w),V3s simultaneous,75,0,0,0.8435054690789524,0.0,0.0
+nsduh,test_2024,Reweighing + XGB,V1 naive floor,75,4,0,0.7263824652040398,0.05333333333333334,0.0
+nsduh,test_2024,Reweighing + XGB,"V2 floor, unweighted CI",75,1,0,0.7378702930451826,0.013333333333333334,0.0
+nsduh,test_2024,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.8191912790518032,0.0,0.0
+nsduh,test_2024,Reweighing + XGB,V3s simultaneous,75,0,0,0.8612607007159406,0.0,0.0
+nsduh,test_2024,SAFS (ours),V0 equal-sens,75,52,25,0.5399360109438549,0.6933333333333334,0.3333333333333333
+nsduh,test_2024,SAFS (ours),V1 naive floor,75,4,0,0.6840355492104381,0.05333333333333334,0.0
+nsduh,test_2024,SAFS (ours),"V2 floor, unweighted CI",75,2,0,0.7109433603542672,0.02666666666666667,0.0
+nsduh,test_2024,SAFS (ours),"V3 floor, survey-weighted CI",75,1,0,0.7758912477068145,0.013333333333333334,0.0
+nsduh,test_2024,SAFS (ours),V3s simultaneous,75,0,0,0.8388112904267014,0.0,0.0
+nsduh,test_2024,Stacking (w),V1 naive floor,75,2,0,0.7176111708907774,0.02666666666666667,0.0
+nsduh,test_2024,Stacking (w),"V2 floor, unweighted CI",75,1,0,0.7135457921954707,0.013333333333333334,0.0
+nsduh,test_2024,Stacking (w),"V3 floor, survey-weighted CI",75,0,0,0.7848801109329065,0.0,0.0
+nsduh,test_2024,Stacking (w),V3s simultaneous,75,0,0,0.8200891980825584,0.0,0.0
+nsduh,test_2024,XGB (w),V0 equal-sens,75,53,34,0.49582123475120277,0.7066666666666667,0.4533333333333333
+nsduh,test_2024,XGB (w),V1 naive floor,75,2,0,0.7070477779655822,0.02666666666666667,0.0
+nsduh,test_2024,XGB (w),"V2 floor, unweighted CI",75,3,0,0.6995300078540347,0.04,0.0
+nsduh,test_2024,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.7919108887563046,0.0,0.0
+nsduh,test_2024,XGB (w),V3s simultaneous,75,0,0,0.8355102243725318,0.0,0.0
+nsduh,test_2024,XGB bag5 (w),V1 naive floor,75,4,0,0.7149888085924662,0.05333333333333334,0.0
+nsduh,test_2024,XGB bag5 (w),"V2 floor, unweighted CI",75,2,0,0.7050241909609061,0.02666666666666667,0.0
+nsduh,test_2024,XGB bag5 (w),"V3 floor, survey-weighted CI",75,0,0,0.7839378143760751,0.0,0.0
+nsduh,test_2024,XGB bag5 (w),V3s simultaneous,75,0,0,0.841680987092183,0.0,0.0
+nsduh,test_2024,XGB no weights,V1 naive floor,75,6,0,0.6772409056920583,0.08,0.0
+nsduh,test_2024,XGB no weights,"V2 floor, unweighted CI",75,1,0,0.700933917952702,0.013333333333333334,0.0
+nsduh,test_2024,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.7985630389065657,0.0,0.0
+nsduh,test_2024,XGB no weights,V3s simultaneous,75,0,0,0.8363032957895298,0.0,0.0
+nsduh,test_2024,XGB tuned (w),V1 naive floor,75,5,0,0.7108298282358335,0.06666666666666667,0.0
+nsduh,test_2024,XGB tuned (w),"V2 floor, unweighted CI",75,1,0,0.7151667000553766,0.013333333333333334,0.0
+nsduh,test_2024,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.7725368108716971,0.0,0.0
+nsduh,test_2024,XGB tuned (w),V3s simultaneous,75,0,0,0.8279422237992927,0.0,0.0
+nsduh,test_2025,LR (w),V1 naive floor,75,4,0,0.7151157359282012,0.05333333333333334,0.0
+nsduh,test_2025,LR (w),"V2 floor, unweighted CI",75,1,0,0.7049768943673207,0.013333333333333334,0.0
+nsduh,test_2025,LR (w),"V3 floor, survey-weighted CI",75,0,0,0.7851825331171254,0.0,0.0
+nsduh,test_2025,LR (w),V3s simultaneous,75,0,0,0.8215548138618848,0.0,0.0
+nsduh,test_2025,LightGBM (w),V1 naive floor,75,0,0,0.7540674740812982,0.0,0.0
+nsduh,test_2025,LightGBM (w),"V2 floor, unweighted CI",75,0,0,0.7475318827214404,0.0,0.0
+nsduh,test_2025,LightGBM (w),"V3 floor, survey-weighted CI",75,0,0,0.8305604113449144,0.0,0.0
+nsduh,test_2025,LightGBM (w),V3s simultaneous,75,0,0,0.8781895254241519,0.0,0.0
+nsduh,test_2025,RF (w),V1 naive floor,75,0,0,0.7874248851943543,0.0,0.0
+nsduh,test_2025,RF (w),"V2 floor, unweighted CI",75,0,0,0.7584490992415887,0.0,0.0
+nsduh,test_2025,RF (w),"V3 floor, survey-weighted CI",75,0,0,0.8571840497473484,0.0,0.0
+nsduh,test_2025,RF (w),V3s simultaneous,75,0,0,0.8971110761687848,0.0,0.0
+nsduh,test_2025,Reweighing + XGB,V1 naive floor,75,3,0,0.6986783106077663,0.04,0.0
+nsduh,test_2025,Reweighing + XGB,"V2 floor, unweighted CI",75,1,0,0.7288196394931695,0.013333333333333334,0.0
+nsduh,test_2025,Reweighing + XGB,"V3 floor, survey-weighted CI",75,0,0,0.7771530200933336,0.0,0.0
+nsduh,test_2025,Reweighing + XGB,V3s simultaneous,75,0,0,0.8397267996788049,0.0,0.0
+nsduh,test_2025,SAFS (ours),V0 equal-sens,75,36,16,0.5506155644549862,0.48,0.21333333333333335
+nsduh,test_2025,SAFS (ours),V1 naive floor,75,2,0,0.7149192704606964,0.02666666666666667,0.0
+nsduh,test_2025,SAFS (ours),"V2 floor, unweighted CI",75,0,0,0.7457019193270625,0.0,0.0
+nsduh,test_2025,SAFS (ours),"V3 floor, survey-weighted CI",75,0,0,0.7919002273309714,0.0,0.0
+nsduh,test_2025,SAFS (ours),V3s simultaneous,75,0,0,0.8286602289006456,0.0,0.0
+nsduh,test_2025,Stacking (w),V1 naive floor,75,1,0,0.7364495490548575,0.013333333333333334,0.0
+nsduh,test_2025,Stacking (w),"V2 floor, unweighted CI",75,0,0,0.7438259169304688,0.0,0.0
+nsduh,test_2025,Stacking (w),"V3 floor, survey-weighted CI",75,0,0,0.8082366576247406,0.0,0.0
+nsduh,test_2025,Stacking (w),V3s simultaneous,75,0,0,0.8525231447422478,0.0,0.0
+nsduh,test_2025,XGB (w),V0 equal-sens,75,32,19,0.5199810370948502,0.4266666666666667,0.25333333333333335
+nsduh,test_2025,XGB (w),V1 naive floor,75,1,0,0.753555839885779,0.013333333333333334,0.0
+nsduh,test_2025,XGB (w),"V2 floor, unweighted CI",75,1,0,0.7559140366763641,0.013333333333333334,0.0
+nsduh,test_2025,XGB (w),"V3 floor, survey-weighted CI",75,0,0,0.791279658651033,0.0,0.0
+nsduh,test_2025,XGB (w),V3s simultaneous,75,0,0,0.8440364799945863,0.0,0.0
+nsduh,test_2025,XGB bag5 (w),V1 naive floor,75,1,0,0.7357556329773093,0.013333333333333334,0.0
+nsduh,test_2025,XGB bag5 (w),"V2 floor, unweighted CI",75,1,0,0.7332053888866297,0.013333333333333334,0.0
+nsduh,test_2025,XGB bag5 (w),"V3 floor, survey-weighted CI",75,1,0,0.798716443029184,0.013333333333333334,0.0
+nsduh,test_2025,XGB bag5 (w),V3s simultaneous,75,0,0,0.8686357213277663,0.0,0.0
+nsduh,test_2025,XGB no weights,V1 naive floor,75,1,0,0.7609697298683006,0.013333333333333334,0.0
+nsduh,test_2025,XGB no weights,"V2 floor, unweighted CI",75,0,0,0.7725303914738936,0.0,0.0
+nsduh,test_2025,XGB no weights,"V3 floor, survey-weighted CI",75,0,0,0.8479224067060699,0.0,0.0
+nsduh,test_2025,XGB no weights,V3s simultaneous,75,0,0,0.8875145834659328,0.0,0.0
+nsduh,test_2025,XGB tuned (w),V1 naive floor,75,2,0,0.722909450340441,0.02666666666666667,0.0
+nsduh,test_2025,XGB tuned (w),"V2 floor, unweighted CI",75,1,0,0.7469819734484373,0.013333333333333334,0.0
+nsduh,test_2025,XGB tuned (w),"V3 floor, survey-weighted CI",75,0,0,0.8173245620076093,0.0,0.0
+nsduh,test_2025,XGB tuned (w),V3s simultaneous,75,0,0,0.8564645559573855,0.0,0.0

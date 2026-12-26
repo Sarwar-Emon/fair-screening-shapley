@@ -27,9 +27,13 @@ weights, strata and PSUs.
 | `run_final.sh` | Step 2: extra baselines, BRFSS without access items, extra random splits, held-out floor checks. |
 | `run_review2.sh` | Steps 16–22: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control, refitting experiment, reference-bill bootstrap, capacity analysis. |
 | `requirements.txt`, `versions.txt` | Python packages and the exact versions used. |
+| `results/` | The small result tables (CSV, JSON) written by the notebooks, in folders named as the notebooks name them (`results/outputs_nb31/` holds the output of `nb31`, and so on). |
+| `figures/` | The six figures of the paper and supplement (PNG). |
+| `make_figures.py` | Draws every figure in `figures/` from the tables in `results/`. |
 
-The survey data files are **not** included (see Section 2). Results are written to `outputs_nbXX/` folders, which
-are also not included.
+The survey data files are **not** included (see Section 2). The notebooks write their results to `outputs_nbXX/` folders;
+the small result tables from these folders are included in `results/`, while large files (saved predictions, checkpoints)
+are not.
 
 ---
 
@@ -115,6 +119,20 @@ kept so that every step is visible.
 
 The pre-specified success criteria of each analysis are written in the first cell of its notebook. All checks and
 their outcomes are listed in Table S10 of the supplement.
+
+**Saved results and figures.** Every number in the paper can be checked against the tables in `results/` without
+running the notebooks: the table above names the notebook behind each result, and `results/outputs_nbXX/` holds that
+notebook's output (the `outputs_nb27_fast` smoke-test output is not included). The figures are drawn from these
+tables by `make_figures.py` (`python make_figures.py`; needs only pandas, numpy and matplotlib):
+
+| Figure | File in `figures/` | Drawn from |
+|---|---|---|
+| Figure 1 | `fig1_shapley_bill.png` | `results/outputs_nb16/shapley_bill.csv` |
+| Figure 2 | `fig2_owen_bill.png` | `results/outputs_nb18/team_bill.csv` |
+| Figure S1 | `figS1_standalone_cost_split.png` | `results/outputs_nb16/why_decomposition.csv` |
+| Figure S2 | `figS2_cost_vs_worst_group.png` | `results/outputs_nb13/cost_curve.csv` |
+| Figure S3 | `figS3_reference_vs_dat.png` | `results/outputs_nb31/R_reference_vs_dat.csv` (also drawn by `nb31`) |
+| Figure S4 | `figS4_sensitivity_vs_invitation.png` | `results/outputs_nb32/S_partA_targets.csv` (also drawn by `nb32`) |
 
 ---
 

@@ -1,0 +1,14 @@
+dataset,exp,set,adults,strata,PSUs,PSUs per stratum (median),strata with 1 PSU,% strata with 1 PSU,% adults in 1-PSU strata,% depressed in 1-PSU strata,strata after collapsing
+nsduh,A_random_2021_2024,validation,30345,60,64,1.0,56,93.3,88.0,88.9,32
+nsduh,A_random_2021_2024,test_2021_2024,34072,69,80,1.0,58,84.1,71.9,72.1,36
+nsduh,B_temporal,validation,26380,53,60,1.0,46,86.8,75.1,75.0,27
+nsduh,B_temporal,test_2024,45659,50,100,2.0,0,0.0,0.0,0.0,50
+nsduh,B_temporal,test_2025,40023,50,100,2.0,0,0.0,0.0,0.0,50
+nhis,A_random_2019_2022,validation,9099,86,197,2.0,26,30.2,13.9,14.1,63
+nhis,A_random_2019_2022,test_2019_2022,11641,97,246,2.0,25,25.8,9.9,11.5,77
+nhis,B_temporal,validation,11888,91,246,2.0,25,27.5,11.2,9.8,70
+nhis,B_temporal,test_2025,23563,46,608,13.0,0,0.0,0.0,0.0,46
+brfss,A_random_2024,validation,30000,1912,30000,8.0,251,13.1,0.8,0.7,1679
+brfss,A_random_2024,test_2024,89390,2121,89390,20.0,203,9.6,0.2,0.2,1919
+brfss,B_temporal,validation,30000,1902,30000,8.0,240,12.6,0.8,0.6,1681
+brfss,B_temporal,test_2025,347454,2084,347454,76.5,91,4.4,0.0,0.0,1993

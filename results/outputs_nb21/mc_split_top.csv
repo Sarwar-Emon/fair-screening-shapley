@@ -1,0 +1,13 @@
+dataset,name,proportion
+brfss,g_sex=Male,0.395
+brfss,g_age=65+,0.39
+brfss,g_race=Asian,0.21
+brfss,g_race=Hispanic,0.005
+nhis,g_race=Asian,0.565
+nhis,g_pov=>2x poverty,0.295
+nhis,g_sex=Male,0.065
+nhis,g_race=Hispanic,0.035
+nhis,g_age=26-34,0.03
+nhis,g_age=65+,0.005
+nhis,g_race=Black,0.005
+nsduh,g_age=65+,1.0

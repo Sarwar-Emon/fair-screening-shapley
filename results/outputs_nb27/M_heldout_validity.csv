@@ -1,0 +1,1366 @@
+dataset,test,exp,seed,base,variant,groups,clear violations,DAT-split groups skipped
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,LR (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,RF (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,42,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,SAFS (ours),V3,15,0,
+nsduh,test_2024,B_temporal,42,SAFS (ours),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,SAFS (ours),V3,15,0,
+nsduh,test_2025,B_temporal,42,SAFS (ours),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,XGB (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,XGB (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,XGB (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,XGB (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,XGB no weights,V3,15,0,
+nsduh,test_2024,B_temporal,42,XGB no weights,DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,XGB no weights,V3,15,0,
+nsduh,test_2025,B_temporal,42,XGB no weights,DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,XGB tuned (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,XGB tuned (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,LR (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,LR (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,LR (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,LR (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,LR (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,LR (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,RF (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,RF (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,RF (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,RF (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,RF (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,RF (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,LightGBM (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,LightGBM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,LightGBM (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,LightGBM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,Stacking (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,Stacking (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,Stacking (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,Stacking (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,V3,15,0,
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,V3,15,0,
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,MLP (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,MLP (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,MLP (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,MLP (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,Linear SVM (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,Linear SVM (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,42,Voting (w),V3,15,0,
+nsduh,test_2024,B_temporal,42,Voting (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,42,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,42,Voting (w),V3,15,0,
+nsduh,test_2025,B_temporal,42,Voting (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,42,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,LR (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,RF (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,43,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,SAFS (ours),V3,15,0,
+nsduh,test_2024,B_temporal,43,SAFS (ours),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,SAFS (ours),V3,15,0,
+nsduh,test_2025,B_temporal,43,SAFS (ours),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,XGB (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,XGB (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,XGB (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,XGB (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,XGB no weights,V3,15,0,
+nsduh,test_2024,B_temporal,43,XGB no weights,DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,XGB no weights,V3,15,0,
+nsduh,test_2025,B_temporal,43,XGB no weights,DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,XGB tuned (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,XGB tuned (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,LR (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,LR (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,LR (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,LR (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,LR (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,LR (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,RF (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,RF (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,RF (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,RF (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,RF (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,RF (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,LightGBM (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,LightGBM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,LightGBM (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,LightGBM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,Stacking (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,Stacking (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,Stacking (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,Stacking (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,V3,15,0,
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,V3,15,0,
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,MLP (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,MLP (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,MLP (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,MLP (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,Linear SVM (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,Linear SVM (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,43,Voting (w),V3,15,0,
+nsduh,test_2024,B_temporal,43,Voting (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,43,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,43,Voting (w),V3,15,0,
+nsduh,test_2025,B_temporal,43,Voting (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,43,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,LR (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,RF (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,44,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,SAFS (ours),V3,15,0,
+nsduh,test_2024,B_temporal,44,SAFS (ours),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,SAFS (ours),V3,15,0,
+nsduh,test_2025,B_temporal,44,SAFS (ours),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,XGB (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,XGB (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,XGB (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,XGB (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,XGB no weights,V3,15,0,
+nsduh,test_2024,B_temporal,44,XGB no weights,DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,XGB no weights,V3,15,0,
+nsduh,test_2025,B_temporal,44,XGB no weights,DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,XGB tuned (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,XGB tuned (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,LR (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,LR (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,LR (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,LR (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,LR (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,LR (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,RF (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,RF (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,RF (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,RF (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,RF (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,RF (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,LightGBM (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,LightGBM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,LightGBM (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,LightGBM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,Stacking (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,Stacking (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,Stacking (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,Stacking (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,V3,15,0,
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,V3,15,0,
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,MLP (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,MLP (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,MLP (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,MLP (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,Linear SVM (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,Linear SVM (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,44,Voting (w),V3,15,0,
+nsduh,test_2024,B_temporal,44,Voting (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,44,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,44,Voting (w),V3,15,0,
+nsduh,test_2025,B_temporal,44,Voting (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,44,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,LR (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,RF (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,45,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,SAFS (ours),V3,15,0,
+nsduh,test_2024,B_temporal,45,SAFS (ours),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,SAFS (ours),V3,15,0,
+nsduh,test_2025,B_temporal,45,SAFS (ours),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,XGB (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,XGB (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,XGB (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,XGB (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,XGB no weights,V3,15,0,
+nsduh,test_2024,B_temporal,45,XGB no weights,DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,XGB no weights,V3,15,0,
+nsduh,test_2025,B_temporal,45,XGB no weights,DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,XGB tuned (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,XGB tuned (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,LR (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,LR (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,LR (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,LR (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,LR (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,LR (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,RF (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,RF (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,RF (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,RF (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,RF (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,RF (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,LightGBM (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,LightGBM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,LightGBM (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,LightGBM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,Stacking (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,Stacking (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,Stacking (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,Stacking (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,V3,15,0,
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,V3,15,0,
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,MLP (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,MLP (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,MLP (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,MLP (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,Linear SVM (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,Linear SVM (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,45,Voting (w),V3,15,0,
+nsduh,test_2024,B_temporal,45,Voting (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,45,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,45,Voting (w),V3,15,0,
+nsduh,test_2025,B_temporal,45,Voting (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,45,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,LR (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,RF (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),V3,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),DAT-full,15,0,
+nsduh,test_2021_2024,A_random_2021_2024,46,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,SAFS (ours),V3,15,0,
+nsduh,test_2024,B_temporal,46,SAFS (ours),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,SAFS (ours),V3,15,0,
+nsduh,test_2025,B_temporal,46,SAFS (ours),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,SAFS (ours),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,XGB (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,XGB (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,XGB (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,XGB (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,XGB (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,XGB no weights,V3,15,0,
+nsduh,test_2024,B_temporal,46,XGB no weights,DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,XGB no weights,V3,15,0,
+nsduh,test_2025,B_temporal,46,XGB no weights,DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,XGB no weights,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,XGB tuned (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,XGB tuned (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,XGB tuned (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,XGB tuned (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,LR (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,LR (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,LR (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,LR (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,LR (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,LR (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,RF (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,RF (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,RF (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,RF (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,RF (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,RF (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,LightGBM (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,LightGBM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,LightGBM (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,LightGBM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,LightGBM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,Stacking (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,Stacking (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,Stacking (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,Stacking (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,Stacking (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,V3,15,0,
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,V3,15,0,
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,MLP (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,MLP (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,MLP (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,MLP (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,MLP (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,Linear SVM (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,Linear SVM (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,Linear SVM (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,Linear SVM (w),DAT-split,15,0,0.0
+nsduh,test_2024,B_temporal,46,Voting (w),V3,15,0,
+nsduh,test_2024,B_temporal,46,Voting (w),DAT-full,15,0,
+nsduh,test_2024,B_temporal,46,Voting (w),DAT-split,15,0,0.0
+nsduh,test_2025,B_temporal,46,Voting (w),V3,15,0,
+nsduh,test_2025,B_temporal,46,Voting (w),DAT-full,15,0,
+nsduh,test_2025,B_temporal,46,Voting (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,LR (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,42,RF (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,42,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,MLP (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,42,Voting (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,SAFS (ours),V3,15,0,
+nhis,test_2025,B_temporal,42,SAFS (ours),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,XGB (w),V3,15,0,
+nhis,test_2025,B_temporal,42,XGB (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,XGB (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,XGB no weights,V3,15,0,
+nhis,test_2025,B_temporal,42,XGB no weights,DAT-full,15,0,
+nhis,test_2025,B_temporal,42,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,XGB tuned (w),V3,15,0,
+nhis,test_2025,B_temporal,42,XGB tuned (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,XGB bag5 (w),V3,15,0,
+nhis,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,LR (w),V3,15,0,
+nhis,test_2025,B_temporal,42,LR (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,LR (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,RF (w),V3,15,0,
+nhis,test_2025,B_temporal,42,RF (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,RF (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,LightGBM (w),V3,15,0,
+nhis,test_2025,B_temporal,42,LightGBM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,Stacking (w),V3,15,0,
+nhis,test_2025,B_temporal,42,Stacking (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,Reweighing + XGB,V3,15,0,
+nhis,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,MLP (w),V3,15,0,
+nhis,test_2025,B_temporal,42,MLP (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,MLP (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,Linear SVM (w),V3,15,0,
+nhis,test_2025,B_temporal,42,Linear SVM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,42,Voting (w),V3,15,0,
+nhis,test_2025,B_temporal,42,Voting (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,42,Voting (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,43,SAFS (ours),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB no weights,DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB tuned (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,XGB bag5 (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,LR (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,RF (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,LightGBM (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Stacking (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Reweighing + XGB,DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,MLP (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Linear SVM (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,43,Voting (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,SAFS (ours),V3,15,0,
+nhis,test_2025,B_temporal,43,SAFS (ours),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,SAFS (ours),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,XGB (w),V3,15,0,
+nhis,test_2025,B_temporal,43,XGB (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,XGB (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,XGB no weights,V3,15,0,
+nhis,test_2025,B_temporal,43,XGB no weights,DAT-full,15,0,
+nhis,test_2025,B_temporal,43,XGB no weights,DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,XGB tuned (w),V3,15,0,
+nhis,test_2025,B_temporal,43,XGB tuned (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,XGB tuned (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,XGB bag5 (w),V3,15,0,
+nhis,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,LR (w),V3,15,0,
+nhis,test_2025,B_temporal,43,LR (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,LR (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,RF (w),V3,15,0,
+nhis,test_2025,B_temporal,43,RF (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,RF (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,LightGBM (w),V3,15,0,
+nhis,test_2025,B_temporal,43,LightGBM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,LightGBM (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,Stacking (w),V3,15,0,
+nhis,test_2025,B_temporal,43,Stacking (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,Stacking (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,Reweighing + XGB,V3,15,0,
+nhis,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,MLP (w),V3,15,0,
+nhis,test_2025,B_temporal,43,MLP (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,MLP (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,Linear SVM (w),V3,15,0,
+nhis,test_2025,B_temporal,43,Linear SVM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,Linear SVM (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,43,Voting (w),V3,15,0,
+nhis,test_2025,B_temporal,43,Voting (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,43,Voting (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,SAFS (ours),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB no weights,DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB tuned (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,XGB bag5 (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,LR (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,RF (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,LightGBM (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Stacking (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Reweighing + XGB,DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,MLP (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Linear SVM (w),DAT-split,15,0,1.0
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,44,Voting (w),DAT-split,15,0,1.0
+nhis,test_2025,B_temporal,44,SAFS (ours),V3,15,0,
+nhis,test_2025,B_temporal,44,SAFS (ours),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,XGB (w),V3,15,0,
+nhis,test_2025,B_temporal,44,XGB (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,XGB (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,XGB no weights,V3,15,0,
+nhis,test_2025,B_temporal,44,XGB no weights,DAT-full,15,0,
+nhis,test_2025,B_temporal,44,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,XGB tuned (w),V3,15,0,
+nhis,test_2025,B_temporal,44,XGB tuned (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,XGB bag5 (w),V3,15,0,
+nhis,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,LR (w),V3,15,0,
+nhis,test_2025,B_temporal,44,LR (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,LR (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,RF (w),V3,15,0,
+nhis,test_2025,B_temporal,44,RF (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,RF (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,LightGBM (w),V3,15,0,
+nhis,test_2025,B_temporal,44,LightGBM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,Stacking (w),V3,15,0,
+nhis,test_2025,B_temporal,44,Stacking (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,Reweighing + XGB,V3,15,0,
+nhis,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,MLP (w),V3,15,0,
+nhis,test_2025,B_temporal,44,MLP (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,MLP (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,Linear SVM (w),V3,15,0,
+nhis,test_2025,B_temporal,44,Linear SVM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,44,Voting (w),V3,15,0,
+nhis,test_2025,B_temporal,44,Voting (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,44,Voting (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,LR (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,RF (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,45,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,45,MLP (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),DAT-full,15,1,
+nhis,test_2019_2022,A_random_2019_2022,45,Voting (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,SAFS (ours),V3,15,0,
+nhis,test_2025,B_temporal,45,SAFS (ours),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,XGB (w),V3,15,0,
+nhis,test_2025,B_temporal,45,XGB (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,XGB (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,XGB no weights,V3,15,0,
+nhis,test_2025,B_temporal,45,XGB no weights,DAT-full,15,0,
+nhis,test_2025,B_temporal,45,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,XGB tuned (w),V3,15,0,
+nhis,test_2025,B_temporal,45,XGB tuned (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,XGB bag5 (w),V3,15,0,
+nhis,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,LR (w),V3,15,0,
+nhis,test_2025,B_temporal,45,LR (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,LR (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,RF (w),V3,15,0,
+nhis,test_2025,B_temporal,45,RF (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,RF (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,LightGBM (w),V3,15,0,
+nhis,test_2025,B_temporal,45,LightGBM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,Stacking (w),V3,15,0,
+nhis,test_2025,B_temporal,45,Stacking (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,Reweighing + XGB,V3,15,0,
+nhis,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,MLP (w),V3,15,0,
+nhis,test_2025,B_temporal,45,MLP (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,MLP (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,Linear SVM (w),V3,15,0,
+nhis,test_2025,B_temporal,45,Linear SVM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,45,Voting (w),V3,15,0,
+nhis,test_2025,B_temporal,45,Voting (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,45,Voting (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,LR (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,RF (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,MLP (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),V3,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),DAT-full,15,0,
+nhis,test_2019_2022,A_random_2019_2022,46,Voting (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,SAFS (ours),V3,15,0,
+nhis,test_2025,B_temporal,46,SAFS (ours),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,SAFS (ours),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,XGB (w),V3,15,0,
+nhis,test_2025,B_temporal,46,XGB (w),DAT-full,15,1,
+nhis,test_2025,B_temporal,46,XGB (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,XGB no weights,V3,15,0,
+nhis,test_2025,B_temporal,46,XGB no weights,DAT-full,15,0,
+nhis,test_2025,B_temporal,46,XGB no weights,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,XGB tuned (w),V3,15,0,
+nhis,test_2025,B_temporal,46,XGB tuned (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,XGB tuned (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,XGB bag5 (w),V3,15,0,
+nhis,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,LR (w),V3,15,0,
+nhis,test_2025,B_temporal,46,LR (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,LR (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,RF (w),V3,15,0,
+nhis,test_2025,B_temporal,46,RF (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,RF (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,LightGBM (w),V3,15,0,
+nhis,test_2025,B_temporal,46,LightGBM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,LightGBM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,Stacking (w),V3,15,0,
+nhis,test_2025,B_temporal,46,Stacking (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,Stacking (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,Reweighing + XGB,V3,15,0,
+nhis,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,15,0,
+nhis,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,MLP (w),V3,15,0,
+nhis,test_2025,B_temporal,46,MLP (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,MLP (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,Linear SVM (w),V3,15,0,
+nhis,test_2025,B_temporal,46,Linear SVM (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,Linear SVM (w),DAT-split,15,0,0.0
+nhis,test_2025,B_temporal,46,Voting (w),V3,15,0,
+nhis,test_2025,B_temporal,46,Voting (w),DAT-full,15,0,
+nhis,test_2025,B_temporal,46,Voting (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,SAFS (ours),V3,15,0,
+brfss,test_2024,A_random_2024,42,SAFS (ours),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,XGB (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,XGB (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,XGB (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,XGB no weights,V3,15,0,
+brfss,test_2024,A_random_2024,42,XGB no weights,DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,XGB tuned (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,XGB tuned (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,LR (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,LR (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,LR (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,RF (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,RF (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,RF (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,LightGBM (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,LightGBM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,Stacking (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,Stacking (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,V3,15,0,
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,MLP (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,MLP (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,MLP (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,Linear SVM (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,Linear SVM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,42,Voting (w),V3,15,0,
+brfss,test_2024,A_random_2024,42,Voting (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,42,Voting (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,SAFS (ours),V3,15,0,
+brfss,test_2025,B_temporal,42,SAFS (ours),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,XGB (w),V3,15,0,
+brfss,test_2025,B_temporal,42,XGB (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,XGB (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,XGB no weights,V3,15,0,
+brfss,test_2025,B_temporal,42,XGB no weights,DAT-full,15,0,
+brfss,test_2025,B_temporal,42,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,XGB tuned (w),V3,15,0,
+brfss,test_2025,B_temporal,42,XGB tuned (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,XGB bag5 (w),V3,15,0,
+brfss,test_2025,B_temporal,42,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,LR (w),V3,15,0,
+brfss,test_2025,B_temporal,42,LR (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,LR (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,RF (w),V3,15,0,
+brfss,test_2025,B_temporal,42,RF (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,RF (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,LightGBM (w),V3,15,0,
+brfss,test_2025,B_temporal,42,LightGBM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,Stacking (w),V3,15,0,
+brfss,test_2025,B_temporal,42,Stacking (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,Reweighing + XGB,V3,15,0,
+brfss,test_2025,B_temporal,42,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2025,B_temporal,42,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,MLP (w),V3,15,0,
+brfss,test_2025,B_temporal,42,MLP (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,MLP (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,Linear SVM (w),V3,15,0,
+brfss,test_2025,B_temporal,42,Linear SVM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,42,Voting (w),V3,15,0,
+brfss,test_2025,B_temporal,42,Voting (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,42,Voting (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,43,SAFS (ours),V3,15,0,
+brfss,test_2024,A_random_2024,43,SAFS (ours),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,SAFS (ours),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,XGB (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,XGB (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,XGB (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,XGB no weights,V3,15,0,
+brfss,test_2024,A_random_2024,43,XGB no weights,DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,XGB no weights,DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,XGB tuned (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,XGB tuned (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,XGB tuned (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,XGB bag5 (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,LR (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,LR (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,LR (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,RF (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,RF (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,RF (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,LightGBM (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,LightGBM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,LightGBM (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,Stacking (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,Stacking (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,Stacking (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,V3,15,0,
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,Reweighing + XGB,DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,MLP (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,MLP (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,MLP (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,Linear SVM (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,Linear SVM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,Linear SVM (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,43,Voting (w),V3,15,0,
+brfss,test_2024,A_random_2024,43,Voting (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,43,Voting (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,SAFS (ours),V3,15,0,
+brfss,test_2025,B_temporal,43,SAFS (ours),DAT-full,15,1,
+brfss,test_2025,B_temporal,43,SAFS (ours),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,XGB (w),V3,15,0,
+brfss,test_2025,B_temporal,43,XGB (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,XGB (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,XGB no weights,V3,15,0,
+brfss,test_2025,B_temporal,43,XGB no weights,DAT-full,15,0,
+brfss,test_2025,B_temporal,43,XGB no weights,DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,XGB tuned (w),V3,15,0,
+brfss,test_2025,B_temporal,43,XGB tuned (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,XGB tuned (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,XGB bag5 (w),V3,15,0,
+brfss,test_2025,B_temporal,43,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,XGB bag5 (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,LR (w),V3,15,0,
+brfss,test_2025,B_temporal,43,LR (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,LR (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,RF (w),V3,15,0,
+brfss,test_2025,B_temporal,43,RF (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,RF (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,LightGBM (w),V3,15,0,
+brfss,test_2025,B_temporal,43,LightGBM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,LightGBM (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,Stacking (w),V3,15,0,
+brfss,test_2025,B_temporal,43,Stacking (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,Stacking (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,Reweighing + XGB,V3,15,0,
+brfss,test_2025,B_temporal,43,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2025,B_temporal,43,Reweighing + XGB,DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,MLP (w),V3,15,0,
+brfss,test_2025,B_temporal,43,MLP (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,MLP (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,Linear SVM (w),V3,15,0,
+brfss,test_2025,B_temporal,43,Linear SVM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,Linear SVM (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,43,Voting (w),V3,15,0,
+brfss,test_2025,B_temporal,43,Voting (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,43,Voting (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,SAFS (ours),V3,15,0,
+brfss,test_2024,A_random_2024,44,SAFS (ours),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,SAFS (ours),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,XGB (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,XGB (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,XGB (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,XGB no weights,V3,15,0,
+brfss,test_2024,A_random_2024,44,XGB no weights,DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,XGB no weights,DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,XGB tuned (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,XGB tuned (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,XGB tuned (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,XGB bag5 (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,LR (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,LR (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,LR (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,RF (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,RF (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,RF (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,LightGBM (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,LightGBM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,LightGBM (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,Stacking (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,Stacking (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,Stacking (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,V3,15,0,
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,Reweighing + XGB,DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,MLP (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,MLP (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,MLP (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,Linear SVM (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,Linear SVM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,Linear SVM (w),DAT-split,15,0,1.0
+brfss,test_2024,A_random_2024,44,Voting (w),V3,15,0,
+brfss,test_2024,A_random_2024,44,Voting (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,44,Voting (w),DAT-split,15,0,1.0
+brfss,test_2025,B_temporal,44,SAFS (ours),V3,15,0,
+brfss,test_2025,B_temporal,44,SAFS (ours),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,XGB (w),V3,15,0,
+brfss,test_2025,B_temporal,44,XGB (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,XGB (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,XGB no weights,V3,15,0,
+brfss,test_2025,B_temporal,44,XGB no weights,DAT-full,15,1,
+brfss,test_2025,B_temporal,44,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,XGB tuned (w),V3,15,0,
+brfss,test_2025,B_temporal,44,XGB tuned (w),DAT-full,15,1,
+brfss,test_2025,B_temporal,44,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,XGB bag5 (w),V3,15,0,
+brfss,test_2025,B_temporal,44,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,LR (w),V3,15,0,
+brfss,test_2025,B_temporal,44,LR (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,LR (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,RF (w),V3,15,0,
+brfss,test_2025,B_temporal,44,RF (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,RF (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,LightGBM (w),V3,15,0,
+brfss,test_2025,B_temporal,44,LightGBM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,Stacking (w),V3,15,0,
+brfss,test_2025,B_temporal,44,Stacking (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,Reweighing + XGB,V3,15,0,
+brfss,test_2025,B_temporal,44,Reweighing + XGB,DAT-full,15,1,
+brfss,test_2025,B_temporal,44,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,MLP (w),V3,15,0,
+brfss,test_2025,B_temporal,44,MLP (w),DAT-full,15,1,
+brfss,test_2025,B_temporal,44,MLP (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,Linear SVM (w),V3,15,0,
+brfss,test_2025,B_temporal,44,Linear SVM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,44,Voting (w),V3,15,0,
+brfss,test_2025,B_temporal,44,Voting (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,44,Voting (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,SAFS (ours),V3,15,0,
+brfss,test_2024,A_random_2024,45,SAFS (ours),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,XGB (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,XGB (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,XGB (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,XGB no weights,V3,15,0,
+brfss,test_2024,A_random_2024,45,XGB no weights,DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,XGB tuned (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,XGB tuned (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,LR (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,LR (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,LR (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,RF (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,RF (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,RF (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,LightGBM (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,LightGBM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,Stacking (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,Stacking (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,V3,15,0,
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,MLP (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,MLP (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,MLP (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,Linear SVM (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,Linear SVM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,45,Voting (w),V3,15,0,
+brfss,test_2024,A_random_2024,45,Voting (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,45,Voting (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,SAFS (ours),V3,15,0,
+brfss,test_2025,B_temporal,45,SAFS (ours),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,XGB (w),V3,15,0,
+brfss,test_2025,B_temporal,45,XGB (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,XGB (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,XGB no weights,V3,15,0,
+brfss,test_2025,B_temporal,45,XGB no weights,DAT-full,15,0,
+brfss,test_2025,B_temporal,45,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,XGB tuned (w),V3,15,0,
+brfss,test_2025,B_temporal,45,XGB tuned (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,XGB bag5 (w),V3,15,0,
+brfss,test_2025,B_temporal,45,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,LR (w),V3,15,0,
+brfss,test_2025,B_temporal,45,LR (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,LR (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,RF (w),V3,15,0,
+brfss,test_2025,B_temporal,45,RF (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,RF (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,LightGBM (w),V3,15,0,
+brfss,test_2025,B_temporal,45,LightGBM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,Stacking (w),V3,15,0,
+brfss,test_2025,B_temporal,45,Stacking (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,Reweighing + XGB,V3,15,0,
+brfss,test_2025,B_temporal,45,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2025,B_temporal,45,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,MLP (w),V3,15,0,
+brfss,test_2025,B_temporal,45,MLP (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,MLP (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,Linear SVM (w),V3,15,0,
+brfss,test_2025,B_temporal,45,Linear SVM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,45,Voting (w),V3,15,0,
+brfss,test_2025,B_temporal,45,Voting (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,45,Voting (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,SAFS (ours),V3,15,0,
+brfss,test_2024,A_random_2024,46,SAFS (ours),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,XGB (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,XGB (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,XGB (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,XGB no weights,V3,15,0,
+brfss,test_2024,A_random_2024,46,XGB no weights,DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,XGB tuned (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,XGB tuned (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,LR (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,LR (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,LR (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,RF (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,RF (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,RF (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,LightGBM (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,LightGBM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,Stacking (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,Stacking (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,V3,15,0,
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,MLP (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,MLP (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,MLP (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,Linear SVM (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,Linear SVM (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2024,A_random_2024,46,Voting (w),V3,15,0,
+brfss,test_2024,A_random_2024,46,Voting (w),DAT-full,15,0,
+brfss,test_2024,A_random_2024,46,Voting (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,SAFS (ours),V3,15,0,
+brfss,test_2025,B_temporal,46,SAFS (ours),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,SAFS (ours),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,XGB (w),V3,15,0,
+brfss,test_2025,B_temporal,46,XGB (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,XGB (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,XGB no weights,V3,15,0,
+brfss,test_2025,B_temporal,46,XGB no weights,DAT-full,15,0,
+brfss,test_2025,B_temporal,46,XGB no weights,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,XGB tuned (w),V3,15,0,
+brfss,test_2025,B_temporal,46,XGB tuned (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,XGB tuned (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,XGB bag5 (w),V3,15,0,
+brfss,test_2025,B_temporal,46,XGB bag5 (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,XGB bag5 (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,LR (w),V3,15,0,
+brfss,test_2025,B_temporal,46,LR (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,LR (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,RF (w),V3,15,0,
+brfss,test_2025,B_temporal,46,RF (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,RF (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,LightGBM (w),V3,15,0,
+brfss,test_2025,B_temporal,46,LightGBM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,LightGBM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,Stacking (w),V3,15,0,
+brfss,test_2025,B_temporal,46,Stacking (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,Stacking (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,Reweighing + XGB,V3,15,0,
+brfss,test_2025,B_temporal,46,Reweighing + XGB,DAT-full,15,0,
+brfss,test_2025,B_temporal,46,Reweighing + XGB,DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,MLP (w),V3,15,0,
+brfss,test_2025,B_temporal,46,MLP (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,MLP (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,Linear SVM (w),V3,15,0,
+brfss,test_2025,B_temporal,46,Linear SVM (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,Linear SVM (w),DAT-split,15,0,0.0
+brfss,test_2025,B_temporal,46,Voting (w),V3,15,0,
+brfss,test_2025,B_temporal,46,Voting (w),DAT-full,15,0,
+brfss,test_2025,B_temporal,46,Voting (w),DAT-split,15,0,0.0

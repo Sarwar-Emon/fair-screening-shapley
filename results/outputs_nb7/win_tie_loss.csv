@@ -1,0 +1,92 @@
+dataset,test,baseline,SAFS better,tie,SAFS worse
+brfss,test_2024,ExpGrad TPR (label),1,7,1
+brfss,test_2024,LR (w),3,6,1
+brfss,test_2024,LightGBM (w),4,3,3
+brfss,test_2024,RF (w),3,6,1
+brfss,test_2024,Reweighing + XGB,4,4,2
+brfss,test_2024,Stacking (w),4,5,1
+brfss,test_2024,ThresholdOptimizer (label),2,6,1
+brfss,test_2024,XGB (w),4,3,3
+brfss,test_2024,XGB (w) + age thr,6,3,1
+brfss,test_2024,XGB (w) + group thr,3,5,2
+brfss,test_2024,XGB bag5 (w),6,1,3
+brfss,test_2024,XGB no weights,4,4,2
+brfss,test_2024,XGB tuned (w),4,3,3
+brfss,test_2025,ExpGrad TPR (label),2,3,4
+brfss,test_2025,LR (w),6,3,1
+brfss,test_2025,LightGBM (w),6,1,3
+brfss,test_2025,RF (w),5,5,0
+brfss,test_2025,Reweighing + XGB,5,2,3
+brfss,test_2025,Stacking (w),7,1,2
+brfss,test_2025,ThresholdOptimizer (label),3,4,2
+brfss,test_2025,XGB (w),6,1,3
+brfss,test_2025,XGB (w) + age thr,7,2,1
+brfss,test_2025,XGB (w) + group thr,3,4,3
+brfss,test_2025,XGB bag5 (w),7,0,3
+brfss,test_2025,XGB no weights,6,2,2
+brfss,test_2025,XGB tuned (w),6,1,3
+nhis,test_2019_2022,ExpGrad TPR (label),2,5,2
+nhis,test_2019_2022,LR (w),1,9,0
+nhis,test_2019_2022,LightGBM (w),0,10,0
+nhis,test_2019_2022,RF (w),2,8,0
+nhis,test_2019_2022,Reweighing + XGB,1,8,1
+nhis,test_2019_2022,Stacking (w),2,7,1
+nhis,test_2019_2022,ThresholdOptimizer (label),1,7,1
+nhis,test_2019_2022,XGB (w),2,8,0
+nhis,test_2019_2022,XGB (w) + age thr,2,8,0
+nhis,test_2019_2022,XGB (w) + group thr,2,7,1
+nhis,test_2019_2022,XGB bag5 (w),2,8,0
+nhis,test_2019_2022,XGB no weights,1,9,0
+nhis,test_2019_2022,XGB tuned (w),2,7,1
+nhis,test_2025,ExpGrad TPR (label),2,6,1
+nhis,test_2025,LR (w),2,8,0
+nhis,test_2025,LightGBM (w),1,9,0
+nhis,test_2025,RF (w),4,6,0
+nhis,test_2025,Reweighing + XGB,1,8,1
+nhis,test_2025,Stacking (w),2,8,0
+nhis,test_2025,ThresholdOptimizer (label),2,6,1
+nhis,test_2025,XGB (w),2,8,0
+nhis,test_2025,XGB (w) + age thr,2,8,0
+nhis,test_2025,XGB (w) + group thr,3,6,1
+nhis,test_2025,XGB bag5 (w),2,8,0
+nhis,test_2025,XGB no weights,1,9,0
+nhis,test_2025,XGB tuned (w),3,7,0
+nsduh,test_2021_2024,ExpGrad TPR (label),3,2,4
+nsduh,test_2021_2024,LR (w),8,1,1
+nsduh,test_2021_2024,LightGBM (w),6,2,2
+nsduh,test_2021_2024,RF (w),6,1,3
+nsduh,test_2021_2024,Reweighing + XGB,4,4,2
+nsduh,test_2021_2024,Stacking (w),6,3,1
+nsduh,test_2021_2024,ThresholdOptimizer (label),4,3,2
+nsduh,test_2021_2024,XGB (w),6,2,2
+nsduh,test_2021_2024,XGB (w) + age thr,7,3,0
+nsduh,test_2021_2024,XGB (w) + group thr,3,6,1
+nsduh,test_2021_2024,XGB bag5 (w),6,2,2
+nsduh,test_2021_2024,XGB no weights,6,1,3
+nsduh,test_2021_2024,XGB tuned (w),6,2,2
+nsduh,test_2024,ExpGrad TPR (label),2,4,3
+nsduh,test_2024,LR (w),4,5,1
+nsduh,test_2024,LightGBM (w),4,5,1
+nsduh,test_2024,RF (w),5,3,2
+nsduh,test_2024,Reweighing + XGB,3,7,0
+nsduh,test_2024,Stacking (w),4,4,2
+nsduh,test_2024,ThresholdOptimizer (label),3,6,0
+nsduh,test_2024,XGB (w),4,4,2
+nsduh,test_2024,XGB (w) + age thr,3,7,0
+nsduh,test_2024,XGB (w) + group thr,3,7,0
+nsduh,test_2024,XGB bag5 (w),4,4,2
+nsduh,test_2024,XGB no weights,4,4,2
+nsduh,test_2024,XGB tuned (w),4,4,2
+nsduh,test_2025,ExpGrad TPR (label),2,4,3
+nsduh,test_2025,LR (w),4,5,1
+nsduh,test_2025,LightGBM (w),4,4,2
+nsduh,test_2025,RF (w),5,4,1
+nsduh,test_2025,Reweighing + XGB,2,7,1
+nsduh,test_2025,Stacking (w),4,3,3
+nsduh,test_2025,ThresholdOptimizer (label),3,6,0
+nsduh,test_2025,XGB (w),4,4,2
+nsduh,test_2025,XGB (w) + age thr,3,6,1
+nsduh,test_2025,XGB (w) + group thr,5,5,0
+nsduh,test_2025,XGB bag5 (w),4,4,2
+nsduh,test_2025,XGB no weights,2,6,2
+nsduh,test_2025,XGB tuned (w),3,5,2

@@ -1,0 +1,16 @@
+check,dataset,value,pass
+R1 replicate 0 = nb27 exact bill,nsduh,0.0,True
+R1 replicate 0 = nb27 exact bill,nhis,0.0,True
+R1 replicate 0 = nb27 exact bill,brfss,0.0,True
+R2a min allocation (>= 0),brfss,0.0,True
+R2b max |sum of allocations - total|,brfss,2.7284841053187847e-12,True
+R2c max |total - direct total|,brfss,1.1368683772161603e-12,True
+R2a min allocation (>= 0),nhis,0.0,True
+R2b max |sum of allocations - total|,nhis,1.3642420526593924e-12,True
+R2c max |total - direct total|,nhis,1.3642420526593924e-12,True
+R2a min allocation (>= 0),nsduh,0.0,True
+R2b max |sum of allocations - total|,nsduh,2.7284841053187847e-12,True
+R2c max |total - direct total|,nsduh,1.3642420526593924e-12,True
+R3 DAT total = nb28 (first 5 replicates),brfss,0.0,True
+R3 DAT total = nb28 (first 5 replicates),nhis,0.0,True
+R3 DAT total = nb28 (first 5 replicates),nsduh,0.0,True

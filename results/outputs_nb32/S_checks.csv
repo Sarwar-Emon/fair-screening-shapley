@@ -1,0 +1,13 @@
+check,dataset,rows compared,value,pass
+C1 tau=0.70 reproduces Table 2 / nb22,brfss,15,1.1102230246251565e-16,True
+C1 tau=0.70 reproduces Table 2 / nb22,nhis,15,7.105427357601002e-17,True
+C1 tau=0.70 reproduces Table 2 / nb22,nsduh,15,1.4210854715202004e-16,True
+C2 (descriptive) decreases in DAT validation invitation rate,brfss,205,2.0,True
+C2 validation invitation rate never decreases (V3),brfss,205,0.0,True
+C2 validation invitation rate never decreases (overall-only),brfss,205,0.0,True
+C2 (descriptive) decreases in DAT validation invitation rate,nhis,205,7.0,True
+C2 validation invitation rate never decreases (V3),nhis,205,0.0,True
+C2 validation invitation rate never decreases (overall-only),nhis,205,0.0,True
+C2 (descriptive) decreases in DAT validation invitation rate,nsduh,205,6.0,True
+C2 validation invitation rate never decreases (V3),nsduh,205,0.0,True
+C2 validation invitation rate never decreases (overall-only),nsduh,205,0.0,True
