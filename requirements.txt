@@ -9,3 +9,4 @@ jupyter
 nbconvert
 nbformat
 fairlearn  # optional: only for two label-output baselines in nb6
+matplotlib  # optional: only for the figures (make_figures.py and the figure cells of nb7, nb31, nb32)

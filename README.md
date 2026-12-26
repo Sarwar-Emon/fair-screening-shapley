@@ -120,10 +120,12 @@ kept so that every step is visible.
 The pre-specified success criteria of each analysis are written in the first cell of its notebook. All checks and
 their outcomes are listed in Table S10 of the supplement.
 
-**Saved results and figures.** Every number in the paper can be checked against the tables in `results/` without
-running the notebooks: the table above names the notebook behind each result, and `results/outputs_nbXX/` holds that
-notebook's output (the `outputs_nb27_fast` smoke-test output is not included). The figures are drawn from these
-tables by `make_figures.py` (`python make_figures.py`; needs only pandas, numpy and matplotlib):
+**Saved results and figures.** The results behind the paper's tables and figures can be checked against the tables in
+`results/` without running the notebooks: the table above names the notebook behind each result, and
+`results/outputs_nbXX/` holds that notebook's output (the `outputs_nb27_fast` smoke-test output is not included). A few
+numbers quoted only in the text are printed by the notebooks rather than saved as tables. The figures are drawn from these
+tables by `make_figures.py` (`python make_figures.py`; needs only pandas, numpy and matplotlib; the PNG files were drawn
+with matplotlib 3.11):
 
 | Figure | File in `figures/` | Drawn from |
 |---|---|---|
