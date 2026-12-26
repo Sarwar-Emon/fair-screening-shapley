@@ -1,7 +1,7 @@
 # The Cost of Fair Depression Screening — code
 
 Code for the paper **"The Cost of Fair Depression Screening: Survey-Weighted Sensitivity Floors and Shapley
-Attribution of the Extra False Alarms"** (Sayem Sarwar, Xiaoli Huan and Majharul Islam Shanto, Troy University; under review).
+Attribution of the Extra False Alarms"** (Sayem Sarwar, Xiaoli Huan, Majharul Islam Shanto and Bernard Chen, Troy University; under review).
 
 The paper asks two questions:
 
@@ -22,10 +22,10 @@ weights, strata and PSUs.
 | File | What it is |
 |---|---|
 | `safsbench.py` | Shared module: data loaders (outcomes, predictors, groups, splits), all models including SAFS, metrics, survey bootstrap, linearised variance, Holm correction. Every notebook imports it. |
-| `nb6_*.ipynb` … `nb30_*.ipynb` | The analysis notebooks, in run order (Section 4). `nb6b_fairgbm_colab` is an optional FairGBM baseline for Google Colab (not used in the paper). |
+| `nb6_*.ipynb` … `nb32_*.ipynb` | The analysis notebooks, in run order (Section 4). `nb6b_fairgbm_colab` is an optional FairGBM baseline for Google Colab (not used in the paper). |
 | `run_all.sh` | Step 1: trains all models on the three surveys and evaluates them. |
 | `run_final.sh` | Step 2: extra baselines, BRFSS without access items, extra random splits, held-out floor checks. |
-| `run_review2.sh` | Steps 16–20: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control, refitting experiment. |
+| `run_review2.sh` | Steps 16–22: single-PSU diagnostic, rerun with collapsed strata, bill bootstrap, conformal risk control, refitting experiment, reference-bill bootstrap, capacity analysis. |
 | `requirements.txt`, `versions.txt` | Python packages and the exact versions used. |
 
 The survey data files are **not** included (see Section 2). Results are written to `outputs_nbXX/` folders, which
@@ -105,9 +105,11 @@ later notebook reads. All later notebooks keep the model scores fixed, except `n
 | 18 | `nb28_bill_bootstrap_fixed` | Bootstrap of the bill with a fixed game (same floors and effective sizes in every replicate): intervals, check B1, Monte Carlo vs sampling error (Section 5.4, S12, Table S17). |
 | 19 | `nb29_conformal_risk_control` | Group-wise conformal risk control (unweighted, as published) and a weighted analogue, on the same draws as Table 3 and on the held-out sets (Table 3, Table 1, S9). |
 | 20 | `nb30_refit_pipeline_corrected` | Coverage with the model refitted in every replicate (Table S15, check PIPE), using the merged-strata Rao–Wu bootstrap with its fractional multipliers kept as training weights. |
+| 21 | `nb31_reference_bill_bootstrap` | Survey-bootstrap intervals for the exact reference bill, on the same 400 replicates as `nb28`. In each replicate the overall and V3 thresholds are refitted and the exact allocation is recomputed; the result is compared with the DAT bill (Section 5.4, S16, Table S25, Figure S3; checks B2–B4, printed as R1–R3 in the notebook). |
+| 22 | `nb32_capacity_workload` | Workload and sensitivity for τ = 0.50–0.90, and the three rules (overall floor only, V3, DAT) under a fixed outreach capacity of 20%, 30% or 40%, with τ chosen on validation data only (Section 5.1, S16, Table S26, Figure S4; checks W1–W3, printed as C1–C3 in the notebook). |
 
 **Which results are current.** Every result in the paper that uses a survey bootstrap, a design-based variance or
-the coverage simulation comes from `nb27`–`nb30`. The earlier notebooks `nb17`, `nb19` (coverage part), `nb20`,
+the coverage simulation comes from `nb27`–`nb31`. The earlier notebooks `nb17`, `nb19` (coverage part), `nb20`,
 `nb21`, `nb22` (simulation part), `nb23` (Part P) and `nb25` computed the same kinds of results with the original bootstrap and are
 kept so that every step is visible.
 
@@ -153,7 +155,9 @@ where `idx` are the rows with a positive multiplier and `m` their multipliers (`
 - **Own floor**: a group gets its own floor only if it has at least 10 depressed validation members.
 - **Shapley bill**: v(S) = false alarms per 10,000 adults on a test set when the floors in S (plus one overall floor)
   are fitted on validation data. Estimated with antithetic permutations; the monotone reference game (fixed V3
-  thresholds) is also computed exactly.
+  thresholds) is also computed exactly, with survey-bootstrap intervals in `nb31`.
+- **Capacity**: the largest share of adults a program can invite. For each rule, τ is the highest value on a grid
+  from 0.50 to 0.90 whose invitation rate on validation data stays within the capacity (`nb32`).
 
 ---
 
